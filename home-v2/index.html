@@ -104,6 +104,16 @@ a:focus-visible,.btn:focus-visible,select:focus-visible,input:focus-visible,summ
 .uc .go{margin-top:auto;padding-top:8px;font-weight:700;color:var(--slate)}
 @media(max-width:760px){.grid4{grid-template-columns:minmax(0,1fr)}}
 
+/* works with */
+.ints{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+.int{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--paper)}
+.int b{display:block;font:500 12.5px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:10px}
+.int p{font-weight:600;font-size:15.5px;line-height:1.7}
+.more{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:22px}
+.more p{color:var(--soft);max-width:44em}
+@media(max-width:980px){.ints{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.ints{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 /* AI + people */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .col{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--paper)}
@@ -217,7 +227,7 @@ footer a{color:var(--soft)}
       </div>
       <ul class="ticks">
         <li>30-day free pilot</li>
-        <li>Nothing to install</li>
+        <li>Works with the tools you already have</li>
         <li>Works alongside your MSP</li>
         <li>Data stays in your tenant</li>
       </ul>
@@ -290,6 +300,25 @@ footer a{color:var(--soft)}
         <p>Months of sign-in, mailbox and admin logs kept searchable in your own tenant, so "what happened?" has an answer.</p>
         <span class="go">See log search &rarr;</span>
       </a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="integrations" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Works with what you already run</span>
+    <h2>Not just Microsoft. 50+ integrations across your stack.</h2>
+    <p class="intro">Vigilense connects to the firewalls, endpoint tools, identity, cloud and email systems you already pay for, so there's nothing to rip out or replace.</p>
+    <div class="ints">
+      <div class="int"><b>Firewall and network</b><p>Fortinet<br>Palo Alto<br>Cisco<br>Zscaler</p></div>
+      <div class="int"><b>Endpoint</b><p>Microsoft Defender<br>CrowdStrike<br>SentinelOne<br>Carbon Black</p></div>
+      <div class="int"><b>Identity</b><p>Entra ID<br>Okta<br>Google Workspace<br>Duo</p></div>
+      <div class="int"><b>Cloud</b><p>AWS<br>Azure<br>Google Cloud<br>Cloudflare</p></div>
+      <div class="int"><b>Email</b><p>Microsoft 365<br>Mimecast<br>Proofpoint<br>Abnormal</p></div>
+    </div>
+    <div class="more">
+      <p>Using something not listed here? If it produces logs, we can usually connect it, and we'll tell you straight in the walkthrough if we can't.</p>
+      <a class="btn ghost" href="/platform/integrations/" data-cta="integrations">See all integrations</a>
     </div>
   </div>
 </section>
