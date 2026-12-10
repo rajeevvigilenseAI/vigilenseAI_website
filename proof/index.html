@@ -240,7 +240,7 @@ form .btn{background:var(--yel);color:#0A1628;width:100%;margin-top:4px}
         <h3>Thanks, <span id="who-name"></span>.</h3>
         <p id="calnote">A 15-minute walkthrough with our CTO is next.</p>
         <a class="btn" id="cal" href="#book" hidden>Open the booking calendar</a>
-        <p class="fine" id="nocal">We'll email you within one working day to book a time. Prefer email? Just reply to Bal's message.</p>
+        <p class="fine" id="nocal">Prefer email? Just reply to Bal's message and we'll sort a time.</p>
       </div>
     </form>
   </div>
@@ -283,7 +283,7 @@ footer a{color:var(--soft)}
 <script>
 {
   // Paste the /proof calendar link here when it exists; leave empty to hide the button.
-  const BOOKING_URL = "";
+  const BOOKING_URL = "https://tidycal.com/initialcall/meeting-with-vigilense";
   const q = new URLSearchParams(location.search);
   document.getElementById('utm_source').value = q.get('utm_source') || '';
   document.getElementById('utm_campaign').value = q.get('utm_campaign') || '';
