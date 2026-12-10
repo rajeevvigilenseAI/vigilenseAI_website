@@ -124,6 +124,18 @@ a:focus-visible,.btn:focus-visible,select:focus-visible,input:focus-visible,summ
 .chk li{display:flex;gap:10px}
 @media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
 
+/* who does what */
+.rt{overflow-x:auto;margin-top:30px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.rt table{width:100%;min-width:640px;border-collapse:collapse;font-size:15.5px}
+.rt th,.rt td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.rt tr:last-child td{border-bottom:0}
+.rt thead th{font:700 13px "JetBrains Mono",monospace;color:var(--soft);background:var(--panel)}
+.rt thead th.us{background:var(--navy);color:#fff}
+.rt td.us{background:rgba(0,212,170,.08)}
+.rt td:first-child{font-weight:600;width:38%}
+.rt td{color:var(--soft)}
+.rt .y{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--yel);color:#101418;font-weight:800;font-size:13px}
+
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:34px;border-top:2px solid var(--ink)}
 .step{padding:22px 22px 6px 0}
@@ -218,7 +230,7 @@ footer a{color:var(--soft)}
 <section class="band">
   <div class="wrap hero">
     <div>
-      <span class="tag">For Australian businesses on Microsoft 365</span>
+      <span class="tag">For Australian businesses that need to prove their security, without the enterprise price tag</span>
       <h1>Someone watching your business <mark>around the clock</mark>, without hiring a security team</h1>
       <p class="sub">Vigilense watches Microsoft 365 and the security tools you already pay for, checks every alert as it happens, and acts on real threats at 2am so you don't find out on Monday. It works alongside your MSP, and our Melbourne team is a phone call away.</p>
       <div class="ctas">
@@ -265,7 +277,7 @@ footer a{color:var(--soft)}
     <div class="grid3">
       <div class="note"><span class="n">!</span><p>Your MSP works business hours, so an alert at 2am on a Saturday waits until Monday.</p></div>
       <div class="note"><span class="n">!</span><p>Microsoft 365 and Defender send alerts nobody has time to read, so the real one gets missed.</p></div>
-      <div class="note"><span class="n">!</span><p>Your insurer, board or biggest client wants proof your security works, and hiring a security team isn't realistic at your size.</p></div>
+      <div class="note"><span class="n">!</span><p>Insurers, boards and big clients now want proof your security works, especially in health, aged care, NDIS and finance. Hiring a security team isn't realistic at your size.</p></div>
     </div>
   </div>
 </section>
@@ -335,18 +347,41 @@ footer a{color:var(--soft)}
           <li>Checks every alert in minutes, day and night</li>
           <li>Pulls together sign-ins, devices, email and threat intel for each one</li>
           <li>Closes the noise and writes up why</li>
-          <li>Takes the first safe step on real threats, like blocking a sign-in</li>
+          <li>Acts on real threats straight away, like blocking a sign-in or isolating a device</li>
         </ul>
       </div>
       <div class="col dark">
         <h3>People, when it matters</h3>
         <ul class="chk">
-          <li>Anything serious goes to your team and your MSP with a plain-English write-up</li>
+          <li>In a serious incident, our team runs the response and keeps you and your MSP in the loop</li>
           <li>You set which actions are automatic and which need a yes first</li>
           <li>A Melbourne-based team you can actually call</li>
           <li>Every action is logged, so there's a clear record of who did what</li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="roles" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Who does what</span>
+    <h2>We add to your MSP. We don't replace them.</h2>
+    <p class="intro">Your MSP keeps running your IT. Vigilense watches for attacks and responds to them. You stay in charge of the business decisions.</p>
+    <div class="rt">
+      <table>
+        <thead><tr><th scope="col"></th><th scope="col" class="us">Vigilense</th><th scope="col">Your MSP</th><th scope="col">You</th></tr></thead>
+        <tbody>
+          <tr><td>Watching alerts 24/7, including nights and weekends</td><td class="us"><span class="y" aria-label="Yes">✓</span></td><td></td><td></td></tr>
+          <tr><td>Investigating every alert and writing it up</td><td class="us"><span class="y" aria-label="Yes">✓</span></td><td></td><td></td></tr>
+          <tr><td>First response, like blocking a sign-in or isolating a device</td><td class="us"><span class="y" aria-label="Yes">✓</span></td><td></td><td>Approve which actions are automatic</td></tr>
+          <tr><td>Running the response in a serious incident</td><td class="us"><span class="y" aria-label="Yes">✓</span></td><td>Restores systems and rebuilds devices</td><td>Business calls, like telling your insurer or clients</td></tr>
+          <tr><td>Fixing the cause: patching, config changes, rebuilds</td><td class="us">Tells them what to fix</td><td><span class="y" aria-label="Yes">✓</span></td><td></td></tr>
+          <tr><td>Day-to-day IT: users, devices, backups, helpdesk</td><td class="us"></td><td><span class="y" aria-label="Yes">✓</span></td><td></td></tr>
+          <tr><td>Setting up security controls like MFA and Essential Eight</td><td class="us"></td><td><span class="y" aria-label="Yes">✓</span></td><td></td></tr>
+          <tr><td>Monthly evidence for insurers, boards and clients</td><td class="us"><span class="y" aria-label="Yes">✓</span></td><td></td><td></td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
@@ -488,7 +523,7 @@ footer a{color:var(--soft)}
       <details><summary>Do we have to replace our MSP or our tools?</summary><p>No. Vigilense works alongside your MSP and the Microsoft and security tools you already have. Your provider keeps running IT, and we tell them when something needs fixing.</p></details>
       <details><summary>Do you install anything on our computers?</summary><p>No. We connect to Microsoft 365, Defender and your existing tools. There are no agents to roll out.</p></details>
       <details><summary>Where does our data stay?</summary><p>Inside your own Microsoft tenant. We work with it where it is, encrypted in transit, with a full record of every action we take.</p></details>
-      <details><summary>Will it take action without asking us?</summary><p>Only the actions you approve up front, such as blocking a risky sign-in. Anything bigger is sent to your team and your MSP first.</p></details>
+      <details><summary>Will it take action without asking us?</summary><p>Only the actions you approve up front, such as blocking a risky sign-in or isolating an infected device. Anything beyond that, we check with you first.</p></details>
       <details><summary>Which Microsoft 365 plan do we need?</summary><p>We get the most out of Business Premium and above, because they include Defender. If you're on another plan, tell us in the walkthrough and we'll be straight with you about what we can see.</p></details>
       <details><summary>What happens after the 30-day pilot?</summary><p>You decide whether to carry on. There's no contract during the pilot, so if it isn't useful, we simply disconnect.</p></details>
     </div>
