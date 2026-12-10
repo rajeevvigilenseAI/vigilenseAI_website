@@ -10,12 +10,12 @@
 <!-- End Leadsourcing Pixel Code -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Keep your security logs searchable | Vigilense AI</title>
-<meta name="description" content="Vigilense keeps the logs from Microsoft 365 and your security tools searchable and watched, without a SIEM bill. 30-day free pilot, early access.">
+<meta name="robots" content="index, follow">
+<title>SIEM for Australian Small and Mid-Sized Businesses | Vigilense AI</title>
+<meta name="description" content="Centralised security logging and 24/7 monitoring for Australian businesses, built for the ASD Essentials visibility and response domain. No data-volume bill. 30-day free pilot.">
 <link rel="canonical" href="https://vigilense.ai/logs/">
-<meta property="og:title" content="Keep your security logs searchable, without a SIEM bill">
-<meta property="og:description" content="Searchable, watched security logs for Australian businesses on Microsoft 365. 30-day free pilot, early access.">
+<meta property="og:title" content="A SIEM for Australian businesses, without the data-volume bill">
+<meta property="og:description" content="Centralised logging, search and 24/7 monitoring for Microsoft 365 and 50+ security tools. Built for ASD Essentials. 30-day free pilot.">
 <meta property="og:url" content="https://vigilense.ai/logs/">
 <meta property="og:image" content="https://vigilense.ai/images/og-preview_new.png">
 <meta property="og:site_name" content="Vigilense AI">
@@ -26,50 +26,42 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* /logs landing page (PMF test, use case B). Standalone: uses site brand tokens from theme.css (navy #0A1628, teal #00D4AA, off-white #FAFAF8, Outfit + JetBrains Mono). */
+/* /logs v2 draft (PMF use case B, rebuilt for SIEM and ASD Essentials search). Same brand tokens as the other landing pages. */
 :root{--bg:#FAFAF8;--ink:#0F1419;--soft:#475569;--line:#E2E8F0;--panel:#F2F5F7;--slate:#00927A;--yel:#00D4AA;--paper:#FFFFFF;--navy:#0A1628}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0;font-weight:800;letter-spacing:-.01em}
 h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:19px;line-height:1.3;font-weight:700}
 p{margin:0}.wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(36px,5vw,80px) max(5vw,16px)}
+.band{padding:clamp(40px,5.5vw,84px) max(5vw,16px)}
+.kicker{font:500 13px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:12px;display:block}
+.intro{color:var(--soft);font-size:18px;max-width:42em;margin-top:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--navy);color:#fff;font:600 16px Outfit,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
-.btn:hover{filter:brightness(1.08)}.btn:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+.btn:hover{filter:brightness(1.08)}
+.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+a:focus-visible,.btn:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
 
-<style>
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(250,250,248,.96);backdrop-filter:blur(6px);z-index:10}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none}
 .logo img{width:30px;height:30px;object-fit:contain}
 .nav .btn{min-height:44px;padding:0 16px;font-size:15px}
 @media(max-width:520px){.nav .btn span{display:none}}
-</style>
-<header class="nav">
-  <a class="logo" href="https://vigilense.ai/" aria-label="Vigilense AI home">
-    <img src="/vigilense-logo.png?v=2" alt="" width="30" height="30">
-    Vigilense AI
-  </a>
-  <a class="btn" href="#book">Book <span>&nbsp;a 15-minute walkthrough</span></a>
-</header>
 
-<style>
+.crumbs{font-size:14px;color:var(--soft);padding:14px max(5vw,16px) 0}
+.crumbs a{color:var(--soft)}
+
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
 .tag{display:inline-block;font:500 13px "JetBrains Mono",monospace;color:var(--slate);background:rgba(0,212,170,.1);border:1px solid rgba(0,212,170,.3);padding:5px 10px;border-radius:6px;margin-bottom:18px}
 .hero h1{font-size:clamp(34px,4.6vw,52px)}
 .hero h1 mark{background:none;color:var(--slate)}
 .hero .sub{font-size:18.5px;color:var(--soft);margin:20px 0 28px;max-width:34em}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
 .ticks{display:flex;flex-wrap:wrap;gap:8px 22px;margin:26px 0 0;padding:0;list-style:none;font-size:15px;font-weight:600}
 .ticks li{display:flex;gap:8px;align-items:center}
-.ticks li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m5 9.2 2.6 2.6L13 6.4' fill='none' stroke='%23101418' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat;flex:none}
-/* the evidence pack picture */
-.pack{position:relative;padding:18px 0 0 18px}
+.ticks li::before,.chk li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m5 9.2 2.6 2.6L13 6.4' fill='none' stroke='%23101418' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat;flex:none;margin-top:3px}
+.pack{position:relative;padding:18px 0 0 18px;margin:0}
 .pack::before{content:"";position:absolute;inset:0 18px 18px 0;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
 .sheet{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 60px rgba(10,22,40,.12);padding:22px 22px 20px}
 .tabs{position:absolute;top:-13px;left:22px;display:flex;gap:6px}
@@ -79,42 +71,250 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .sh-top b{display:block;font-size:17px}.sh-top small{color:var(--soft);font-size:13px}
 .stamp{flex:none;transform:rotate(-6deg);border:2px solid var(--slate);color:var(--slate);border-radius:8px;padding:3px 9px;font-size:12px;font-weight:800;text-align:center;line-height:1.25}
 .rows{list-style:none;margin:10px 0 0;padding:0}
-.rows li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.rows li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
 .rows li:last-child{border-bottom:0}
-.dot{width:14px;height:14px;border-radius:4px;background:var(--slate)}
+.src{font:700 11px "JetBrains Mono",monospace;padding:3px 7px;border-radius:5px;background:var(--panel);color:var(--soft)}
 .rows em{font-style:normal;font-size:13px;font-weight:700;color:var(--slate);white-space:nowrap}
 .sample{margin-top:10px;font-size:13px;color:var(--soft)}
-@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.pack{max-width:520px}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.pack{max-width:540px}}
+
+.pains{background:var(--panel);border-block:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.note{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+.note .n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--yel);color:#101418;font-weight:800;margin-bottom:14px}
+.note b{display:block;font-size:17px;margin-bottom:6px}
+.note p{color:var(--soft);font-size:15.5px}
+@media(max-width:980px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.grid4{grid-template-columns:minmax(0,1fr)}}
+
+.asd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:start}
+.asd .copy p{color:var(--soft);margin-top:14px;font-size:17px}
+.asd .box{background:var(--navy);color:#eef1f4;border-radius:14px;padding:26px}
+.asd .box h3{color:#fff;margin-bottom:14px}
+.chk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.chk li{display:flex;gap:10px}
+.asd .fine{color:#b9c4ce;font-size:13.5px;margin-top:16px}
+@media(max-width:860px){.asd{grid-template-columns:minmax(0,1fr)}}
+
+.rt{overflow-x:auto;margin-top:30px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.rt table{width:100%;min-width:600px;border-collapse:collapse;font-size:15.5px}
+.rt th,.rt td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.rt tr:last-child td{border-bottom:0}
+.rt thead th{font:700 13px "JetBrains Mono",monospace;color:var(--soft);background:var(--panel)}
+.rt thead th.us{background:var(--navy);color:#fff}
+.rt td.us{background:rgba(0,212,170,.08);color:var(--ink);font-weight:600}
+.rt td:first-child{font-weight:600;width:26%}
+.rt td{color:var(--soft)}
+
+.ints{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+.int{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--paper)}
+.int b{display:block;font:500 12.5px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:10px}
+.int p{font-weight:600;font-size:15.5px;line-height:1.7}
+.more{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:22px}
+.more p{color:var(--soft);max-width:44em}
+@media(max-width:980px){.ints{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.ints{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:34px;border-top:2px solid var(--ink)}
+.step{padding:22px 22px 6px 0}
+.step+.step{padding-left:22px;border-left:1px solid var(--line)}
+.step .k{font:500 13px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:8px}
+.step p{color:var(--soft);margin-top:8px}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}.step+.step{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+
+.book{background:var(--navy);color:#eef1f4}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.book h2{color:#fff}
+.pilot{display:inline-block;background:var(--yel);color:#0A1628;font-weight:800;font-size:clamp(26px,3vw,34px);padding:6px 14px;border-radius:8px;margin:22px 0 14px}
+.book .lead{color:#b9c4ce;font-size:17.5px;max-width:30em}
+.book ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:#dfe5ea}
+.book ul li{display:flex;gap:10px}.book ul li::before{content:"✓";color:var(--yel);font-weight:800}
+form{background:#fff;color:#101418;border-radius:14px;padding:clamp(20px,3vw,30px);display:grid;gap:14px}
+form h3{font-size:21px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select{font:500 16px Outfit,system-ui,sans-serif;min-height:48px;padding:0 12px;border:1.5px solid #c9d2da;border-radius:9px;background:#fff;color:#101418;width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+form .btn{background:var(--yel);color:#0A1628;width:100%;margin-top:4px}
+.fine{font-size:13px;color:#4a5662}
+.err{color:#b3261e;font-size:14px;font-weight:600}
+.err:empty{display:none}
+.done{display:none;gap:12px}.done.show{display:grid}
+@media(max-width:860px){.book .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
+
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;font-size:18px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--slate)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 20px;color:var(--soft)}
+
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--soft)}
 </style>
-<section class="band">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Service",
+ "name": "Managed SIEM and centralised security logging",
+ "serviceType": "Security information and event management (SIEM)",
+ "description": "Centralised security logging, search and 24/7 monitoring for Australian small and mid-sized businesses, covering Microsoft 365 and 50+ security tools. Built for the ASD Essentials visibility and response domain.",
+ "provider": {
+  "@type": "Organization",
+  "name": "Vigilense AI",
+  "alternateName": [
+   "Vigilance AI",
+   "Vigilense"
+  ],
+  "url": "https://vigilense.ai/",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Melbourne",
+   "addressRegion": "VIC",
+   "addressCountry": "AU"
+  }
+ },
+ "areaServed": {
+  "@type": "Country",
+  "name": "Australia"
+ },
+ "url": "https://vigilense.ai/logs/"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://vigilense.ai/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "SIEM and security logging",
+   "item": "https://vigilense.ai/logs/"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is Vigilense a full SIEM?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It covers what most small and mid-sized businesses need a SIEM for: centralised logging, search, 24/7 alert investigation and response. If your requirements go further, we'll say so on the call."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Vigilense help with ASD Essentials?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, with the visibility and response domain: centralised event logging, monitoring and response, plus reports you can show an assessor. It isn't an ASD Essentials assessment or certification, and the other domains still sit with you and your MSP."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How is this different from the Essential Eight?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ASD Essentials replaces the Essential Eight over a transition period. It covers more areas, including logging and monitoring, and rates each domain separately instead of giving one maturity level."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much does a SIEM cost for a small business?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Traditional SIEMs are usually priced on data volume, which is hard to budget for. Vigilense is priced per device with no data or ingestion fees, and you'll know your monthly cost after the 15-minute walkthrough."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where are our logs stored?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In your own environment. Vigilense queries them where they are instead of copying them into our cloud."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you install anything?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Vigilense connects to Microsoft 365 and the security tools you already have."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What happens after the 30-day pilot?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You decide whether to carry on. There's no contract during the pilot, so if it isn't useful, we simply disconnect."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Vigilense AI home">
+    <img src="/vigilense-logo.png?v=2" alt="" width="30" height="30">
+    Vigilense AI
+  </a>
+  <a class="btn" href="#book" data-cta="nav">Book <span>&nbsp;a 15-minute walkthrough</span></a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / SIEM and security logging</nav>
+
+<main>
+
+<section class="band" style="padding-top:clamp(24px,3vw,40px)">
   <div class="wrap hero">
     <div>
-      <span class="tag">Early access · Australian businesses on Microsoft 365</span>
-      <h1>Keep your security logs searchable, <mark>without a SIEM bill</mark></h1>
-      <p class="sub">When something goes wrong, the first question is "what happened, and when?" Vigilense keeps the logs from Microsoft 365 and your security tools searchable and watched, so the answer is a search, not a guess.</p>
+      <span class="tag">SIEM for Australian businesses · Built for ASD Essentials</span>
+      <h1>Centralised security logging and SIEM, <mark>without the data-volume bill</mark></h1>
+      <p class="sub">When something goes wrong, the first question is "what happened, and when?" Vigilense gives Australian small and mid-sized businesses a SIEM that keeps the logs from Microsoft 365 and 50+ security tools in one place, searchable and watched 24/7, so the answer is a search, not a guess.</p>
       <div class="ctas">
-        <a class="btn" href="#book">Book a 15-minute walkthrough</a>
-        <a class="btn ghost" href="#how">See how it works</a>
+        <a class="btn" href="#book" data-cta="hero">Book a 15-minute walkthrough</a>
+        <a class="btn ghost" href="#asd">What ASD Essentials means for logging</a>
       </div>
       <ul class="ticks">
         <li>30-day free pilot</li>
-        <li>Nothing to install</li>
+        <li>Priced per device, not per GB</li>
+        <li>Logs stay in your environment</li>
         <li>Works alongside your MSP</li>
       </ul>
     </div>
-    <figure class="pack" aria-label="Example of a log search">
+    <figure class="pack" aria-label="Example of a centralised log search across Microsoft 365, firewall and endpoint logs">
       <div class="sheet">
         <div class="tabs"><i class="on">Log search</i><i>Alerts</i><i>Reports</i></div>
         <div class="sh-top">
-          <div><b>Sign-ins for one user, last 6 months</b><small>Microsoft 365 audit and sign-in logs</small></div>
+          <div><b>Everything about one user, last 6 months</b><small>Microsoft 365, firewall and endpoint logs in one search</small></div>
           <div class="stamp">KEPT &amp;<br>WATCHED</div>
         </div>
         <ul class="rows">
-          <li><span class="dot"></span>Sign-in from Melbourne, MFA passed<em>Normal</em></li>
-          <li><span class="dot"></span>Sign-in from unknown device, MFA failed<em>Flagged</em></li>
-          <li><span class="dot"></span>New mailbox forwarding rule created<em>Investigated</em></li>
-          <li><span class="dot"></span>Admin role added to an account<em>Dated log</em></li>
-          <li><span class="dot"></span>File shared with an outside address<em>Searchable</em></li>
+          <li><span class="src">M365</span>Sign-in from Melbourne, MFA passed<em>Normal</em></li>
+          <li><span class="src">ENTRA</span>Sign-in from unknown device, MFA failed<em>Flagged</em></li>
+          <li><span class="src">M365</span>New mailbox forwarding rule created<em>Investigated</em></li>
+          <li><span class="src">FW</span>Outbound connection to a known bad IP<em>Blocked</em></li>
+          <li><span class="src">EDR</span>Laptop isolated after malware alert<em>Contained</em></li>
         </ul>
       </div>
       <figcaption class="sample">Illustration of a log search, not real customer data.</figcaption>
@@ -122,88 +322,105 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
   </div>
 </section>
 
-<style>
-.pains{background:var(--panel);border-block:1px solid var(--line)}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
-.note{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
-.note .n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--yel);color:#101418;font-weight:800;margin-bottom:14px}
-.note p{font-size:16.5px}
-@media(max-width:820px){.grid3{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band pains">
   <div class="wrap">
-    <h2>Sound familiar?</h2>
+    <span class="kicker">Sound familiar?</span>
+    <h2>Why most small and mid-sized businesses don't have a SIEM</h2>
     <div class="grid3">
-      <div class="note"><span class="n">!</span><p>SIEM quotes are priced on data volume, and the bill grows every month.</p></div>
-      <div class="note"><span class="n">!</span><p>Microsoft 365 only keeps most audit logs for a limited time, so the evidence can be gone when you need it.</p></div>
-      <div class="note"><span class="n">!</span><p>Logs that nobody reads don't stop anything.</p></div>
+      <div class="note"><span class="n">!</span><p>Traditional SIEM quotes are priced on data volume, so the bill grows every month and nobody can budget for it.</p></div>
+      <div class="note"><span class="n">!</span><p>Microsoft 365 only keeps most audit logs for a limited time, so the evidence can be gone when your insurer or an incident responder asks for it.</p></div>
+      <div class="note"><span class="n">!</span><p>A SIEM nobody watches doesn't stop anything, and hiring analysts to watch it isn't realistic at your size.</p></div>
     </div>
   </div>
 </section>
 
-<style>
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:34px;border-top:2px solid var(--ink)}
-.step{padding:22px 22px 6px 0}
-.step+.step{padding-left:22px;border-left:1px solid var(--line)}
-.step .k{font:500 13px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:8px}
-.step p{color:var(--soft);margin-top:8px}
-@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}.step+.step{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
-.get{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);margin-top:clamp(40px,5vw,64px);align-items:start}
-.get ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.get li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-weight:700}
-.get li span{display:block;font-weight:500;color:var(--soft);font-size:15px;margin-top:4px}
-@media(max-width:820px){.get{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.get ul{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="how">
-  <div class="wrap">
-    <h2>How it works</h2>
-    <div class="steps">
-      <div class="step"><div class="k">Step 1</div><h3>Connect</h3><p>We connect to Microsoft 365 and your existing security tools. Nothing to install on any device.</p></div>
-      <div class="step"><div class="k">Step 2</div><h3>Keep</h3><p>Your logs are kept and searchable inside your own tenant, so the history is there when someone asks.</p></div>
-      <div class="step"><div class="k">Step 3</div><h3>Watch</h3><p>Every alert in those logs is investigated and written up, around the clock.</p></div>
+<section class="band" id="asd">
+  <div class="wrap asd">
+    <div class="copy">
+      <span class="kicker">ASD Essentials</span>
+      <h2>What ASD Essentials means for your security logging</h2>
+      <p>In October 2026, ASD released the Essentials series, the successor to the Essential Eight. The Essential Eight is being phased out over the next couple of years, and the new framework is assessed by domain rather than a single maturity level.</p>
+      <p>One of those domains is visibility and response: collecting the right event logs in one place, keeping them, watching them and acting on what they show. The old Essential Eight said little about logging, so for many businesses this is the gap that shows up first.</p>
+      <p>The enterprise IT chapter is written for organisations with their own IT function, but ASD says its security outcomes apply to smaller organisations too. If your insurer, board or biggest clients already ask about the Essential Eight, expect them to start asking about this.</p>
     </div>
-    <div class="get">
-      <div><h2>What you get</h2><p style="color:var(--soft);margin-top:14px">The log history an insurer, auditor or incident responder asks for, kept and watched without a SIEM project.</p></div>
-      <ul>
-        <li>Searchable log history<span>Months of sign-ins, mailbox and admin activity.</span></li>
-        <li>Monthly logging report<span>Ready for audits and insurance renewals.</span></li>
-        <li>Investigated alerts<span>Every alert in the logs checked and written up.</span></li>
-        <li>Works alongside your MSP<span>No rip and replace. Your provider stays.</span></li>
+    <div class="box">
+      <h3>Where Vigilense fits</h3>
+      <ul class="chk">
+        <li>Centralised event logging from Microsoft 365, Entra ID, Defender, firewalls and more</li>
+        <li>Logs kept and searchable in your own environment, with a dated record</li>
+        <li>Every alert investigated 24/7, with real threats contained</li>
+        <li>Monthly reports you can hand to an assessor, insurer or board</li>
       </ul>
+      <p class="fine">Vigilense helps with the visibility and response domain. It isn't an ASD Essentials assessment or certification, and the other domains still sit with you and your MSP.</p>
     </div>
   </div>
 </section>
 
-<style>
-.book{background:var(--navy);color:#eef1f4}
-.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.book h2{color:#fff}
-.pilot{display:inline-block;background:var(--yel);color:#0A1628;font-weight:800;font-size:clamp(26px,3vw,34px);padding:6px 14px;border-radius:8px;margin:22px 0 14px}
-.book .lead{color:#b9c4ce;font-size:17.5px;max-width:30em}
-.book ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:#dfe5ea}
-.book li{display:flex;gap:10px}.book li::before{content:"✓";color:var(--yel);font-weight:800}
-form{background:#fff;color:#101418;border-radius:14px;padding:clamp(20px,3vw,30px);display:grid;gap:14px}
-form h3{font-size:21px}
-label{display:grid;gap:6px;font-weight:700;font-size:15px}
-input,select{font:500 16px Outfit,system-ui,sans-serif;min-height:48px;padding:0 12px;border:1.5px solid #c9d2da;border-radius:9px;background:#fff;color:#101418;width:100%}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
-@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
-form .btn{background:var(--yel);color:#0A1628;width:100%;margin-top:4px}
-.fine{font-size:13px;color:#4a5662}
-.err{color:#b3261e;font-size:14px;font-weight:600;min-height:1em}
-.done{display:none;text-align:left}
-.done.show{display:grid;gap:12px}
-@media(max-width:820px){.book .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">SIEM compared</span>
+    <h2>Vigilense vs a traditional SIEM</h2>
+    <p class="intro">You get what a SIEM is for, without building a SIEM project around it.</p>
+    <div class="rt">
+      <table>
+        <thead><tr><th scope="col"></th><th scope="col">Traditional SIEM</th><th scope="col" class="us">Vigilense</th></tr></thead>
+        <tbody>
+          <tr><td>How it's priced</td><td>By data volume, so the bill grows as you log more</td><td class="us">Per device, with no data or ingestion fees</td></tr>
+          <tr><td>Where logs live</td><td>Copied into the vendor's cloud</td><td class="us">Stay in your own environment and are queried in place</td></tr>
+          <tr><td>Who watches it</td><td>Your team, or analysts you hire</td><td class="us">Every alert investigated 24/7, with a person on call when it matters</td></tr>
+          <tr><td>Setup</td><td>Often a months-long project</td><td class="us">Connected in days, nothing to install on devices</td></tr>
+          <tr><td>What you get out of it</td><td>Dashboards someone has to read</td><td class="us">Investigated alerts, contained threats and a monthly report in plain English</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Log sources</span>
+    <h2>Centralise logs from 50+ security tools</h2>
+    <p class="intro">Microsoft 365 is where most businesses start, but Vigilense also brings in logs from your firewalls, endpoint, identity, cloud and email tools.</p>
+    <div class="ints">
+      <div class="int"><b>Microsoft</b><p>Microsoft 365<br>Entra ID<br>Defender<br>Sentinel</p></div>
+      <div class="int"><b>Firewall and network</b><p>Fortinet<br>Palo Alto<br>Cisco<br>Zscaler</p></div>
+      <div class="int"><b>Endpoint</b><p>CrowdStrike<br>SentinelOne<br>Carbon Black<br>Defender</p></div>
+      <div class="int"><b>Identity</b><p>Okta<br>Google Workspace<br>Duo<br>CyberArk</p></div>
+      <div class="int"><b>Cloud</b><p>AWS<br>Azure<br>Google Cloud<br>Cloudflare</p></div>
+    </div>
+    <div class="more">
+      <p>Using something not listed here? If it produces logs, we can usually connect it, and we'll tell you straight in the walkthrough if we can't.</p>
+      <a class="btn ghost" href="/platform/integrations/" data-cta="integrations">See all integrations</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">How it works</span>
+    <h2>How our managed SIEM works</h2>
+    <div class="steps">
+      <div class="step"><div class="k">Step 1</div><h3>Connect</h3><p>We connect to Microsoft 365 and your existing security tools. Nothing to install on any device, and your MSP stays.</p></div>
+      <div class="step"><div class="k">Step 2</div><h3>Keep</h3><p>Your event logs are kept in one place, inside your own environment, so the history is there when someone asks.</p></div>
+      <div class="step"><div class="k">Step 3</div><h3>Watch and respond</h3><p>Every alert in those logs is investigated around the clock, real threats are contained, and it's all written up.</p></div>
+    </div>
+    <div class="grid4" style="margin-top:clamp(36px,4vw,56px)">
+      <div class="note"><b>Searchable log history</b><p>Months of sign-in, mailbox, admin, firewall and endpoint activity in one search.</p></div>
+      <div class="note"><b>24/7 investigated alerts</b><p>Every alert checked and written up with a date and outcome.</p></div>
+      <div class="note"><b>Monthly logging report</b><p>Ready for audits, insurance renewals and ASD Essentials conversations.</p></div>
+      <div class="note"><b>Healthcare and aged care</b><p>Already protecting Australian healthcare and community services organisations.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="band book" id="book">
   <div class="wrap">
     <div>
-      <h2>Try it on your own Microsoft 365 for 30 days</h2>
+      <h2>Try it on your own logs for 30 days</h2>
       <div class="pilot">30-day free pilot</div>
-      <p class="lead">Start with a 15-minute walkthrough with our CTO. This is early access, so we're taking a small number of Australian businesses. If it fits, we connect to your tenant and start keeping your logs during the pilot.</p>
+      <p class="lead">Start with a 15-minute walkthrough with our CTO. If it fits, we connect to your Microsoft 365 and security tools and start keeping and watching your logs during the pilot.</p>
       <ul>
-        <li>No cost and no contract</li>
+        <li>No cost and no contract during the pilot</li>
         <li>Nothing installed on any device</li>
         <li>Your MSP and tools stay as they are</li>
       </ul>
@@ -230,63 +447,55 @@ form .btn{background:var(--yel);color:#0A1628;width:100%;margin-top:4px}
             <option>A mix of both</option><option>Nobody yet</option>
           </select>
         </label>
-        <input type="hidden" name="use_case" value="B-logs"><input type="hidden" name="inquiry_type" value="pmf-logs"><input type="hidden" name="_subject" value="New walkthrough request from vigilense.ai/logs (use case B)">
+        <input type="hidden" name="use_case" value="B-logs"><input type="hidden" name="inquiry_type" value="pmf-logs"><input type="hidden" name="page_version" value="v2"><input type="hidden" name="_subject" value="New walkthrough request from vigilense.ai/logs (use case B, v2)">
         <input type="hidden" name="utm_source" id="utm_source"><input type="hidden" name="utm_campaign" id="utm_campaign">
         <p class="err" id="err" role="alert"></p>
         <button class="btn" type="submit">Book a 15-minute walkthrough</button>
-        <p class="fine">We'll only use your details to arrange the walkthrough. See our <a href="https://vigilense.ai/privacy/">privacy policy</a>.</p>
+        <p class="fine">We'll only use your details to arrange the walkthrough. See our <a href="/privacy/">privacy policy</a>.</p>
       </div>
       <div class="done" id="done" aria-live="polite">
         <h3>Thanks, <span id="who-name"></span>.</h3>
-        <p id="calnote">A 15-minute walkthrough with our CTO is next.</p>
+        <p>A 15-minute walkthrough with our CTO is next. Pick a time that suits you.</p>
         <a class="btn" id="cal" href="#book" hidden>Open the booking calendar</a>
-        <p class="fine" id="nocal">Prefer email? Just reply to Bal's message and we'll sort a time.</p>
+        <p class="fine">Prefer email? We'll be in touch within one business day.</p>
       </div>
     </form>
   </div>
 </section>
 
-<style>
-.faq{max-width:820px}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;font-size:18px;min-height:44px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:24px;line-height:1;color:var(--slate)}
-details[open] summary::after{content:"–"}
-details p{padding:0 0 20px;color:var(--soft)}
-</style>
 <section class="band">
   <div class="wrap faq">
-    <h2>Questions</h2>
+    <h2>SIEM and logging questions</h2>
     <div style="margin-top:20px">
-      <details><summary>Is this a full SIEM?</summary><p>It covers log keeping, search and alert investigation for mid-sized businesses. If you need more, we'll say so on the call.</p></details>
-      <details><summary>Do you install anything?</summary><p>No. Vigilense connects to the tools you already have.</p></details>
-      <details><summary>Where does our data stay?</summary><p>Inside your own Microsoft tenant.</p></details>
-      <details><summary>What happens after the 30-day pilot?</summary><p>You decide whether to carry on. There's no contract, so if it isn't useful, we simply disconnect.</p></details>
+      <details><summary>Is Vigilense a full SIEM?</summary><p>It covers what most small and mid-sized businesses need a SIEM for: centralised logging, search, 24/7 alert investigation and response. If your requirements go further, we'll say so on the call.</p></details>
+      <details><summary>Does Vigilense help with ASD Essentials?</summary><p>Yes, with the visibility and response domain: centralised event logging, monitoring and response, plus reports you can show an assessor. It isn't an ASD Essentials assessment or certification, and the other domains still sit with you and your MSP.</p></details>
+      <details><summary>How is this different from the Essential Eight?</summary><p>ASD Essentials replaces the Essential Eight over a transition period. It covers more areas, including logging and monitoring, and rates each domain separately instead of giving one maturity level.</p></details>
+      <details><summary>How much does a SIEM cost for a small business?</summary><p>Traditional SIEMs are usually priced on data volume, which is hard to budget for. Vigilense is priced per device with no data or ingestion fees, and you'll know your monthly cost after the 15-minute walkthrough.</p></details>
+      <details><summary>Where are our logs stored?</summary><p>In your own environment. Vigilense queries them where they are instead of copying them into our cloud.</p></details>
+      <details><summary>Do you install anything?</summary><p>No. Vigilense connects to Microsoft 365 and the security tools you already have.</p></details>
+      <details><summary>What happens after the 30-day pilot?</summary><p>You decide whether to carry on. There's no contract during the pilot, so if it isn't useful, we simply disconnect.</p></details>
     </div>
   </div>
 </section>
 
-<style>
-footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
-footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
-footer a{color:var(--soft)}
-</style>
+</main>
+
 <footer>
   <div class="wrap">
     <span>© 2026 Vigilense AI. Melbourne, Australia.</span>
-    <nav><a href="https://vigilense.ai/">Home</a><a href="https://vigilense.ai/trust/">Trust</a><a href="https://vigilense.ai/privacy/">Privacy</a><a href="https://vigilense.ai/terms/">Terms</a></nav>
+    <nav><a href="/">Home</a><a href="/24-7/">24/7 monitoring</a><a href="/proof/">Security evidence</a><a href="/platform/integrations/">Integrations</a><a href="/trust/">Trust</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
   </div>
 </footer>
 
 <script>
 {
-  // Booking calendar link here when it exists; leave empty to hide the button.
   const BOOKING_URL = "https://tidycal.com/initialcall/meeting-with-vigilense";
   const q = new URLSearchParams(location.search);
   document.getElementById('utm_source').value = q.get('utm_source') || '';
   document.getElementById('utm_campaign').value = q.get('utm_campaign') || '';
+  document.querySelectorAll('[data-cta]').forEach(a => a.addEventListener('click', () => {
+    if (typeof gtag === 'function') gtag('event', 'cta_click', { cta: a.dataset.cta, page: 'logs' });
+  }));
   const f = document.getElementById('f');
   const err = document.getElementById('err');
   const sendBtn = f.querySelector('button[type=submit]');
@@ -305,7 +514,7 @@ footer a{color:var(--soft)}
       err.textContent = 'Something went wrong. Please try again, or email sales@vigilense.ai.';
       sendBtn.disabled = false; sendBtn.textContent = 'Book a 15-minute walkthrough'; return;
     }
-    if (typeof gtag === 'function') gtag('event', 'generate_lead', { use_case: 'B-logs' });
+    if (typeof gtag === 'function') gtag('event', 'generate_lead', { use_case: 'B-logs', page: 'logs' });
     document.getElementById('who-name').textContent = document.getElementById('name').value.trim().split(' ')[0];
     if (BOOKING_URL) { const c = document.getElementById('cal'); c.href = BOOKING_URL; c.hidden = false; }
     document.getElementById('ask').style.display = 'none';
