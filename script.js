@@ -291,6 +291,21 @@ if (contactForm) {
             });
             
             if (response.ok) {
+                // Analytics: demo/pilot/partner requests count as leads; SMS sign-ups are tracked separately.
+                if (typeof gtag === 'function') {
+                    const inquiry = formData.get('inquiry_type') || 'demo';
+                    if (inquiry === 'sms_opt_in') {
+                        gtag('event', 'sms_opt_in', { page: location.pathname });
+                    } else {
+                        gtag('event', 'generate_lead', {
+                            use_case: inquiry,
+                            page: location.pathname,
+                            team_size: formData.get('teamSize') || '',
+                            sms_consent: formData.get('sms_consent') === 'yes'
+                        });
+                    }
+                }
+
                 // Success state
                 submitBtn.textContent = 'Message Sent! ✓';
                 submitBtn.style.background = '#10b981';
