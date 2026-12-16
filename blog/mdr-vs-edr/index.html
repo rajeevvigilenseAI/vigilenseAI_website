@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LVJFHGM8EC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LVJFHGM8EC');
+    </script>
+    <script>(function(){try{var p=new URLSearchParams(location.search);if(p.has('lvv')){sessionStorage.removeItem('lapi_called_K1WqUfBv0O6DTWEW1NEg');sessionStorage.removeItem('lapi_left_K1WqUfBv0O6DTWEW1NEg');}}catch(e){}})();</script>
+    <!-- Leadsourcing Pixel Code -->
+    <script>!function(e,t,n,r){(n=e.createElement("script")).src="https://visitor.leadsourcing.co/n?tid="+t,(r=e.getElementsByTagName("script")[0]).parentNode.insertBefore(n,r)}(document,"K1WqUfBv0O6DTWEW1NEg");</script>
+    <!-- End Leadsourcing Pixel Code -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Vigilense AI" />
+    <meta property="og:title" content="MDR vs EDR: Why 24/7 Monitoring Beats Software-Only Security" />
+    <meta property="og:description" content="Comparing MDR and EDR? Discover why software alone isn't enough and how 24/7 managed detection and response gives your business expert protection." />
+    <meta property="og:url" content="https://vigilense.ai/blog/mdr-vs-edr/" />
+    <meta property="og:image" content="https://vigilense.ai/images/og-preview_new.png" />
+    <meta property="og:image:width" content="1424" />
+    <meta property="og:image:height" content="752" />
+    <meta property="og:image:alt" content="Vigilense AI - The Sovereign SOC. BYODb SIEM + Autonomous AI SOC Analyst." />
+    <meta property="og:locale" content="en_US" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MDR vs EDR: Why 24/7 Monitoring Beats Software-Only Security" />
+    <meta name="twitter:description" content="Comparing MDR and EDR? Discover why software alone isn't enough and how 24/7 managed detection and response gives your business expert protection." />
+    <meta name="twitter:image" content="https://vigilense.ai/images/og-preview_new.png" />
+    <meta name="twitter:image:alt" content="Vigilense AI dashboard showing autonomous SOC operations" />
+    <!-- Standard -->
+    <meta name="description" content="Comparing MDR and EDR? Discover why software alone isn't enough and how 24/7 managed detection and response gives your business expert protection." />
+    <meta name="author" content="Vigilense AI" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://vigilense.ai/blog/mdr-vs-edr/" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>MDR vs EDR: Why 24/7 Monitoring Beats Software-Only Security | Vigilense AI</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/theme.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .blog-post { padding: 140px 0 100px; }
+        .post-content { max-width: 720px; margin: 0 auto; }
+        .back-link { display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: #94A3B8; margin-bottom: 32px; transition: color 0.2s; text-decoration: none; }
+        .back-link:hover { color: #0A1628; }
+        .post-category { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.15em; color: #00D4AA; border: 1px solid #00D4AA; padding: 4px 10px; margin-bottom: 16px; background: rgba(0, 212, 170, 0.06); }
+        .post-header h1 { font-family: 'JetBrains Mono', monospace; font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; color: #0A1628; margin-bottom: 16px; letter-spacing: -0.03em; line-height: 1.15; }
+        .post-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: #94A3B8; margin-bottom: 32px; }
+        .post-meta span { margin: 0 8px; }
+        .post-divider { height: 1px; background: #E2E8F0; margin: 40px 0; border: none; }
+        .post-body { font-family: 'Outfit', sans-serif; font-size: 1.1rem; line-height: 1.8; color: #475569; }
+        .post-body p { margin-bottom: 24px; }
+        .post-body h2 { font-family: 'JetBrains Mono', monospace; font-size: 1.8rem; font-weight: 700; color: #0A1628; margin-top: 48px; margin-bottom: 24px; }
+        .post-body h3 { font-family: 'JetBrains Mono', monospace; font-size: 1.4rem; font-weight: 700; color: #0A1628; margin-top: 36px; margin-bottom: 20px; }
+        .post-body ul, .post-body ol { margin: 24px 0; padding-left: 32px; }
+        .post-body li { margin-bottom: 12px; color: #475569; }
+        .post-body code { font-family: 'JetBrains Mono', monospace; font-size: 0.9em; background: #F2F5F7; padding: 2px 6px; border-radius: 4px; color: #0A1628; }
+        .post-body pre { background: #F2F5F7; border: 1px solid #E2E8F0; border-radius: 8px; padding: 24px; overflow-x: auto; margin: 32px 0; }
+        .post-body pre code { background: transparent; padding: 0; color: #0A1628; font-size: 0.9rem; }
+        .post-body blockquote { border-left: 3px solid #0A1628; padding-left: 24px; margin: 32px 0; font-style: italic; color: #475569; }
+        .post-body table { width: 100%; border-collapse: collapse; margin: 32px 0; font-size: 0.98rem; }
+        .post-body th, .post-body td { border: 1px solid #E2E8F0; padding: 10px 14px; text-align: left; vertical-align: top; }
+        .post-body th { background: #F2F5F7; color: #0A1628; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
+        .post-body img { width: 100%; border-radius: 8px; margin: 32px 0; border: 1px solid #E2E8F0; }
+        .post-body a { color: #00B892; text-decoration: underline; }
+        .post-body a:hover { color: #00D4AA; }
+        .post-body strong { color: #0A1628; }
+        .post-cta { margin-top: 64px; padding: 32px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; text-align: center; }
+        .post-cta h3 { font-family: 'JetBrains Mono', monospace; font-size: 1.2rem; color: #0A1628; margin-bottom: 16px; }
+        .post-cta .btn { display: inline-block; padding: 12px 28px; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 700; background: #0A1628; color: #FFFFFF; border: none; border-radius: 4px; cursor: pointer; transition: all 0.2s; text-decoration: none; }
+        .post-cta .btn:hover { background: #0F1E36; box-shadow: 0 4px 20px rgba(10, 22, 40, 0.3); }
+        .author-card { margin-top: 48px; padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; display: flex; gap: 20px; align-items: center; }
+        .author-avatar { width: 64px; height: 64px; border-radius: 50%; background: #0A1628; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 1.5rem; font-weight: 700; color: #FFFFFF; flex-shrink: 0; }
+        .author-info h4 { font-family: 'JetBrains Mono', monospace; font-size: 1rem; color: #0A1628; margin-bottom: 4px; }
+        .author-info h4 a { color: inherit; text-decoration: none; }
+        .author-info .author-title { font-family: 'Outfit', sans-serif; font-size: 0.9rem; color: #94A3B8; margin-bottom: 8px; }
+        .author-info .author-bio { font-family: 'Outfit', sans-serif; font-size: 0.9rem; color: #475569; line-height: 1.6; }
+        @media (max-width: 768px) { .blog-post { padding: 120px 0 60px; } .post-content { max-width: 100%; } .post-body { font-size: 1rem; } .post-body h2 { font-size: 1.5rem; } .post-body h3 { font-size: 1.2rem; } .author-card { flex-direction: column; text-align: center; } .post-body table { display: block; overflow-x: auto; } }
+        @media (max-width: 480px) { .post-cta { padding: 24px 16px; } .author-card { padding: 20px; } }
+        .post-related { margin: 48px 0 32px; padding: 28px 24px; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; }
+        .post-related h2 { font-family: 'Outfit', sans-serif; font-size: 1.25rem; font-weight: 700; color: #0A1628; margin: 0 0 16px; }
+        .post-related ul { margin: 0 0 16px; padding-left: 20px; }
+        .post-related li { margin-bottom: 8px; line-height: 1.5; }
+        .post-related a { color: #0D9488; text-decoration: none; font-weight: 500; }
+        .post-related a:hover { text-decoration: underline; }
+        .post-related-products { font-size: 0.95rem; color: #475569; margin: 0; line-height: 1.6; }
+        .post-related-products a { color: #0D9488; font-weight: 500; text-decoration: none; }
+        .post-related-products a:hover { text-decoration: underline; }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "MDR vs EDR: Why 24/7 Monitoring Beats Software-Only Security",
+  "description": "Comparing MDR and EDR? Discover why software alone isn't enough and how 24/7 managed detection and response gives your business expert protection.",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "url": "https://vigilense.ai/blog/mdr-vs-edr/",
+  "image": "https://vigilense.ai/images/og-preview_new.png",
+  "author": {
+    "@type": "Person",
+    "name": "Bal Singh",
+    "url": "https://vigilense.ai/resources/team/#bal-singh"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Vigilense AI",
+    "url": "https://vigilense.ai",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://vigilense.ai/vigilense-logo.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://vigilense.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://vigilense.ai/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "MDR vs EDR: Why 24/7 Monitoring Beats Software-Only Security",
+      "item": "https://vigilense.ai/blog/mdr-vs-edr/"
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="nav-brand">
+                <img src="/vigilense-logo.png?v=2" alt="Vigilense AI - Autonomous Vigilance for Security Teams" class="logo-icon">
+                <span class="logo-text"><span class="logo-vigilense">Vigilense</span><span class="logo-ai"> AI</span></span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="/for-businesses/">For Businesses</a></li>
+                <li><a href="/mssp/">For MSSPs/Partners</a></li>
+                <li><a href="/platform/">Platform</a></li>
+                <li><a href="/pricing/">Pricing</a></li>
+                <li><a href="/compare/">Compare</a></li>
+                <li>
+                    <a href="/resources/">Resources</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/resources/">Resource Center</a></li>
+                        <li><a href="/resources/team/">Team</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                    </ul>
+                </li>
+                <li class="cta-nav"><a href="/demo/">Book a Demo</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <article class="blog-post">
+        <div class="container">
+            <div class="post-content">
+                <a href="/blog/" class="back-link">
+                    <span>&larr;</span>
+                    <span>Back to Blog</span>
+                </a>
+
+                <header class="post-header">
+                    <span class="post-category">Industry</span>
+                    <h1>MDR vs EDR: Why 24/7 Monitoring Beats Software-Only Security</h1>
+                    <div class="post-meta">
+                        <time datetime="2026-12-15">Dec 15, 2026</time>
+                        <span>&middot;</span>
+                        <span>6 min read</span>
+                        <span>&middot;</span>
+                        <span>By <a href="/resources/team/#bal-singh">Bal Singh</a></span>
+                    </div>
+                </header>
+
+                <div class="post-related">
+                    <h2>Related articles</h2>
+                    <ul>
+                        <li><a href="/blog/mdr-vs-soc-as-a-service/">MDR vs SOC as a Service</a></li>
+                        <li><a href="/blog/what-does-an-mdr-service-include/">What does an MDR service include?</a></li>
+                        <li><a href="/resources/enterprise-grade-mdr-vs-antivirus/">Enterprise-grade MDR vs antivirus</a></li>
+                        <li><a href="/blog/defender-for-business-soc/">Defender for Business SOC guide</a></li>
+                    </ul>
+                    <p class="post-related-products">Explore: <a href="/platform/byodb-siem/">BYODb SIEM</a>, <a href="/platform/ai-soc-analyst/">AI SOC Analyst</a>.</p>
+                </div>
+
+                <hr class="post-divider">
+
+                <div class="post-body">
+<p>For many Australian business owners, the assumption is that buying security software, like an Endpoint Detection and Response (EDR) tool, is enough to stop attackers. In reality, software is just a tool, and a tool without a skilled operator can leave threats unnoticed.</p>
+
+<p>Many businesses pay for security licences but lack the people to interpret the alerts. This guide breaks down the key differences between EDR and Managed Detection and Response (MDR) so you can decide how best to protect your infrastructure.</p>
+
+<div>
+<h2>TL;DR</h2>
+<ul>
+<li>EDR is a software tool that records endpoint behaviour for detection and investigation.</li>
+<li>MDR is a service that combines technology, threat intelligence and 24/7 monitoring to actively hunt and stop threats.</li>
+<li>EDR provides the data; MDR provides the analysis and the big calls at 2am.</li>
+<li>Many Australian SMEs lack the internal SOC (Security Operations Center) team needed to manage EDR effectively.</li>
+<li><a href="/">Vigilense AI</a> adds AI-powered, 24/7 detection and response on top of your existing security stack.</li>
+</ul>
+</div>
+
+<h2 id="what-is-comparing-mdr-and-edr">What does comparing MDR and EDR involve?</h2>
+<p>Comparing MDR and EDR means evaluating whether your business needs a self-managed software tool (EDR) or an outsourced security service (MDR) to protect your digital assets.</p>
+
+<p>While EDR provides visibility into what is happening on your laptops and servers, MDR is the active management layer that makes sure those events are reviewed, prioritised and dealt with. Without that layer, EDR alerts often become noise that overwhelms IT staff, leading to alert fatigue where critical warnings get missed.</p>
+
+<ul>
+<li><a href="#why-is-comparing-mdr-and-edr-important">Why does the difference between MDR and EDR matter?</a></li>
+<li><a href="#how-does-comparing-mdr-and-edr-work">How do MDR and EDR work?</a></li>
+<li><a href="#what-are-the-benefits-of-comparing-mdr-and-edr">What are the benefits of adding MDR to EDR?</a></li>
+<li><a href="#how-do-you-implement-mdr-for-your-business">How do you implement MDR for your business?</a></li>
+<li><a href="#edr-vs-mdr-comparison">EDR vs MDR: The Core Differences</a></li>
+<li><a href="#what-are-common-mistakes">What are common mistakes?</a></li>
+<li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+</ul>
+
+<h2 id="why-is-comparing-mdr-and-edr-important">Why does the difference between MDR and EDR matter?</h2>
+<p>Understanding the difference matters because cyber threats don't keep business hours. <a href="https://www.ibm.com/reports/data-breach" target="_blank" rel="noopener noreferrer">IBM's Cost of a Data Breach Report</a> consistently shows that the longer a breach goes unidentified and uncontained, the more it costs.</p>
+
+<p>If you rely solely on EDR, you are relying on your internal team to catch an alert the moment it happens. If that alert fires on a Saturday night, your business may stay exposed until Monday morning. Comparing these two models shows that security is not just about the software you buy, but the response capability you have.</p>
+
+<div>
+<h3>What is EDR?</h3>
+<p>Endpoint Detection and Response (EDR) is a cybersecurity technology that continuously monitors end-user devices to detect and respond to threats like ransomware and malware.</p>
+</div>
+
+<div>
+<h3>What is MDR?</h3>
+<p>Managed Detection and Response (MDR) is a security service that provides 24/7 threat hunting, monitoring and incident response on your behalf.</p>
+</div>
+
+<h2 id="how-does-comparing-mdr-and-edr-work">How do MDR and EDR work?</h2>
+<p>EDR works by collecting telemetry, such as logs of processes, network connections and file changes, from your endpoints. It is essentially a flight recorder for your computers.</p>
+
+<p>MDR works by analysing that EDR data alongside other sources, such as Microsoft 365 logs, firewall data and identity providers. When a threat is detected, an MDR service doesn't just send you an email; it acts to contain it, for example by isolating a device or blocking an account, and investigates the root cause.</p>
+
+<h2 id="what-are-the-benefits-of-comparing-mdr-and-edr">What are the benefits of adding MDR to EDR?</h2>
+<ul>
+<li>Faster detection of threats.</li>
+<li>Less alert fatigue for your internal IT team.</li>
+<li>Support for cyber insurance expectations around 24/7 monitoring.</li>
+<li>Security expertise without the cost of hiring a full SOC team.</li>
+<li>Proactive threat hunting rather than just reactive alerting.</li>
+<li>Better correlation across the tools in your security stack.</li>
+</ul>
+
+<h2 id="how-do-you-implement-mdr-for-your-business">How do you implement MDR for your business?</h2>
+<h3>Step 1: Audit your current stack</h3>
+<p>List the security tools you currently pay for, including Microsoft 365, EDR and firewalls. Many businesses pay for features they aren't using effectively.</p>
+
+<h3>Step 2: Identify your coverage gaps</h3>
+<p>Ask yourself: "If an alert triggers at 2am on a Saturday, who sees it?" If the answer is "no one", you have a coverage gap that needs attention.</p>
+
+<h3>Step 3: Define your response requirements</h3>
+<p>Decide what level of autonomy you want your security partner to have. Do you want them to block threats automatically, or do you want a phone call first?</p>
+
+<h3>Step 4: Integrate with your MSP</h3>
+<p>Make sure your MDR provider works alongside your existing Managed Service Provider (MSP). <a href="/">Vigilense AI</a> connects to Microsoft 365 by API, with nothing to rip and replace and no new agents, so it adds to your IT support rather than replacing it.</p>
+
+<h3>Step 5: Test and refine</h3>
+<p>Ask for a trial or pilot so you can see how real alerts are handled before you commit to a long-term contract.</p>
+
+<h2 id="edr-vs-mdr-comparison">EDR vs MDR: The Core Differences</h2>
+<table>
+<thead>
+<tr>
+<th>Aspect</th>
+<th>EDR (Tool)</th>
+<th>MDR (Service)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary focus</td>
+<td>Visibility and logging</td>
+<td>Detection and response</td>
+</tr>
+<tr>
+<td>Resource requirement</td>
+<td>High (requires internal team)</td>
+<td>Low (managed for you)</td>
+</tr>
+<tr>
+<td>Availability</td>
+<td>Usually business hours</td>
+<td>24/7</td>
+</tr>
+<tr>
+<td>Threat hunting</td>
+<td>Manual</td>
+<td>Automated plus human</td>
+</tr>
+<tr>
+<td>Cost model</td>
+<td>Licence-based</td>
+<td>Service subscription</td>
+</tr>
+</tbody>
+</table>
+
+<h3>Example</h3>
+<p><strong>Weak:</strong> Your IT team receives hundreds of EDR alerts a week. They can't get through them all, and the one real ransomware alert sits unseen until Monday.</p>
+<p><strong>Strong:</strong> An MDR service triages those alerts around the clock, contains the genuine incident straight away and only brings your team the few alerts that need their attention.</p>
+
+<h2 id="what-are-common-mistakes">What are common mistakes?</h2>
+<ul>
+<li>Assuming EDR is a set-and-forget solution.</li>
+<li>Underestimating the volume of noise generated by modern security tools.</li>
+<li>Failing to combine Microsoft 365 logs with endpoint data.</li>
+<li>Ignoring the need for a human in the loop for complex decisions.</li>
+<li>Choosing a provider that doesn't understand the Australian regulatory landscape (such as NDIS or aged care requirements).</li>
+</ul>
+
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3>Does EDR replace antivirus?</h3>
+<p>EDR is generally seen as the modern evolution of antivirus. It provides deeper visibility and behavioural analysis beyond simple signature matching.</p>
+
+<h3>Can I do MDR myself?</h3>
+<p>Technically yes, if you have a 24/7 Security Operations Center (SOC) team. For most Australian businesses this is cost-prohibitive, which makes a managed service the practical choice.</p>
+
+<h3>Do I need to replace my MSP?</h3>
+<p>No. An MDR service can handle security monitoring while your MSP handles infrastructure support.</p>
+
+<h3>Is MDR expensive?</h3>
+<p>Compare the subscription with the potential cost of a breach and of staffing your own 24/7 team. Also check how a provider charges for data: Vigilense AI has zero ingestion fees, and your data never leaves your environment.</p>
+
+<h3>What tools does Vigilense AI work with?</h3>
+<p>Vigilense AI connects to Microsoft 365 by API and focuses on the stack you already pay for. You can also bring your own database, such as Snowflake or BigQuery.</p>
+
+<div>
+<h2>Key Takeaways</h2>
+<ul>
+<li>✓ EDR is the eyes (visibility), while MDR is the brain (analysis and response).</li>
+<li>✓ Don't let your security alerts wait for Monday morning.</li>
+<li>✓ Outsourcing monitoring lets your internal IT focus on growth, not firefighting.</li>
+<li>✓ Expertise is needed to interpret and act on alerts.</li>
+</ul>
+</div>
+
+<p>The choice between EDR and MDR is really a question of whether you have the internal resources to manage the technology you've bought. For many midsize organisations, adding an MDR layer is the most efficient way to reach enterprise-grade security.</p>
+
+<p>If you want to see how your current security stack measures up, talk to <a href="/">Vigilense AI</a>. Let us handle the 2am alerts so you don't have to.</p>
+                </div>
+
+                <hr class="post-divider">
+
+                <div class="post-cta">
+                    <h3>See how Vigilense AI can help your team.</h3>
+                    <a href="/demo/" class="btn">Book a Demo</a>
+                </div>
+
+                <div class="author-card">
+                    <div class="author-avatar">BS</div>
+                    <div class="author-info">
+                        <h4><a href="/resources/team/#bal-singh">Bal Singh</a></h4>
+                        <div class="author-title">Co-founder &amp; CTO</div>
+                        <div class="author-bio">15+ years designing and operating enterprise SOC infrastructure, leading SIEM architecture and automated detection pipelines.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="/" class="nav-brand">
+                        <img src="/vigilense-logo.png?v=2" alt="Vigilense AI - Autonomous Vigilance for Security Teams" class="logo-icon" loading="lazy">
+                        <span class="logo-text"><span class="logo-vigilense">Vigilense</span><span class="logo-ai"> AI</span></span>
+                    </a>
+                    <p>The Sovereign SOC</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="/platform/ai-soc-analyst/">AI SOC Analyst</a></li>
+                            <li><a href="/platform/byodb-siem/">BYODb SIEM</a></li>
+                            <li><a href="/platform/integrations/">Integrations</a></li>
+                            <li><a href="/pricing/">Pricing</a></li>
+                            <li><a href="/#how-it-works">How It Works</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="/careers/">Careers</a></li>
+                            <li><a href="/security/">About & Security</a></li>
+                            <li><a href="/trust/">Trust Center</a></li>
+                            <li><a href="/demo/">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="/why-now/">Why Now</a></li>
+                            <li><a href="/blog/">Blog & News</a></li>
+                            <li><a href="/resources/what-is-byodb-siem/">What is BYODb SIEM?</a></li>
+                            <li><a href="/resources/what-is-sovereign-soc/">What is a Sovereign SOC?</a></li>
+                            <li><a href="/resources/what-is-ai-soc-analyst/">What is an AI SOC Analyst?</a></li>
+                            <li><a href="/resources/siem-buyers-guide/">SIEM Buyer's Guide</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal & Security</h4>
+                        <ul>
+                            <li><a href="/trust/">Trust Center</a></li>
+                            <li><a href="/security/">Security</a></li>
+                            <li><a href="/privacy/">Privacy Policy</a></li>
+                            <li><a href="/terms/">Terms of Service</a></li>
+                            <li><a href="/disclaimer/">Disclaimer</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Vigilense AI. All rights reserved.</p>
+                    <div class="footer-legal-links">
+                        <a href="/privacy/">Privacy</a>
+                        <a href="/terms/">Terms</a>
+                        <a href="/disclaimer/">Disclaimer</a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer-tagline">Autonomous vigilance for modern security teams.</p>
+        </div>
+    </footer>
+
+    <script src="/script.js" defer></script>
+</body>
+</html>
