@@ -33,9 +33,24 @@
             '/blog-zero-to-detection.html': 'https://vigilense.ai/blog/zero-to-detection/',
             '/blog-sovereign-over-scale.html': 'https://vigilense.ai/blog/sovereign-over-scale/',
             '/blog-byodb-architecture.html': 'https://vigilense.ai/resources/byodb-architecture/',
-            '/blog-sovereign-soc.html': 'https://vigilense.ai/blog/sovereign-soc/'
+            '/blog-sovereign-soc.html': 'https://vigilense.ai/blog/sovereign-soc/',
+            '/blog/how-ai-investigates-a-security-alert-step-by-step/': 'https://vigilense.ai/blog/ai-threat-investigation-guide/',
+            '/blog/roi-switching-siem-providers/7-key-metrics/': 'https://vigilense.ai/blog/roi-switching-siem-providers/',
+            '/blog/pricing-transparency/': 'https://vigilense.ai/pricing/',
+            '/cost-simulator/': 'https://vigilense.ai/pricing/'
         };
-        var dest = redirects[location.pathname];
+        // Normalise mistyped URLs: lowercase, collapse "--", add the trailing slash.
+        var path = location.pathname;
+        var norm = path.toLowerCase().replace(/-{2,}/g, '-');
+        if (!/\/$/.test(norm) && !/\.[a-z0-9]+$/.test(norm)) norm += '/';
+        var dest = redirects[path] || redirects[norm];
+        // Mistyped variant of a URL (case, "--", missing slash): try the clean form once.
+        if (!dest && norm !== path) dest = norm;
+        // Unknown sub-path under a post (e.g. /blog/post/extra/): send to the post.
+        if (!dest) {
+            var m = norm.match(/^\/(blog|resources)\/([a-z0-9-]+)\/.+$/);
+            if (m) dest = '/' + m[1] + '/' + m[2] + '/';
+        }
         if (dest) {
             location.replace(dest);
         }
