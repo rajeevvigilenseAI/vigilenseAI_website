@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Managed detection and response (MDR) for Australian businesses, with 24/7 threat monitoring across Microsoft 365 and 50+ security tools. Works alongside your MSP. Melbourne team, see your risks in 14 days." />
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="googlebot" content="noindex, nofollow">
+    <meta property="og:title" content="Agentic MDR with Human Approval | Vigilense AI">
+    <meta property="og:description" content="Agentic MDR for Australian businesses and MSPs: AI agents investigate every alert 24/7, our Melbourne team approves critical actions, and there are no ingestion fees. Try it free for 14 days.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vigilense.ai/platform/agentic-mdr/">
+    <meta property="og:image" content="https://vigilense.ai/images/og-preview_new.png">
+    <meta property="og:image:width" content="1424">
+    <meta property="og:image:height" content="752">
+    <meta property="og:image:alt" content="Vigilense AI: managed detection and response for Australian businesses">
+    <meta property="og:locale" content="en_AU">
+    <meta property="og:site_name" content="Vigilense AI">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Agentic MDR with Human Approval | Vigilense AI">
+    <meta name="twitter:description" content="Agentic MDR for Australian businesses and MSPs: AI agents investigate every alert 24/7, our Melbourne team approves critical actions, and there are no ingestion fees. Try it free for 14 days.">
+    <meta name="twitter:image" content="https://vigilense.ai/images/og-preview_new.png">
+    <meta name="twitter:image:alt" content="Vigilense AI: managed detection and response for Australian businesses">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>[PREVIEW] Agentic MDR with Human Approval | Vigilense AI</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/theme.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,800,700,500,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+        <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,800,700,500,400&display=swap" rel="stylesheet">
+    </noscript>
+
+    <style>
+
+/* Home page content styles. Scoped to main.v2 so the shared navbar and footer (styles.css + theme.css) render exactly as before. */
+main.v2{--bg:#FAFAF8;--ink:#0F1419;--soft:#475569;--line:#E2E8F0;--panel:#F2F5F7;--slate:#00927A;--yel:#00D4AA;--paper:#FFFFFF;--navy:#0A1628;
+  display:block;padding-top:64px;background:var(--bg);color:var(--ink);font:16.5px/1.6 Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main.v2 *{box-sizing:border-box;min-width:0}
+main.v2 h1,main.v2 h2,main.v2 h3{font-family:Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;color:inherit;letter-spacing:-.01em}
+main.v2 a{color:inherit}
+main.v2 form a{text-decoration:underline}
+main.v2 .glinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+main.v2 .glinks a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--paper);font-weight:700;font-size:15.5px;line-height:1.35}
+main.v2 .glinks a span{display:block;font-weight:500;color:var(--soft);font-size:14.5px;margin-top:6px}
+main.v2 .glinks a:hover{border-color:var(--yel)}
+@media(max-width:980px){main.v2 .glinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){main.v2 .glinks{grid-template-columns:minmax(0,1fr)}}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+main.v2 h1,main.v2 h2,main.v2 h3{line-height:1.08;text-wrap:balance;margin:0;font-weight:800;letter-spacing:-.01em}
+main.v2 h2{font-size:clamp(28px,3.4vw,40px)}
+main.v2 h3{font-size:19px;line-height:1.3;font-weight:700}
+main.v2 p{margin:0}
+main.v2 .wrap{max-width:1180px;margin:0 auto}
+main.v2 .band{padding:clamp(40px,5.5vw,84px) max(5vw,16px)}
+main.v2 .sbl{margin-top:18px;font-size:16px;color:var(--soft)}
+main.v2 .sbl a{color:var(--slate);font-weight:600;text-decoration:underline}
+main.v2 .ins{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:#E8F8F5;border-radius:12px;padding:22px 24px}
+main.v2 .ins b{display:block;font-size:17px;margin-bottom:4px}
+main.v2 .ins p{color:var(--soft);font-size:15.5px;max-width:44em}
+main.v2 .kicker{font:500 13px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:12px;display:block}
+main.v2 .intro{color:var(--soft);font-size:18px;max-width:40em;margin-top:14px}
+main.v2 .vbtn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--navy);color:#fff;font:600 16px Outfit,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
+main.v2 .vbtn:hover{filter:brightness(1.08)}
+main.v2 .ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+main.v2 a:focus-visible,main.v2 .vbtn:focus-visible,main.v2 select:focus-visible,main.v2 input:focus-visible,main.v2 summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){main.v2 *::before,main.v2 *::after{animation:none!important;transition:none!important}
+html{scroll-behavior:auto}}
+main.v2 .vhero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+main.v2 .tag{display:inline-block;font:500 13px "JetBrains Mono",monospace;color:var(--slate);background:rgba(0,212,170,.1);border:1px solid rgba(0,212,170,.3);padding:5px 10px;border-radius:6px;margin-bottom:18px}
+main.v2 .vhero h1{font-size:clamp(36px,4.8vw,56px)}
+main.v2 .vhero h1 mark{background:none;color:var(--slate)}
+main.v2 .vhero .sub{font-size:19px;color:var(--soft);margin:22px 0 28px;max-width:34em}
+main.v2 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+main.v2 .ticks{display:flex;flex-wrap:wrap;gap:8px 22px;margin:26px 0 0;padding:0;list-style:none;font-size:15px;font-weight:600}
+main.v2 .ticks li{display:flex;gap:8px;align-items:center}
+main.v2 .ticks li::before,main.v2 .chk li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m5 9.2 2.6 2.6L13 6.4' fill='none' stroke='%23101418' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat;flex:none;margin-top:3px}
+@media(max-width:900px){main.v2 .vhero{grid-template-columns:minmax(0,1fr)}}
+main.v2 .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 60px rgba(10,22,40,.12);padding:22px}
+main.v2 .card-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:14px}
+main.v2 .card-top b{display:block;font-size:17px}
+main.v2 .card-top small{color:var(--soft);font-size:13px}
+main.v2 .stamp{flex:none;transform:rotate(-5deg);border:2px solid var(--slate);color:var(--slate);border-radius:8px;padding:3px 9px;font-size:12px;font-weight:800}
+main.v2 .tl{list-style:none;margin:6px 0 0;padding:0}
+main.v2 .tl li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-bottom:1px dashed var(--line);font-size:15px}
+main.v2 .tl li:last-child{border-bottom:0}
+main.v2 .who{font:700 11px "JetBrains Mono",monospace;padding:3px 7px;border-radius:5px;letter-spacing:.02em}
+main.v2 .who.wai{background:rgba(0,212,170,.14);color:#00664f}
+main.v2 .who.ppl{background:var(--navy);color:#fff}
+main.v2 .tl time{font:500 12.5px "JetBrains Mono",monospace;color:var(--soft)}
+main.v2 .fine{font-size:13px;color:var(--soft)}
+main.v2 .card .fine{margin-top:12px}
+main.v2 .strip{border-block:1px solid var(--line);background:var(--paper);padding:22px max(5vw,16px)}
+main.v2 .strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 40px;justify-content:center}
+main.v2 .strip span.lbl{font-size:14px;font-weight:600;color:var(--soft)}
+main.v2 .strip a{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:var(--soft);font-size:12px}
+main.v2 .strip img{height:34px;width:auto}
+main.v2 .pains{background:var(--panel)}
+main.v2 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+main.v2 .note{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+main.v2 .note .n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--yel);color:#101418;font-weight:800;margin-bottom:14px}
+@media(max-width:820px){main.v2 .grid3{grid-template-columns:minmax(0,1fr)}}
+main.v2 .grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+main.v2 .uc{display:flex;flex-direction:column;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+main.v2 .uc:hover{border-color:var(--yel);transform:translateY(-2px)}
+main.v2 .uc .k{font:500 12.5px "JetBrains Mono",monospace;color:var(--slate)}
+main.v2 .uc h3{font-size:22px}
+main.v2 .uc p{color:var(--soft)}
+main.v2 .uc .go{margin-top:auto;padding-top:8px;font-weight:700;color:var(--slate)}
+@media(max-width:760px){main.v2 .grid4{grid-template-columns:minmax(0,1fr)}}
+main.v2 .ints{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+main.v2 .int{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--paper)}
+main.v2 .int b{display:block;font:500 12.5px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:10px}
+main.v2 .int p{font-weight:600;font-size:15.5px;line-height:1.7}
+main.v2 .more{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:22px}
+main.v2 .more p{color:var(--soft);max-width:44em}
+@media(max-width:980px){main.v2 .ints{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){main.v2 .ints{grid-template-columns:repeat(2,minmax(0,1fr))}}
+main.v2 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+main.v2 .col{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--paper)}
+main.v2 .col.dark{background:var(--navy);color:#eef1f4;border-color:var(--navy)}
+main.v2 .col.dark .chk li{color:#dfe5ea}
+main.v2 .col h3{font-size:21px;margin-bottom:14px}
+main.v2 .chk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+main.v2 .chk li{display:flex;gap:10px}
+@media(max-width:820px){main.v2 .split{grid-template-columns:minmax(0,1fr)}}
+main.v2 .rt{overflow-x:auto;margin-top:30px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+main.v2 .rt table{width:100%;min-width:640px;border-collapse:collapse;font-size:15.5px}
+main.v2 .rt th,main.v2 .rt td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+main.v2 .rt tr:last-child td{border-bottom:0}
+main.v2 .rt thead th{font:700 13px "JetBrains Mono",monospace;color:var(--soft);background:var(--panel)}
+main.v2 .rt thead th.us{background:var(--navy);color:#fff}
+main.v2 .rt td.us{background:rgba(0,212,170,.08)}
+main.v2 .rt td:first-child{font-weight:600;width:38%}
+main.v2 .rt td{color:var(--soft)}
+main.v2 .rt .y{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--yel);color:#101418;font-weight:800;font-size:13px}
+main.v2 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:34px;border-top:2px solid var(--ink)}
+main.v2 .step{padding:22px 22px 6px 0}
+main.v2 .step+.step{padding-left:22px;border-left:1px solid var(--line)}
+main.v2 .step .k{font:500 13px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:8px}
+main.v2 .step p{color:var(--soft);margin-top:8px}
+@media(max-width:820px){main.v2 .steps{grid-template-columns:minmax(0,1fr)}
+main.v2 .step+.step{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+main.v2 .au{background:var(--panel)}
+main.v2 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+main.v2 .fact{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
+main.v2 .fact b{display:block;font-size:17px;margin-bottom:6px}
+main.v2 .fact p{color:var(--soft);font-size:15.5px}
+@media(max-width:980px){main.v2 .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){main.v2 .facts{grid-template-columns:minmax(0,1fr)}}
+main.v2 .stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+main.v2 .story{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--paper)}
+main.v2 .story .t{font:500 12.5px "JetBrains Mono",monospace;color:var(--slate)}
+main.v2 .story img{height:30px;width:auto;margin:14px 0}
+main.v2 .story p{color:var(--soft)}
+@media(max-width:760px){main.v2 .stories{grid-template-columns:minmax(0,1fr)}}
+main.v2 .price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+main.v2 .price ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+main.v2 .price li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-weight:700;background:var(--paper)}
+main.v2 .price li span{display:block;font-weight:500;color:var(--soft);font-size:15px;margin-top:4px}
+@media(max-width:820px){main.v2 .price{grid-template-columns:minmax(0,1fr)}}
+main.v2 .book{background:var(--navy);color:#eef1f4}
+main.v2 .book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+main.v2 .book h2{color:#fff}
+main.v2 .pilot{display:inline-block;background:var(--yel);color:#0A1628;font-weight:800;font-size:clamp(26px,3vw,34px);padding:6px 14px;border-radius:8px;margin:22px 0 14px}
+main.v2 .book .lead{color:#b9c4ce;font-size:17.5px;max-width:30em}
+main.v2 .book ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:#dfe5ea}
+main.v2 .book ul li{display:flex;gap:10px}
+main.v2 .book ul li::before{content:"✓";color:var(--yel);font-weight:800}
+main.v2 form{background:#fff;color:#101418;border-radius:14px;padding:clamp(20px,3vw,30px);display:grid;gap:14px}
+main.v2 form h3{font-size:21px}
+main.v2 label{display:grid;gap:6px;font-weight:700;font-size:15px}
+main.v2 input,main.v2 select{font:500 16px Outfit,system-ui,sans-serif;min-height:48px;padding:0 12px;border:1.5px solid #c9d2da;border-radius:9px;background:#fff;color:#101418;width:100%}
+main.v2 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+main.v2 form .vbtn{background:var(--yel);color:#0A1628;width:100%;margin-top:4px}
+main.v2 .err{color:#b42318;font-weight:600;font-size:14.5px;min-height:0}
+main.v2 .err:empty{display:none}
+main.v2 .done{display:none;gap:14px}
+main.v2 .done.show{display:grid}
+@media(max-width:860px){main.v2 .book .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){main.v2 .two{grid-template-columns:minmax(0,1fr)}}
+main.v2 .faq{max-width:820px}
+main.v2 details{border-bottom:1px solid var(--line)}
+main.v2 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;font-size:18px;min-height:44px}
+main.v2 summary::-webkit-details-marker{display:none}
+main.v2 summary::after{content:"+";font-size:24px;line-height:1;color:var(--slate)}
+main.v2 details[open] summary::after{content:"–"}
+main.v2 details p{padding:0 0 20px;color:var(--soft)}
+main.v2 .msp{border-top:1px solid var(--line)}
+main.v2 .msp .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+main.v2 .msp p{color:var(--soft);max-width:42em;margin-top:8px}
+    </style>
+
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://vigilense.ai/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Platform",
+   "item": "https://vigilense.ai/platform/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Agentic MDR",
+   "item": "https://vigilense.ai/platform/agentic-mdr/"
+  }
+ ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is agentic MDR?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Managed detection and response where AI agents do the investigative work: they pick up each alert, gather evidence from your tools, decide what happened and recommend or take a response. People stay in charge of the critical calls. At Vigilense, those calls are made by our Melbourne team."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which actions does the AI take on its own?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only the routine actions you approve at the start, such as ending a risky session. Anything critical, like disabling an executive's account or isolating a server, is checked by a person in our Melbourne team before it happens."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it replace my MSP or IT team?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Vigilense handles detection, investigation and first response. Your MSP or IT team keeps running your systems and gets a clear note on what to fix after an incident."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does it connect to?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoft 365, Defender, Entra ID and more than 50 other sources, including EDR, email security, cloud platforms and the databases where you already keep logs. There's nothing to install on staff devices."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do we pay to send our logs to you?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Detection runs against data where it already lives, so there are no ingestion fees and no bill that grows with log volume."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do we try it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Book a 15-minute call. If it's a fit, a 14-day pilot runs on your own Microsoft 365 with no contract, so you can judge the results before paying anything."
+   }
+  }
+ ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Service",
+ "name": "Vigilense agentic MDR",
+ "serviceType": "Managed detection and response",
+ "url": "https://vigilense.ai/platform/agentic-mdr/",
+ "provider": {
+  "@type": "Organization",
+  "name": "Vigilense AI",
+  "url": "https://vigilense.ai/"
+ },
+ "areaServed": {
+  "@type": "Country",
+  "name": "Australia"
+ },
+ "description": "Agentic MDR for Australian businesses and MSPs: AI agents investigate every alert 24/7, our Melbourne team approves critical actions, and there are no ingestion fees. Try it free for 14 days."
+}
+    </script>
+</head>
+<body>
+
+    <!-- ========================================
+         SECTION 1: NAVIGATION
+         ======================================== -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="nav-brand">
+                <img src="/vigilense-logo.png?v=2" alt="Vigilense AI - Autonomous Vigilance for Security Teams" class="logo-icon" width="56" height="56">
+                <span class="logo-text"><span class="logo-vigilense">Vigilense</span><span class="logo-ai"> AI</span></span>
+            </a>
+            <ul class="nav-menu">
+                <li>
+                    <a href="/for-businesses/">Businesses</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/small-business/">Small business</a></li>
+                        <li><a href="/for-businesses/">Mid-sized business</a></li>
+                    </ul>
+                </li>
+                <li><a href="/mssp/">Partners</a></li>
+                <li><a href="/platform/">Platform</a></li>
+                <li><a href="/pricing/">Pricing</a></li>
+                <li>
+                    <a href="/resources/">Resources</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/resources/">Resource Center</a></li>
+                        <li><a href="/compare/">Compare</a></li>
+                        <li><a href="/resources/ai-soc-analyst-support/">AI SOC + Human Teams</a></li>
+                        <li><a href="/resources/team/">Team</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                    </ul>
+                </li>
+                <li class="cta-nav"><a href="/demo/">Book a Demo</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="v2">
+<style>
+main.v2 .crumbs{font:500 13px "JetBrains Mono",monospace;color:var(--soft);margin-bottom:16px}
+main.v2 .crumbs a{color:var(--soft);text-decoration:none}
+main.v2 .crumbs a:hover{color:var(--slate)}
+main.v2 .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:26px;counter-reset:f}
+main.v2 .flow .st{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 14px}
+main.v2 .flow .st b{display:block;font-size:15.5px;margin-bottom:6px}
+main.v2 .flow .st p{font-size:14px;color:var(--soft);margin:0}
+main.v2 .flow .st .lab{font:600 11px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-d,#0a8f74);margin-bottom:8px;display:block}
+main.v2 .flow .st.hum{border-color:var(--slate);box-shadow:inset 0 0 0 1px var(--slate)}
+main.v2 .flow .st:not(:last-child)::after{content:"\2192";position:absolute;right:-10px;top:50%;transform:translate(50%,-50%);color:var(--soft);font-size:16px}
+@media (max-width:860px){main.v2 .flow{grid-template-columns:1fr} main.v2 .flow .st:not(:last-child)::after{content:"\2193";right:50%;top:auto;bottom:-14px;transform:translate(50%,50%)}}
+main.v2 #what .fact a,main.v2 #ways .fact a{color:var(--slate);font-weight:600;white-space:nowrap}
+main.v2 .tl .who.ok{background:rgba(0,212,170,.14);color:var(--slate)}
+</style>
+
+<section class="band">
+  <div class="wrap vhero">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/platform/">Platform</a> / Agentic MDR</nav>
+      <span class="tag">Agentic MDR for Australian businesses and MSPs</span>
+      <h1>AI agents work every alert. <mark>Our Melbourne team signs off the critical calls.</mark></h1>
+      <p class="sub">Vigilense agentic MDR puts AI agents on every alert from Microsoft 365, Defender and the rest of your security stack, around the clock. They gather the evidence, work out what happened and handle routine containment. When an action could disrupt your business, a person in our Melbourne team approves it first.</p>
+      <div class="ctas">
+        <a class="vbtn" href="#book" data-cta="am-hero">Book a 15-minute walkthrough</a>
+        <a class="vbtn ghost" href="#flow">See how an alert is handled</a>
+      </div>
+      <ul class="ticks">
+        <li>Every alert investigated, 24/7</li>
+        <li>Human approval on critical actions</li>
+        <li>No ingestion fees</li>
+        <li>14-day free pilot</li>
+      </ul>
+    </div>
+
+    <div class="card" role="img" aria-label="Example agentic MDR case: suspicious sign-in investigated by AI, containment approved by the Melbourne team, report sent">
+      <div class="card-top">
+        <div><b>Case #4182 · suspicious sign-in</b><small>Example of how a case is handled</small></div>
+        <span class="stamp">RESOLVED</span>
+      </div>
+      <ol class="tl">
+        <li><span class="who wai">AI</span><span>Alert picked up from Entra ID and Defender</span><time>2:02pm</time></li>
+        <li><span class="who wai">AI</span><span>Evidence gathered: location, device, mailbox rules, recent changes</span><time>2:02pm</time></li>
+        <li><span class="who wai">AI</span><span>Session ended under your approved rules</span><time>2:03pm</time></li>
+        <li><span class="who ppl">TEAM</span><span>Melbourne analyst approves resetting the account</span><time>2:09pm</time></li>
+        <li><span class="who ok">REPORT</span><span>Plain-English summary to you and your MSP</span><time>2:15pm</time></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band pains" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Why agentic MDR</span>
+    <h2>Most alerts never get a proper look. Agentic MDR changes that.</h2>
+    <div class="grid3">
+      <div class="note"><span class="n">1</span><p>Security tools raise far more alerts than a small team or a busy MSP can investigate, so most get skimmed or skipped.</p></div>
+      <div class="note"><span class="n">2</span><p>Traditional MDR relies on people working through a queue, which is slow at 3am and expensive to staff.</p></div>
+      <div class="note"><span class="n">3</span><p>Fully automated tools act fast but can lock out the wrong person at the wrong moment, with nobody accountable for the call.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="flow" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">How an alert is handled</span>
+    <h2>From first signal to a closed case</h2>
+    <p class="intro">Every alert follows the same path, whether it lands at 2pm on a Tuesday or 3am on a Sunday.</p>
+    <div class="flow">
+      <div class="st"><span class="lab">Collect</span><b>Signals arrive</b><p>Alerts stream in from Microsoft 365, Defender, Entra ID, email security, EDR and cloud.</p></div>
+      <div class="st"><span class="lab">Triage</span><b>AI sorts the noise</b><p>Duplicates and known-good activity are closed with a reason, so nothing is ignored silently.</p></div>
+      <div class="st"><span class="lab">Investigate</span><b>AI builds the case</b><p>It pulls evidence from your other tools and history to work out what really happened.</p></div>
+      <div class="st hum"><span class="lab">Decide</span><b>People approve critical steps</b><p>Routine containment runs under your rules. Anything disruptive waits for our Melbourne team.</p></div>
+      <div class="st"><span class="lab">Report</span><b>You get the story</b><p>A plain-English write-up for you, fix-it notes for your IT team, and a full audit trail.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="roles" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">AI and people</span>
+    <h2>What the AI handles, and where a person steps in</h2>
+    <p class="intro">Speed where it's safe, human judgement where it matters.</p>
+    <div class="rt">
+      <table>
+        <thead><tr><th scope="col"></th><th scope="col" class="us">AI agents</th><th scope="col">Melbourne team</th><th scope="col">You</th></tr></thead>
+        <tbody>
+          <tr><td>Picking up and triaging every alert</td><td class="us"><span class="y" aria-label="Yes">✓</span></td><td></td><td></td></tr>
+          <tr><td>Gathering evidence and writing up each investigation</td><td class="us"><span class="y" aria-label="Yes">✓</span></td><td></td><td></td></tr>
+          <tr><td>Routine containment, like ending a risky session</td><td class="us"><span class="y" aria-label="Yes">✓</span></td><td></td><td>Set which actions are routine</td></tr>
+          <tr><td>Critical actions, like disabling a key account or isolating a server</td><td class="us">Recommends</td><td><span class="y" aria-label="Yes">✓</span> Approves first</td><td></td></tr>
+          <tr><td>Business decisions, like telling your insurer or customers</td><td class="us"></td><td>Advises</td><td><span class="y" aria-label="Yes">✓</span></td></tr>
+          <tr><td>Fixing the cause, such as patches and settings</td><td class="us">Pinpoints the fix</td><td></td><td>Your IT team or MSP</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="what" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Built on the Vigilense platform</span>
+    <h2>Works with the tools and data you already have</h2>
+    <div class="grid3">
+      <div class="fact"><b>AI SOC Analyst</b><p>The agent that investigates each alert end to end and records every step it takes. <a href="/platform/ai-soc-analyst/">How it works &rarr;</a></p></div>
+      <div class="fact"><b>No ingestion fees</b><p>Detection runs where your logs already live, from Microsoft 365 to Snowflake or S3, so log growth never grows your bill. <a href="/platform/byodb-siem/">See BYODb SIEM &rarr;</a></p></div>
+      <div class="fact"><b>50+ integrations</b><p>Identity, EDR, email security, cloud and threat intel sources, connected without agents on staff devices. <a href="/platform/integrations/">View integrations &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ways" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Ways to run it</span>
+    <h2>Pick the model that suits how you work</h2>
+    <div class="grid3">
+      <div class="fact"><b>Fully managed</b><p>We run detection and response for you around the clock, and your team hears from us when something needs them.</p></div>
+      <div class="fact"><b>Alongside your IT team</b><p>Your people keep their tools and queue. Vigilense investigates every alert and hands over the ones that need action.</p></div>
+      <div class="fact"><b>Through your MSP</b><p>MSPs can offer agentic MDR to their own clients under the partner program. <a href="/mssp/">Partner program &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="insurance" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Evidence that stands up</span>
+    <h2>Records your insurer, auditors and board can follow</h2>
+    <div class="grid3">
+      <div class="fact"><b>Full audit trail</b><p>Every investigation shows what the AI looked at, what it concluded and who approved each critical action.</p></div>
+      <div class="fact"><b>Essential Eight and ASD Essentials</b><p>Monthly evidence that your controls are being watched and holding up, ready for reviews.</p></div>
+      <div class="fact"><b>Data stays yours</b><p>Your logs stay in your own environment. SOC 2 Type 1 is in progress.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="customers">
+  <div class="wrap">
+    <span class="kicker">Customers</span>
+    <h2>Running for Australian organisations where downtime hurts</h2>
+    <div class="stories">
+      <article class="story">
+        <span class="t">Healthcare distribution · Australia and NZ</span><br>
+        <img src="/images/customers/ecomed.svg" alt="Ecomed" width="160" height="30" loading="lazy">
+        <p>A medical device supplier across Australia, New Zealand and the Pacific, with every alert investigated day and night and no security team to hire.</p>
+      </article>
+      <article class="story">
+        <span class="t">Aged care and NDIS · Australia</span><br>
+        <img src="/images/customers/gwc.svg" alt="GWC Community Services" width="220" height="30" loading="lazy">
+        <p>Sensitive client records in aged care and NDIS services, watched around the clock while the data stays under the organisation's control.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <span class="kicker">Questions</span>
+    <h2>Agentic MDR questions, answered</h2>
+    <div style="margin-top:20px">
+      <details><summary>What is agentic MDR?</summary><p>Managed detection and response where AI agents do the investigative work: they pick up each alert, gather evidence from your tools, decide what happened and recommend or take a response. People stay in charge of the critical calls. At Vigilense, those calls are made by our Melbourne team.</p></details>
+      <details><summary>Which actions does the AI take on its own?</summary><p>Only the routine actions you approve at the start, such as ending a risky session. Anything critical, like disabling an executive's account or isolating a server, is checked by a person in our Melbourne team before it happens.</p></details>
+      <details><summary>Does it replace my MSP or IT team?</summary><p>No. Vigilense handles detection, investigation and first response. Your MSP or IT team keeps running your systems and gets a clear note on what to fix after an incident.</p></details>
+      <details><summary>What does it connect to?</summary><p>Microsoft 365, Defender, Entra ID and more than 50 other sources, including EDR, email security, cloud platforms and the databases where you already keep logs. There's nothing to install on staff devices.</p></details>
+      <details><summary>Do we pay to send our logs to you?</summary><p>No. Detection runs against data where it already lives, so there are no ingestion fees and no bill that grows with log volume.</p></details>
+      <details><summary>How do we try it?</summary><p>Book a 15-minute call. If it's a fit, a 14-day pilot runs on your own Microsoft 365 with no contract, so you can judge the results before paying anything.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>See agentic MDR working on your own alerts</h2>
+      <div class="pilot">See your risks in 14 days</div>
+      <p class="lead">It starts with a 15-minute call with our CTO. If it suits, we connect to your tenant and for 14 days you watch the AI work real alerts, with our Melbourne team approving anything critical.</p>
+      <ul>
+        <li>14 days free, no contract</li>
+        <li>No agents to roll out</li>
+        <li>Your MSP, IT team and tools stay put</li>
+      </ul>
+    </div>
+    <form id="f" action="https://formspree.io/f/mqedeopk" method="POST" novalidate>
+      <div id="ask" style="display:grid;gap:14px">
+        <h3>Book a 15-minute walkthrough</h3>
+        <div class="two">
+          <label>Your name<input id="name" name="name" autocomplete="name" required></label>
+          <label>Work email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="two">
+          <label>Company<input id="company" name="company" autocomplete="organization" required></label>
+          <label>Number of staff
+            <select id="size" name="company_size" required>
+              <option value="">Choose one</option>
+              <option>Under 50</option><option>50-100</option><option>100-250</option><option>250-500</option><option>500+</option>
+            </select>
+          </label>
+        </div>
+        <label>What matters most right now?
+          <select id="need" name="main_need" required>
+            <option value="">Choose one</option>
+            <option>Nights and weekends cover</option>
+            <option>Proof for insurers, boards or clients</option>
+            <option>Seeing how staff use AI tools</option>
+            <option>Keeping logs without a SIEM bill</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <div class="two">
+          <label>Microsoft 365 plan
+            <select id="plan" name="m365_plan" required>
+              <option value="">Choose one</option>
+              <option>Business Basic</option><option>Business Standard</option><option>Business Premium</option>
+              <option>E3</option><option>E5</option><option>Not sure</option>
+            </select>
+          </label>
+          <label>Who looks after security today?
+            <select id="who" name="security_owner" required>
+              <option value="">Choose one</option>
+              <option>Our MSP or IT provider</option><option>Our in-house IT team</option>
+              <option>A mix of both</option><option>Nobody yet</option>
+            </select>
+          </label>
+        </div>
+        <input type="hidden" name="use_case" value="agentic-mdr"><input type="hidden" name="inquiry_type" value="agentic-mdr"><input type="hidden" name="_subject" value="New walkthrough request from vigilense.ai agentic MDR page">
+        <input type="hidden" name="utm_source" id="utm_source"><input type="hidden" name="utm_campaign" id="utm_campaign">
+        <p class="err" id="err" role="alert"></p>
+        <button class="vbtn" type="submit">Book a 15-minute walkthrough</button>
+        <p class="fine">We'll only use your details to arrange the walkthrough. See our <a href="/privacy/">privacy policy</a>.</p>
+      </div>
+      <div class="done" id="done" aria-live="polite">
+        <h3>Thanks, <span id="who-name"></span>.</h3>
+        <p>A 15-minute walkthrough with our CTO is next. Pick a time that suits you.</p>
+        <a class="vbtn" id="cal" href="#book" hidden>Open the booking calendar</a>
+        <p class="fine">Prefer email? We'll be in touch within one business day.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="band guides" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Keep reading</span>
+    <h2 style="font-size:clamp(24px,2.6vw,30px)">More on agentic MDR</h2>
+    <div class="glinks"><a href="/blog/what-is-agentic-mdr/">What is agentic MDR?<span>The idea explained, without the jargon.</span></a><a href="/resources/agentic-mdr-providers-midsize-companies/">Agentic MDR providers for mid-sized companies<span>How the options compare.</span></a><a href="/blog/can-ai-soc-analyst-replace-human-analysts/">Can an AI SOC analyst replace human analysts?<span>Where AI helps and where people still matter.</span></a></div>
+  </div>
+</section>
+
+</main>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="/" class="nav-brand">
+                        <img src="/vigilense-logo.png?v=2" alt="Vigilense AI" class="logo-icon" width="56" height="56" loading="lazy">
+                        <span class="logo-text"><span class="logo-vigilense">Vigilense</span><span class="logo-ai"> AI</span></span>
+                    </a>
+                    <p>AI-Powered Detection &amp; Response. Your Data Never Leaves.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="/mdr/">AI Detection &amp; Response</a></li>
+                            <li><a href="/small-business/">Small business</a></li>
+                            <li><a href="/platform/byodb-siem/">BYODb Technology</a></li>
+                            <li><a href="/platform/integrations/">Integrations</a></li>
+                            <li><a href="/pricing/">Pricing</a></li>
+                            <li><a href="/compare/">Compare</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="/security/">About</a></li>
+                            <li><a href="/careers/">Careers</a></li>
+                            <li><a href="/trust/">Security &amp; Trust</a></li>
+                            <li><a href="/demo/">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="/blog/">Blog</a></li>
+                            <li><a href="/resources/">Documentation</a></li>
+                            <li><a href="/resources/ai-soc-analyst-support/">AI SOC + Human Teams</a></li>
+                            <li><a href="/resources/healthcare-case-study/">Case Studies</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="/privacy/">Privacy Policy</a></li>
+                            <li><a href="/terms/">Terms of Service</a></li>
+                            <li><a href="/trust/">Trust Center</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Vigilense AI. All rights reserved.</p>
+                    <div class="footer-legal-links">
+                        <a href="/privacy/">Privacy</a>
+                        <a href="/terms/">Terms</a>
+                        <a href="/disclaimer/">Disclaimer</a>
+                        <a href="https://www.linkedin.com/company/111587909/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://x.com/VigilenseAI" target="_blank" rel="noopener noreferrer">X</a>
+                        <a href="https://www.youtube.com/@VigilenseAI" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    </div>
+                </div>
+                <p class="footer-tagline">AI-powered protection for modern organizations.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/script.js" defer></script>
+<script>
+{
+  const BOOKING_URL = "https://tidycal.com/initialcall/meeting-with-vigilense";
+  const q = new URLSearchParams(location.search);
+  document.getElementById('utm_source').value = q.get('utm_source') || '';
+  document.getElementById('utm_campaign').value = q.get('utm_campaign') || '';
+
+  // Which use case card gets clicked is the PMF signal for this page.
+  document.querySelectorAll('[data-uc]').forEach(a => a.addEventListener('click', () => {
+    if (typeof gtag === 'function') gtag('event', 'select_use_case', { use_case: a.dataset.uc, page: 'agentic-mdr' });
+  }));
+  document.querySelectorAll('[data-cta]').forEach(a => a.addEventListener('click', () => {
+    if (typeof gtag === 'function') gtag('event', 'cta_click', { cta: a.dataset.cta, page: 'agentic-mdr' });
+  }));
+
+  const f = document.getElementById('f');
+  const err = document.getElementById('err');
+  const sendBtn = f.querySelector('button[type=submit]');
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    const need = ['name','email','company','size','need','plan','who'];
+    const miss = need.filter(id => !document.getElementById(id).value.trim());
+    const em = document.getElementById('email').value.trim();
+    if (miss.length) { err.textContent = 'Please fill in every field.'; document.getElementById(miss[0]).focus(); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { err.textContent = 'Please check your work email.'; document.getElementById('email').focus(); return; }
+    err.textContent = ''; sendBtn.disabled = true; sendBtn.textContent = 'Sending...';
+    try {
+      const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error('send failed');
+    } catch (x) {
+      err.textContent = 'Something went wrong. Please try again, or email sales@vigilense.ai.';
+      sendBtn.disabled = false; sendBtn.textContent = 'Book a 15-minute walkthrough'; return;
+    }
+    if (typeof gtag === 'function') gtag('event', 'generate_lead', { use_case: 'agentic-mdr', main_need: document.getElementById('need').value });
+    document.getElementById('who-name').textContent = document.getElementById('name').value.trim().split(' ')[0];
+    if (BOOKING_URL) { const c = document.getElementById('cal'); c.href = BOOKING_URL; c.hidden = false; }
+    document.getElementById('ask').style.display = 'none';
+    document.getElementById('done').classList.add('show');
+  });
+}
+</script>
+</body>
+</html>
