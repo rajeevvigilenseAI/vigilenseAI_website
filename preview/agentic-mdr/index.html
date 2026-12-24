@@ -8,7 +8,7 @@
     <meta name="robots" content="noindex, nofollow">
     <meta name="googlebot" content="noindex, nofollow">
     <meta property="og:title" content="Agentic MDR with Human Approval | Vigilense AI">
-    <meta property="og:description" content="Agentic MDR for Australian businesses and MSPs: AI agents investigate every alert 24/7, our Melbourne team approves critical actions, and there are no ingestion fees. Try it free for 14 days.">
+    <meta property="og:description" content="Agentic MDR on the SIEM you already own: AI agents investigate every alert 24/7, our Melbourne team approves critical actions, and there are no ingestion fees. Try it free for 14 days.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://vigilense.ai/platform/agentic-mdr/">
     <meta property="og:image" content="https://vigilense.ai/images/og-preview_new.png">
@@ -19,7 +19,7 @@
     <meta property="og:site_name" content="Vigilense AI">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Agentic MDR with Human Approval | Vigilense AI">
-    <meta name="twitter:description" content="Agentic MDR for Australian businesses and MSPs: AI agents investigate every alert 24/7, our Melbourne team approves critical actions, and there are no ingestion fees. Try it free for 14 days.">
+    <meta name="twitter:description" content="Agentic MDR on the SIEM you already own: AI agents investigate every alert 24/7, our Melbourne team approves critical actions, and there are no ingestion fees. Try it free for 14 days.">
     <meta name="twitter:image" content="https://vigilense.ai/images/og-preview_new.png">
     <meta name="twitter:image:alt" content="Vigilense AI: managed detection and response for Australian businesses">
     <!-- Favicon -->
@@ -276,6 +276,14 @@ main.v2 .msp p{color:var(--soft);max-width:42em;margin-top:8px}
   },
   {
    "@type": "Question",
+   "name": "Do we need to replace our SIEM?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Vigilense works with the SIEM or data platform you already run, including Microsoft Sentinel, Google BigQuery, Snowflake, Databricks, Elasticsearch, OpenSearch and AWS Security Lake. It connects with read-only access and runs detection where the data sits."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "How do we try it?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -301,7 +309,7 @@ main.v2 .msp p{color:var(--soft);max-width:42em;margin-top:8px}
   "@type": "Country",
   "name": "Australia"
  },
- "description": "Agentic MDR for Australian businesses and MSPs: AI agents investigate every alert 24/7, our Melbourne team approves critical actions, and there are no ingestion fees. Try it free for 14 days."
+ "description": "Agentic MDR on the SIEM you already own: AI agents investigate every alert 24/7, our Melbourne team approves critical actions, and there are no ingestion fees. Try it free for 14 days."
 }
     </script>
 </head>
@@ -361,6 +369,7 @@ main.v2 .flow .st.hum{border-color:var(--slate);box-shadow:inset 0 0 0 1px var(-
 main.v2 .flow .st:not(:last-child)::after{content:"\2192";position:absolute;right:-10px;top:50%;transform:translate(50%,-50%);color:var(--soft);font-size:16px}
 @media (max-width:860px){main.v2 .flow{grid-template-columns:1fr} main.v2 .flow .st:not(:last-child)::after{content:"\2193";right:50%;top:auto;bottom:-14px;transform:translate(50%,50%)}}
 main.v2 #what .fact a,main.v2 #ways .fact a{color:var(--slate);font-weight:600;white-space:nowrap}
+main.v2 .inc ul{list-style:none;margin:12px 0 0;padding:0}main.v2 .inc li{position:relative;padding-left:24px;margin:0 0 10px;font-size:15px;color:var(--soft)}main.v2 .inc li::before{content:"\2713";position:absolute;left:0;color:var(--slate);font-weight:700}main.v2 .inc a,main.v2 #siem .siem-more a{color:var(--slate);font-weight:600}main.v2 #siem .siem-more{margin-top:22px;font-size:15px}
 main.v2 .am-viz{margin-top:26px;border-radius:22px;overflow:hidden}main.v2 .am-viz svg{display:block;width:100%;height:auto}main.v2 .am-viz .m{display:none;max-width:440px;margin:0 auto}@media (max-width:640px){main.v2 .am-viz .d{display:none}main.v2 .am-viz .m{display:block}}@media (prefers-reduced-motion:reduce){main.v2 .am-dot{display:none}}
 main.v2 .tl .who.ok{background:rgba(0,212,170,.14);color:var(--slate)}
 </style>
@@ -369,9 +378,9 @@ main.v2 .tl .who.ok{background:rgba(0,212,170,.14);color:var(--slate)}
   <div class="wrap vhero">
     <div>
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/platform/">Platform</a> / Agentic MDR</nav>
-      <span class="tag">Agentic MDR for Australian businesses and MSPs</span>
-      <h1>AI agents work every alert. <mark>Our Melbourne team signs off the critical calls.</mark></h1>
-      <p class="sub">Vigilense agentic MDR puts AI agents on every alert from Microsoft 365, Defender and the rest of your security stack, around the clock. They gather the evidence, work out what happened and handle routine containment. When an action could disrupt your business, a person in our Melbourne team approves it first.</p>
+      <span class="tag">Agentic MDR that works with the SIEM you already have</span>
+      <h1>Agentic MDR on the security stack you already own. <mark>Our Melbourne team signs off the critical calls.</mark></h1>
+      <p class="sub">Managed detection and response where AI agents investigate every alert from your security tools, day and night, and a person in our Melbourne team approves any action that could disrupt your business. It runs inside the SIEM or data platform you already own, from Microsoft Sentinel and Google BigQuery to Snowflake, Elasticsearch and OpenSearch, so your logs stay put and there are no ingestion fees.</p>
       <div class="ctas">
         <a class="vbtn" href="#book" data-cta="am-hero">Book a 15-minute walkthrough</a>
         <a class="vbtn ghost" href="#flow">See how an alert is handled</a>
@@ -379,7 +388,7 @@ main.v2 .tl .who.ok{background:rgba(0,212,170,.14);color:var(--slate)}
       <ul class="ticks">
         <li>Every alert investigated, 24/7</li>
         <li>Human approval on critical actions</li>
-        <li>No ingestion fees</li>
+        <li>Runs on your existing SIEM, no ingestion fees</li>
         <li>14-day free pilot</li>
       </ul>
     </div>
@@ -449,14 +458,60 @@ main.v2 .tl .who.ok{background:rgba(0,212,170,.14);color:var(--slate)}
   </div>
 </section>
 
+<section class="band" id="people" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Real people, real accountability</span>
+    <h2>AI does the legwork. People own the outcome.</h2>
+    <p class="intro">Speed comes from the agents. Trust comes from knowing a person answers for every decision that could hurt your business.</p>
+    <div class="grid3">
+      <div class="fact"><b>A Melbourne analyst approves critical steps</b><p>Disabling an account, isolating a server or blocking a key system waits until a person in our Melbourne team has checked the evidence and said yes.</p></div>
+      <div class="fact"><b>Your rules, not ours</b><p>You decide which actions count as routine. Guardrails can be set by severity, asset type and time of day, and the AI only acts alone where you have allowed it.</p></div>
+      <div class="fact"><b>Every action can be undone</b><p>Anything the AI does can be rolled back in one click, and the audit trail shows who approved what, and when.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="siem" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Platform agnostic</span>
+    <h2>Runs on the SIEM you already own</h2>
+    <p class="intro">Agentic MDR shouldn't turn into a new SIEM project. Vigilense connects to your current platform with read-only access and runs detection where your data already sits.</p>
+    <div class="grid3">
+      <div class="fact"><b>Microsoft Sentinel</b><p>Works with your Sentinel workspaces and Log Analytics, querying the data in place instead of paying to ingest it a second time.</p></div>
+      <div class="fact"><b>Google Cloud</b><p>Runs detection against your BigQuery tables and draws on GCP audit logs and Security Command Center.</p></div>
+      <div class="fact"><b>Snowflake and Databricks</b><p>Uses your data warehouse or lakehouse for detection, so large volumes of logs never have to move.</p></div>
+      <div class="fact"><b>Elasticsearch and OpenSearch</b><p>Connects to Elastic Cloud, AWS OpenSearch or your own clusters, with no re-indexing or duplicate copies.</p></div>
+      <div class="fact"><b>AWS Security Lake and S3</b><p>Reads OCSF data in Security Lake and raw Parquet, JSON or CSV logs sitting in S3 buckets.</p></div>
+      <div class="fact"><b>Starting with Microsoft 365</b><p>Smaller teams can begin with signals from Microsoft 365, Defender and Entra ID, which is where the 14-day pilot runs.</p></div>
+    </div>
+    <p class="siem-more"><a href="/platform/byodb-siem/">How BYODb SIEM works &rarr;</a> <span aria-hidden="true">&nbsp;·&nbsp;</span> <a href="/platform/integrations/">See all integrations &rarr;</a></p>
+  </div>
+</section>
+
 <section class="band" id="what" style="padding-top:0">
   <div class="wrap">
-    <span class="kicker">Built on the Vigilense platform</span>
-    <h2>Works with the tools and data you already have</h2>
-    <div class="grid3">
-      <div class="fact"><b>AI SOC Analyst</b><p>The agent that investigates each alert end to end and records every step it takes. <a href="/platform/ai-soc-analyst/">How it works &rarr;</a></p></div>
-      <div class="fact"><b>No ingestion fees</b><p>Detection runs where your logs already live, from Microsoft 365 to Snowflake or S3, so log growth never grows your bill. <a href="/platform/byodb-siem/">See BYODb SIEM &rarr;</a></p></div>
-      <div class="fact"><b>50+ integrations</b><p>Identity, EDR, email security, cloud and threat intel sources, connected without agents on staff devices. <a href="/platform/integrations/">View integrations &rarr;</a></p></div>
+    <span class="kicker">What's included</span>
+    <h2>The whole platform, plus the people behind it</h2>
+    <div class="grid3 inc">
+      <div class="fact"><b>The platform</b><ul>
+        <li>An <a href="/platform/ai-soc-analyst/">AI SOC Analyst</a> that investigates each alert end to end</li>
+        <li><a href="/platform/byodb-siem/">BYODb SIEM</a> detection that runs where your logs live</li>
+        <li><a href="/platform/integrations/">50+ integrations</a> across identity, EDR, email, cloud and network</li>
+        <li>Threat intel checks from sources such as VirusTotal, AbuseIPDB and GreyNoise</li>
+        <li>Cases sent to Jira, ServiceNow, Slack or Microsoft Teams</li>
+      </ul></div>
+      <div class="fact"><b>The people</b><ul>
+        <li>Our Melbourne team approving every critical action</li>
+        <li>Plain-English summaries for you</li>
+        <li>Fix-it notes for your MSP or IT team</li>
+        <li>Advice when an incident touches your insurer or customers</li>
+      </ul></div>
+      <div class="fact"><b>The terms</b><ul>
+        <li>No ingestion fees, whatever your log volume</li>
+        <li>Your logs stay in your own environment</li>
+        <li>Works alongside your MSP, not instead of them</li>
+        <li>14-day free pilot with no contract</li>
+      </ul></div>
     </div>
   </div>
 </section>
@@ -514,6 +569,7 @@ main.v2 .tl .who.ok{background:rgba(0,212,170,.14);color:var(--slate)}
       <details><summary>Does it replace my MSP or IT team?</summary><p>No. Vigilense handles detection, investigation and first response. Your MSP or IT team keeps running your systems and gets a clear note on what to fix after an incident.</p></details>
       <details><summary>What does it connect to?</summary><p>Microsoft 365, Defender, Entra ID and more than 50 other sources, including EDR, email security, cloud platforms and the databases where you already keep logs. There's nothing to install on staff devices.</p></details>
       <details><summary>Do we pay to send our logs to you?</summary><p>No. Detection runs against data where it already lives, so there are no ingestion fees and no bill that grows with log volume.</p></details>
+      <details><summary>Do we need to replace our SIEM?</summary><p>No. Vigilense works with the SIEM or data platform you already run, including Microsoft Sentinel, Google BigQuery, Snowflake, Databricks, Elasticsearch, OpenSearch and AWS Security Lake. It connects with read-only access and runs detection where the data sits.</p></details>
       <details><summary>How do we try it?</summary><p>Book a 15-minute call. If it's a fit, a 14-day pilot runs on your own Microsoft 365 with no contract, so you can judge the results before paying anything.</p></details>
     </div>
   </div>
