@@ -67,4 +67,5 @@ Disallow: /blog/Blogs_10_22_2026/
 Disallow: /blog/Blogs_10_27_2026/
 Disallow: /blog/Landing Pages_10_20_2026/
 Disallow: /blog/Landing Pages_10_27_2026/
+Disallow: /downloads/
 Sitemap: https://vigilense.ai/sitemap.xml
