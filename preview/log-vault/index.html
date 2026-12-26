@@ -268,6 +268,14 @@ main.v2 .msp p{color:var(--soft);max-width:42em;margin-top:8px}
   },
   {
    "@type": "Question",
+   "name": "Is Log Vault a SIEM?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not on its own. Log Vault stores and searches your logs. A SIEM also watches them for threats. Add Vigilense detection and Log Vault becomes the storage behind a hosted SIEM, without you running one."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "Do we need a SIEM?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -450,6 +458,19 @@ main.v2 a.more{display:inline-block;margin-top:14px;color:var(--slate);font-weig
   </div>
 </section>
 
+<section class="band" id="vs-siem" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Log Vault vs a SIEM</span>
+    <h2>Log Vault is the storage. A SIEM is storage plus detection.</h2>
+    <p class="intro">A SIEM collects and stores your logs, then watches them around the clock for threats. Log Vault does the first job: it keeps your logs in Australia, searchable for a year. Pair it with Vigilense detection and you get what a SIEM does, without buying, configuring or staffing one.</p>
+    <div class="cards3">
+      <div class="c3"><b>Log Vault on its own</b><p>Audit-ready log storage. Your logs are kept, searchable and ready when an auditor, insurer or investigator asks.</p></div>
+      <div class="c3"><b>Log Vault with Vigilense detection</b><p>The same stored logs, watched 24/7 by Vee and the six agents, with human approval on critical actions. <a href="/platform/byodb-siem/" style="color:var(--slate)">See the hosted SIEM option</a></p></div>
+      <div class="c3"><b>A traditional SIEM</b><p>Storage and detection in one product, usually priced by data volume, and you still need people to tune the rules and watch the alerts.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="benefits" style="padding-top:0">
   <div class="wrap">
     <span class="kicker">Key benefits</span>
@@ -537,6 +558,7 @@ main.v2 a.more{display:inline-block;margin-top:14px;color:var(--slate);font-weig
       <details><summary>Where are our logs stored?</summary><p>On Google Cloud in Australia.</p></details>
       <details><summary>How long are logs kept?</summary><p>Logs stay searchable for the first 12 months, then move automatically to cold storage. Talk to us about how long you need older logs kept.</p></details>
       <details><summary>Which logs can it store?</summary><p>All your log sources, including Microsoft 365, Entra ID, Defender and other endpoint tools, firewalls, servers, email security and cloud apps.</p></details>
+      <details><summary>Is Log Vault a SIEM?</summary><p>Not on its own. Log Vault stores and searches your logs. A SIEM also watches them for threats. Add Vigilense detection and Log Vault becomes the storage behind a hosted SIEM, without you running one.</p></details>
       <details><summary>Do we need a SIEM?</summary><p>No. Log Vault is built for businesses that don't have a SIEM or their own log storage. If you already run one, see BYODb SIEM, which works with the data store you have.</p></details>
       <details><summary>How much does it cost?</summary><p>Pricing is low and predictable, and depends on your log sources and volumes. We will give you a quote after a short call.</p></details>
       <details><summary>Does it make us Essential Eight compliant?</summary><p>No single product does that. Log Vault helps with the logging part: collecting security logs centrally and keeping them searchable so you can show evidence to auditors and insurers.</p></details>
