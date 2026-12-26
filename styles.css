@@ -6826,3 +6826,51 @@ ul {
     background: #F1F5F9;
     font-weight: 600;
 }
+
+
+/* ═══ Nested submenu: Platform > Agentic MDR (added 2026-12-27) ═══ */
+.dropdown-menu .has-sub { position: relative; }
+.dropdown-menu .has-sub > a { padding-right: 36px; position: relative; }
+.dropdown-menu .has-sub > a::after { content: '\203A'; position: absolute; right: 16px; top: 50%; transform: translateY(-52%); font-size: 1rem; opacity: 0.6; }
+.dropdown-sub {
+    position: absolute;
+    top: -8px;
+    left: 100%;
+    min-width: 210px;
+    margin: 0;
+    padding: 8px 0;
+    list-style: none;
+    background: var(--navy, #0A1628);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    z-index: 1001;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.15s ease, visibility 0s linear 0.25s;
+}
+.dropdown-sub::before { content: ''; position: absolute; top: 0; bottom: 0; left: -14px; width: 14px; }
+.dropdown-sub li { padding: 0; }
+.dropdown-menu .has-sub:hover > .dropdown-sub,
+.dropdown-menu .has-sub:focus-within > .dropdown-sub {
+    visibility: visible;
+    opacity: 1;
+    transition-delay: 0s;
+}
+.nav-menu > li:focus-within > .dropdown-menu { display: block; }
+@media (max-width: 1024px) {
+    .nav-menu.active .dropdown-sub,
+    .dropdown-sub {
+        position: static;
+        visibility: visible;
+        opacity: 1;
+        transition: none;
+        border: none;
+        box-shadow: none;
+        background: transparent;
+        min-width: auto;
+        padding: 0 0 4px 14px;
+    }
+    .dropdown-sub::before { display: none; }
+    .dropdown-menu .has-sub > a::after { content: none; }
+}

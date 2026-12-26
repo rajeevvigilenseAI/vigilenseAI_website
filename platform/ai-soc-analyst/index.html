@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LVJFHGM8EC"></script>
@@ -16,75 +16,321 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="An AI SOC analyst that triages, investigates, and resolves alerts in seconds. See how autonomous investigation works on your existing security data.">
-    <meta name="keywords" content="AI SOC analyst, autonomous SOC analyst, AI security analyst, automated threat investigation, AI alert triage, security operations automation">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Meet Vee, the Vigilense AI SOC analyst. Alerts acknowledged in under a minute, investigated with evidence, confidence scores and MITRE ATT&CK mapping, with human approval on critical actions.">
     <link rel="canonical" href="https://vigilense.ai/platform/ai-soc-analyst/">
-    <meta property="og:title" content="AI SOC Analyst: Autonomous Alert Investigation" />
-    <meta property="og:description" content="Autonomous AI analyst that enriches alerts across 50+ sources, correlates signals, and delivers verdicts in seconds.">
+    <meta property="og:title" content="AI SOC Analyst: Meet Vee, 24/7 Alert Investigation | Vigilense">
+    <meta property="og:description" content="Meet Vee, the Vigilense AI SOC analyst. Alerts acknowledged in under a minute, investigated with evidence, confidence scores and MITRE ATT&CK mapping, with human approval on critical actions.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://vigilense.ai/platform/ai-soc-analyst/">
     <meta property="og:image" content="https://vigilense.ai/images/og-preview_new.png">
     <meta property="og:image:width" content="1424">
     <meta property="og:image:height" content="752">
-    <meta property="og:image:alt" content="Vigilense AI - The Sovereign SOC. BYODb SIEM + Autonomous AI SOC Analyst.">
-    <meta property="og:locale" content="en_US">
+    <meta property="og:image:alt" content="Vigilense AI: managed detection and response for Australian businesses">
+    <meta property="og:locale" content="en_AU">
     <meta property="og:site_name" content="Vigilense AI">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AI SOC Analyst: Autonomous Alert Investigation" />
-    <meta name="twitter:description" content="AI-powered analyst that investigates and resolves alerts in seconds with human-in-the-loop controls.">
+    <meta name="twitter:title" content="AI SOC Analyst: Meet Vee, 24/7 Alert Investigation | Vigilense">
+    <meta name="twitter:description" content="Meet Vee, the Vigilense AI SOC analyst. Alerts acknowledged in under a minute, investigated with evidence, confidence scores and MITRE ATT&CK mapping, with human approval on critical actions.">
     <meta name="twitter:image" content="https://vigilense.ai/images/og-preview_new.png">
-    <meta name="twitter:image:alt" content="Vigilense AI - The Sovereign SOC. BYODb SIEM + Autonomous AI SOC Analyst.">
+    <meta name="twitter:image:alt" content="Vigilense AI: managed detection and response for Australian businesses">
     <!-- Favicon -->
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="manifest" href="/site.webmanifest" />
-    <title>AI SOC Analyst: Autonomous Alert Investigation | Vigilense AI</title>
+    <title>AI SOC Analyst: Meet Vee, 24/7 Alert Investigation | Vigilense</title>
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/theme.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,800,700,500,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+        <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,800,700,500,400&display=swap" rel="stylesheet">
+    </noscript>
+
+    <style>
+
+/* Home page content styles. Scoped to main.v2 so the shared navbar and footer (styles.css + theme.css) render exactly as before. */
+main.v2{--bg:#FAFAF8;--ink:#0F1419;--soft:#475569;--line:#E2E8F0;--panel:#F2F5F7;--slate:#00927A;--yel:#00D4AA;--paper:#FFFFFF;--navy:#0A1628;
+  display:block;padding-top:64px;background:var(--bg);color:var(--ink);font:16.5px/1.6 Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main.v2 *{box-sizing:border-box;min-width:0}
+main.v2 h1,main.v2 h2,main.v2 h3{font-family:Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;color:inherit;letter-spacing:-.01em}
+main.v2 a{color:inherit}
+main.v2 form a{text-decoration:underline}
+main.v2 .glinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+main.v2 .glinks a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--paper);font-weight:700;font-size:15.5px;line-height:1.35}
+main.v2 .glinks a span{display:block;font-weight:500;color:var(--soft);font-size:14.5px;margin-top:6px}
+main.v2 .glinks a:hover{border-color:var(--yel)}
+@media(max-width:980px){main.v2 .glinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){main.v2 .glinks{grid-template-columns:minmax(0,1fr)}}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+main.v2 h1,main.v2 h2,main.v2 h3{line-height:1.08;text-wrap:balance;margin:0;font-weight:800;letter-spacing:-.01em}
+main.v2 h2{font-size:clamp(28px,3.4vw,40px)}
+main.v2 h3{font-size:19px;line-height:1.3;font-weight:700}
+main.v2 p{margin:0}
+main.v2 .wrap{max-width:1180px;margin:0 auto}
+main.v2 .band{padding:clamp(40px,5.5vw,84px) max(5vw,16px)}
+main.v2 .sbl{margin-top:18px;font-size:16px;color:var(--soft)}
+main.v2 .sbl a{color:var(--slate);font-weight:600;text-decoration:underline}
+main.v2 .ins{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:#E8F8F5;border-radius:12px;padding:22px 24px}
+main.v2 .ins b{display:block;font-size:17px;margin-bottom:4px}
+main.v2 .ins p{color:var(--soft);font-size:15.5px;max-width:44em}
+main.v2 .kicker{font:500 13px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:12px;display:block}
+main.v2 .intro{color:var(--soft);font-size:18px;max-width:40em;margin-top:14px}
+main.v2 .vbtn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--navy);color:#fff;font:600 16px Outfit,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
+main.v2 .vbtn:hover{filter:brightness(1.08)}
+main.v2 .ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+main.v2 a:focus-visible,main.v2 .vbtn:focus-visible,main.v2 select:focus-visible,main.v2 input:focus-visible,main.v2 summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){main.v2 *::before,main.v2 *::after{animation:none!important;transition:none!important}
+html{scroll-behavior:auto}}
+main.v2 .vhero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+main.v2 .tag{display:inline-block;font:500 13px "JetBrains Mono",monospace;color:var(--slate);background:rgba(0,212,170,.1);border:1px solid rgba(0,212,170,.3);padding:5px 10px;border-radius:6px;margin-bottom:18px}
+main.v2 .vhero h1{font-size:clamp(36px,4.8vw,56px)}
+main.v2 .vhero h1 mark{background:none;color:var(--slate)}
+main.v2 .vhero .sub{font-size:19px;color:var(--soft);margin:22px 0 28px;max-width:34em}
+main.v2 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+main.v2 .ticks{display:flex;flex-wrap:wrap;gap:8px 22px;margin:26px 0 0;padding:0;list-style:none;font-size:15px;font-weight:600}
+main.v2 .ticks li{display:flex;gap:8px;align-items:center}
+main.v2 .ticks li::before,main.v2 .chk li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m5 9.2 2.6 2.6L13 6.4' fill='none' stroke='%23101418' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat;flex:none;margin-top:3px}
+@media(max-width:900px){main.v2 .vhero{grid-template-columns:minmax(0,1fr)}}
+main.v2 .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 60px rgba(10,22,40,.12);padding:22px}
+main.v2 .card-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:14px}
+main.v2 .card-top b{display:block;font-size:17px}
+main.v2 .card-top small{color:var(--soft);font-size:13px}
+main.v2 .stamp{flex:none;transform:rotate(-5deg);border:2px solid var(--slate);color:var(--slate);border-radius:8px;padding:3px 9px;font-size:12px;font-weight:800}
+main.v2 .tl{list-style:none;margin:6px 0 0;padding:0}
+main.v2 .tl li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-bottom:1px dashed var(--line);font-size:15px}
+main.v2 .tl li:last-child{border-bottom:0}
+main.v2 .who{font:700 11px "JetBrains Mono",monospace;padding:3px 7px;border-radius:5px;letter-spacing:.02em}
+main.v2 .who.wai{background:rgba(0,212,170,.14);color:#00664f}
+main.v2 .who.ppl{background:var(--navy);color:#fff}
+main.v2 .tl time{font:500 12.5px "JetBrains Mono",monospace;color:var(--soft)}
+main.v2 .fine{font-size:13px;color:var(--soft)}
+main.v2 .card .fine{margin-top:12px}
+main.v2 .strip{border-block:1px solid var(--line);background:var(--paper);padding:22px max(5vw,16px)}
+main.v2 .strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 40px;justify-content:center}
+main.v2 .strip span.lbl{font-size:14px;font-weight:600;color:var(--soft)}
+main.v2 .strip a{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:var(--soft);font-size:12px}
+main.v2 .strip img{height:34px;width:auto}
+main.v2 .pains{background:var(--panel)}
+main.v2 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+main.v2 .note{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+main.v2 .note .n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--yel);color:#101418;font-weight:800;margin-bottom:14px}
+@media(max-width:820px){main.v2 .grid3{grid-template-columns:minmax(0,1fr)}}
+main.v2 .grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+main.v2 .uc{display:flex;flex-direction:column;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+main.v2 .uc:hover{border-color:var(--yel);transform:translateY(-2px)}
+main.v2 .uc .k{font:500 12.5px "JetBrains Mono",monospace;color:var(--slate)}
+main.v2 .uc h3{font-size:22px}
+main.v2 .uc p{color:var(--soft)}
+main.v2 .uc .go{margin-top:auto;padding-top:8px;font-weight:700;color:var(--slate)}
+@media(max-width:760px){main.v2 .grid4{grid-template-columns:minmax(0,1fr)}}
+main.v2 .ints{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+main.v2 .int{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--paper)}
+main.v2 .int b{display:block;font:500 12.5px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:10px}
+main.v2 .int p{font-weight:600;font-size:15.5px;line-height:1.7}
+main.v2 .more{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:22px}
+main.v2 .more p{color:var(--soft);max-width:44em}
+@media(max-width:980px){main.v2 .ints{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){main.v2 .ints{grid-template-columns:repeat(2,minmax(0,1fr))}}
+main.v2 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+main.v2 .col{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--paper)}
+main.v2 .col.dark{background:var(--navy);color:#eef1f4;border-color:var(--navy)}
+main.v2 .col.dark .chk li{color:#dfe5ea}
+main.v2 .col h3{font-size:21px;margin-bottom:14px}
+main.v2 .chk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+main.v2 .chk li{display:flex;gap:10px}
+@media(max-width:820px){main.v2 .split{grid-template-columns:minmax(0,1fr)}}
+main.v2 .rt{overflow-x:auto;margin-top:30px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+main.v2 .rt table{width:100%;min-width:640px;border-collapse:collapse;font-size:15.5px}
+main.v2 .rt th,main.v2 .rt td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+main.v2 .rt tr:last-child td{border-bottom:0}
+main.v2 .rt thead th{font:700 13px "JetBrains Mono",monospace;color:var(--soft);background:var(--panel)}
+main.v2 .rt thead th.us{background:var(--navy);color:#fff}
+main.v2 .rt td.us{background:rgba(0,212,170,.08)}
+main.v2 .rt td:first-child{font-weight:600;width:38%}
+main.v2 .rt td{color:var(--soft)}
+main.v2 .rt .y{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--yel);color:#101418;font-weight:800;font-size:13px}
+main.v2 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:34px;border-top:2px solid var(--ink)}
+main.v2 .step{padding:22px 22px 6px 0}
+main.v2 .step+.step{padding-left:22px;border-left:1px solid var(--line)}
+main.v2 .step .k{font:500 13px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:8px}
+main.v2 .step p{color:var(--soft);margin-top:8px}
+@media(max-width:820px){main.v2 .steps{grid-template-columns:minmax(0,1fr)}
+main.v2 .step+.step{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+main.v2 .au{background:var(--panel)}
+main.v2 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+main.v2 .fact{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
+main.v2 .fact b{display:block;font-size:17px;margin-bottom:6px}
+main.v2 .fact p{color:var(--soft);font-size:15.5px}
+@media(max-width:980px){main.v2 .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){main.v2 .facts{grid-template-columns:minmax(0,1fr)}}
+main.v2 .stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+main.v2 .story{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--paper)}
+main.v2 .story .t{font:500 12.5px "JetBrains Mono",monospace;color:var(--slate)}
+main.v2 .story img{height:30px;width:auto;margin:14px 0}
+main.v2 .story p{color:var(--soft)}
+@media(max-width:760px){main.v2 .stories{grid-template-columns:minmax(0,1fr)}}
+main.v2 .price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+main.v2 .price ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+main.v2 .price li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-weight:700;background:var(--paper)}
+main.v2 .price li span{display:block;font-weight:500;color:var(--soft);font-size:15px;margin-top:4px}
+@media(max-width:820px){main.v2 .price{grid-template-columns:minmax(0,1fr)}}
+main.v2 .book{background:var(--navy);color:#eef1f4}
+main.v2 .book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+main.v2 .book h2{color:#fff}
+main.v2 .pilot{display:inline-block;background:var(--yel);color:#0A1628;font-weight:800;font-size:clamp(26px,3vw,34px);padding:6px 14px;border-radius:8px;margin:22px 0 14px}
+main.v2 .book .lead{color:#b9c4ce;font-size:17.5px;max-width:30em}
+main.v2 .book ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:#dfe5ea}
+main.v2 .book ul li{display:flex;gap:10px}
+main.v2 .book ul li::before{content:"✓";color:var(--yel);font-weight:800}
+main.v2 form{background:#fff;color:#101418;border-radius:14px;padding:clamp(20px,3vw,30px);display:grid;gap:14px}
+main.v2 form h3{font-size:21px}
+main.v2 label{display:grid;gap:6px;font-weight:700;font-size:15px}
+main.v2 input,main.v2 select{font:500 16px Outfit,system-ui,sans-serif;min-height:48px;padding:0 12px;border:1.5px solid #c9d2da;border-radius:9px;background:#fff;color:#101418;width:100%}
+main.v2 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+main.v2 form .vbtn{background:var(--yel);color:#0A1628;width:100%;margin-top:4px}
+main.v2 .err{color:#b42318;font-weight:600;font-size:14.5px;min-height:0}
+main.v2 .err:empty{display:none}
+main.v2 .done{display:none;gap:14px}
+main.v2 .done.show{display:grid}
+@media(max-width:860px){main.v2 .book .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){main.v2 .two{grid-template-columns:minmax(0,1fr)}}
+main.v2 .faq{max-width:820px}
+main.v2 details{border-bottom:1px solid var(--line)}
+main.v2 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;font-size:18px;min-height:44px}
+main.v2 summary::-webkit-details-marker{display:none}
+main.v2 summary::after{content:"+";font-size:24px;line-height:1;color:var(--slate)}
+main.v2 details[open] summary::after{content:"–"}
+main.v2 details p{padding:0 0 20px;color:var(--soft)}
+main.v2 .msp{border-top:1px solid var(--line)}
+main.v2 .msp .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+main.v2 .msp p{color:var(--soft);max-width:42em;margin-top:8px}
+    </style>
+
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Organization","name":"Vigilense AI","alternateName":["Vigilance AI","Vigilense","Vigilance"],"url":"https://vigilense.ai","logo":"https://vigilense.ai/vigilense-logo.png","description":"The Sovereign SOC - BYODb SIEM + Autonomous AI SOC Analyst. Query your databases in place, zero ingestion fees, AI-powered investigation and resolution.","email":"sales@vigilense.ai","sameAs":["https://www.linkedin.com/company/111587909/","https://x.com/VigilenseAI","https://www.youtube.com/@VigilenseAI"],"numberOfEmployees":{"@type":"QuantitativeValue","minValue":1,"maxValue":50},"industry":"Cybersecurity","knowsAbout":["SIEM","SOC Automation","AI Security Operations","BYODb","Threat Detection","Incident Response"]}
-    </script>
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Vigilense AI","alternateName":"Vigilance AI","applicationCategory":"SecurityApplication","operatingSystem":"Cloud","description":"Sovereign SOC platform combining BYODb SIEM with autonomous AI investigation. Zero ingestion fees, human-in-the-loop resolution.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Risk-free pilot - no charge until proven value"}}
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://vigilense.ai/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Platform",
+   "item": "https://vigilense.ai/platform/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "AI SOC Analyst",
+   "item": "https://vigilense.ai/platform/ai-soc-analyst/"
+  }
+ ]
+}
     </script>
     <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://vigilense.ai/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Platform",
-      "item": "https://vigilense.ai/platform/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "AI SOC Analyst",
-      "item": "https://vigilense.ai/platform/ai-soc-analyst/"
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Who is Vee?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Vee is the Vigilense AI SOC analyst. Vee picks up every alert, gathers the evidence, reaches a verdict with a confidence score and writes up the case with a recommended action."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How fast does Vee respond?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On the live Vigilense platform, 9 in 10 alerts are acknowledged within 36 seconds, and a typical investigation takes about four minutes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the confidence score?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Every verdict comes with a confidence score, plus checks such as evidence gaps, stale intelligence and sources that disagree, so you can see how sure Vee is and why."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can Vee act without approval?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only where you allow it. Destructive actions such as disabling an account or isolating a device need human approval by default, and any action can be rolled back."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Vee replace human analysts?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Vee takes on the repetitive investigation work so people can focus on the decisions that matter. Critical calls stay with a person."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which tools does Vee work with?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Vee works with your SIEM, EDR, identity, email and cloud tools, including Microsoft 365, Entra ID, Defender, CrowdStrike, SentinelOne, Okta, AWS, Azure and Google Cloud."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can we see Vee on our own data?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Book a 15-minute walkthrough. If it is a fit, Vee reviews your Microsoft 365 for 14 days, read-only, and you get a full risk report."
+   }
+  }
+ ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Vee, the Vigilense AI SOC Analyst",
+ "url": "https://vigilense.ai/platform/ai-soc-analyst/",
+ "description": "Meet Vee, the Vigilense AI SOC analyst. Alerts acknowledged in under a minute, investigated with evidence, confidence scores and MITRE ATT&CK mapping, with human approval on critical actions.",
+ "applicationCategory": "SecurityApplication",
+ "operatingSystem": "Cloud",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Vigilense AI",
+  "url": "https://vigilense.ai/"
+ }
 }
     </script>
 </head>
 <body>
-    <!-- Navigation -->
+
+    <!-- ========================================
+         SECTION 1: NAVIGATION
+         ======================================== -->
     <nav class="navbar">
         <div class="container">
             <a href="/" class="nav-brand">
-                <img src="/vigilense-logo.png?v=2" alt="Vigilense AI - Autonomous Vigilance for Security Teams" class="logo-icon">
+                <img src="/vigilense-logo.png?v=2" alt="Vigilense AI - Autonomous Vigilance for Security Teams" class="logo-icon" width="56" height="56">
                 <span class="logo-text"><span class="logo-vigilense">Vigilense</span><span class="logo-ai"> AI</span></span>
             </a>
             <ul class="nav-menu">
@@ -119,291 +365,489 @@
         </div>
     </nav>
 
-    <!-- Hero -->
-    <section class="trust-hero">
-        <div class="container">
-            <div class="trust-hero-content">
-                <span class="section-tag">AI SOC Analyst</span>
-                <h1>AI SOC Analyst - Autonomous Threat Investigation</h1>
-                <p>Your autonomous AI security analyst enriches alerts across 50+ sources, correlates signals across your environment, and delivers actionable verdicts in seconds. Reduce mean time to detect and resolve with human-in-the-loop controls that keep you in command.</p>
-            </div>
-        </div>
-    </section>
+    <main class="v2">
+<style>
+main.v2 .crumbs{font:500 13px "JetBrains Mono",monospace;color:var(--soft);margin-bottom:16px}
+main.v2 .crumbs a{color:var(--soft);text-decoration:none}
+main.v2 svg.viz{display:block;width:100%;height:auto;border-radius:22px}
+main.v2 figure{margin:0}
+main.v2 .ai-pulse{animation:aip 1.8s ease-in-out infinite}
+@keyframes aip{0%,100%{opacity:1}50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){main.v2 .ai-pulse{animation:none}}
+main.v2 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+main.v2 .num{background:var(--navy);border-radius:18px;padding:24px;color:#fff}
+main.v2 .num b{display:block;font-size:clamp(32px,3.4vw,42px);color:var(--yel);line-height:1}
+main.v2 .num span{display:block;margin-top:10px;color:#CBD5E1;font-size:15px}
+main.v2 .fn{margin-top:14px;font-size:13px;color:var(--soft)}
+main.v2 .case{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:26px;box-shadow:0 10px 30px rgba(10,22,40,.06)}
+main.v2 .case-hd{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line)}
+main.v2 .case-hd b{color:var(--ink);font-size:16px}
+main.v2 .case-hd small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
+main.v2 .pill{font:700 11px "JetBrains Mono",monospace;padding:5px 10px;border-radius:999px;white-space:nowrap}
+main.v2 .pill.crit{background:#FDE8E8;color:#B42318}
+main.v2 .tlx{background:var(--panel);padding:20px 22px}
+main.v2 .tlx .lbl{font:600 11.5px "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--soft);text-transform:uppercase}
+main.v2 .tlx ol{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;position:relative}
+main.v2 .tlx ol::before{content:"";position:absolute;left:8px;right:8px;top:7px;height:2px;background:var(--yel);opacity:.6}
+main.v2 .tlx li{position:relative;padding-top:24px;font-size:14px;color:var(--ink)}
+main.v2 .tlx li::before{content:"";position:absolute;top:0;left:0;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--yel)}
+main.v2 .tlx li time{display:block;font:500 12px "JetBrains Mono",monospace;color:var(--soft)}
+main.v2 .case-meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px 22px;border-bottom:1px solid var(--line);font:600 12.5px "JetBrains Mono",monospace;color:var(--soft)}
+main.v2 .case-meta em{font-style:normal;color:var(--ink)}
+main.v2 .case-meta .conf{color:var(--slate)}
+main.v2 .case-body{display:grid;grid-template-columns:1.5fr 1fr;gap:0}
+main.v2 .case-body > div{padding:20px 22px}
+main.v2 .case-body > div + div{border-left:1px solid var(--line)}
+main.v2 .case-body h4{margin:0 0 10px;font:700 12.5px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+main.v2 .case-body p{margin:0 0 12px;color:var(--soft);font-size:15px}
+main.v2 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+main.v2 .tags span{font:600 12px "JetBrains Mono",monospace;background:rgba(0,212,170,.12);color:var(--slate);border-radius:8px;padding:5px 9px}
+main.v2 .sig{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+main.v2 .sig div{background:var(--panel);border-radius:10px;padding:12px;text-align:center}
+main.v2 .sig b{display:block;font:700 20px "JetBrains Mono",monospace;color:var(--ink)}
+main.v2 .sig span{font-size:12px;color:var(--soft)}
+main.v2 .act{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:14px;background:var(--navy);color:#fff;border-radius:12px;padding:12px 14px;font-size:14.5px}
+main.v2 .act .badge{font:700 11px "JetBrains Mono",monospace;background:var(--yel);color:var(--navy);padding:5px 10px;border-radius:999px}
+main.v2 .dash{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+main.v2 .tile{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}
+main.v2 .tile .t{font:600 11.5px "JetBrains Mono",monospace;letter-spacing:.06em;color:var(--soft);text-transform:uppercase}
+main.v2 .tile b{display:block;font-size:30px;color:var(--ink);margin:6px 0 4px}
+main.v2 .tile b.g{color:var(--slate)}
+main.v2 .tile span{font-size:13px;color:var(--soft)}
+main.v2 .slat{width:100%;border-collapse:separate;border-spacing:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:16px;font-size:15px}
+main.v2 .slat th,main.v2 .slat td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+main.v2 .slat thead th{background:var(--panel);font:600 12px "JetBrains Mono",monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--soft)}
+main.v2 .slat tbody th{color:var(--ink);font-weight:600}
+main.v2 .slat td{color:var(--soft)}
+main.v2 .slat td.ok{color:var(--slate);font-weight:700}
+main.v2 .slat tr:last-child th,main.v2 .slat tr:last-child td{border-bottom:0}
+main.v2 .sev{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:9px;vertical-align:middle}
+main.v2 .sev-critical{background:#E5484D} main.v2 .sev-high{background:#F5A524} main.v2 .sev-medium{background:#F5C451} main.v2 .sev-low{background:#30A46C} main.v2 .sev-info{background:#64748B}
+main.v2 .two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:8px;align-items:start}
+main.v2 .rep{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+main.v2 .shots{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+main.v2 .shots img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(10,22,40,.08)}
+main.v2 .rep ul{list-style:none;padding:0;margin:16px 0 0}
+main.v2 .rep li{position:relative;padding-left:26px;margin:0 0 10px;color:var(--soft);font-size:15.5px}
+main.v2 .rep li::before{content:"\2713";position:absolute;left:0;color:var(--slate);font-weight:700}
+main.v2 .gate{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(10,22,40,.06)}
+main.v2 .gate h3{margin:0 0 6px;color:var(--ink)}
+main.v2 .gate p{margin:0 0 16px;color:var(--soft);font-size:15px}
+main.v2 .gate label{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:12px}
+main.v2 .gate input{display:block;width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+main.v2 .gate button{width:100%;margin-top:6px}
+main.v2 .gate .fine{font-size:12.5px;color:var(--soft);margin:12px 0 0}
+main.v2 #rf-msg{color:#B42318;font-size:14px;min-height:1em;margin:8px 0 0}
+main.v2 #rf-done{display:none;text-align:center}
+main.v2 #rf-done a.vbtn{display:inline-block;margin-top:14px}
+main.v2 .cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;font-size:15px}
+main.v2 .cmp th,main.v2 .cmp td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+main.v2 .cmp thead th{background:var(--panel);font:600 12.5px "JetBrains Mono",monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--soft)}
+main.v2 .cmp thead th:nth-child(2){color:var(--slate)}
+main.v2 .cmp tbody th{color:var(--ink);width:20%}
+main.v2 .cmp td:nth-of-type(1){color:var(--ink);font-weight:600}
+main.v2 .cmp td:nth-of-type(2){color:var(--soft)}
+main.v2 .cmp tr:last-child th,main.v2 .cmp tr:last-child td{border-bottom:0}
+main.v2 a.more{display:inline-block;margin-top:14px;color:var(--slate);font-weight:600;text-decoration:none}
+@media (max-width:900px){main.v2 .nums,main.v2 .dash{grid-template-columns:1fr 1fr}main.v2 .case-body,main.v2 .two,main.v2 .rep{grid-template-columns:1fr}main.v2 .case-body > div + div{border-left:0;border-top:1px solid var(--line)}}
+@media (max-width:600px){main.v2 .nums,main.v2 .dash{grid-template-columns:1fr}main.v2 .tlx ol{grid-template-columns:1fr}main.v2 .tlx ol::before{display:none}main.v2 .cmp thead{display:none}main.v2 .cmp tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}main.v2 .cmp th,main.v2 .cmp td{display:block;border:0;padding:4px 16px}main.v2 .cmp tbody th{width:auto;font-size:16px}main.v2 .cmp td:nth-of-type(1)::before{content:"Vee: ";color:var(--slate)}main.v2 .cmp td:nth-of-type(2)::before{content:"Traditional tier one: ";font-weight:600;color:var(--ink)}main.v2 .slat th,main.v2 .slat td{padding:10px 10px;font-size:14px}}
+</style>
 
-    <!-- How It Works -->
-    <section style="padding: 80px 0; background: var(--bg-primary);">
-        <div class="container">
-            <h2 style="text-align: center; margin-bottom: 48px;">How It Works</h2>
-            <p class="section-intro" style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 48px; font-size: 1.05rem;">The AI SOC Analyst operates as a continuous investigation pipeline-from alert intake to resolution-in under a minute for most cases.</p>
-            <div class="arch-overview-grid">
-                <div class="arch-overview-card">
-                    <div class="arch-icon">1</div>
-                    <h3>Alert Intake</h3>
-                    <p>Incoming alerts from your SIEM, EDR, and security tools are ingested in real time. The autonomous AI SOC analyst normalizes and prioritizes by severity, blast radius, and asset criticality.</p>
-                    <ul>
-                        <li>Multi-source alert aggregation</li>
-                        <li>Automatic deduplication</li>
-                        <li>Risk-based prioritization</li>
-                    </ul>
-                </div>
-                <div class="arch-overview-card">
-                    <div class="arch-icon">2</div>
-                    <h3>Enrichment</h3>
-                    <p>Each alert is enriched across 50+ sources-threat intel, identity context, asset data, EDR telemetry-giving the AI security analyst full visibility before making decisions.</p>
-                    <ul>
-                        <li>Threat intel lookups</li>
-                        <li>User and asset context</li>
-                        <li>Historical behavior baselines</li>
-                    </ul>
-                </div>
-                <div class="arch-overview-card">
-                    <div class="arch-icon">3</div>
-                    <h3>Correlation & Verdict</h3>
-                    <p>The AI analyst correlates signals across your environment to distinguish true positives from false positives. A verdict-Benign, Suspicious, or Confirmed Threat-is delivered with supporting evidence.</p>
-                    <ul>
-                        <li>Cross-signal correlation</li>
-                        <li>Evidence-backed reasoning</li>
-                        <li>Confidence scoring</li>
-                    </ul>
-                </div>
-                <div class="arch-overview-card">
-                    <div class="arch-icon">4</div>
-                    <h3>Resolution</h3>
-                    <p>Based on the verdict, the SOC analyst executes the resolution workflow you configured: auto-close false positives, create tickets, block IPs, disable sessions, or escalate. Every destructive action requires approval unless you explicitly allow autonomy.</p>
-                    <ul>
-                        <li>Per-action approval gates (block, isolate, disable)</li>
-                        <li>One-click rollback on every action taken</li>
-                        <li>Policy guardrails by severity, asset type, and time-of-day</li>
-                        <li>Immutable audit trail for compliance</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="band">
+  <div class="wrap vhero">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/platform/">Platform</a> / AI SOC Analyst</nav>
+      <span class="tag">AI SOC Analyst</span>
+      <h1>Meet Vee, your AI SOC analyst. <mark>Every alert investigated, every call explained.</mark></h1>
+      <p class="sub">Vee acknowledges alerts in under a minute, investigates each one across 50+ sources and shows its working: the evidence, a confidence score and MITRE ATT&amp;CK mapping. Anything disruptive waits for a person to approve it.</p>
+      <div class="ctas">
+        <a class="vbtn" href="#book" data-cta="aisoc-hero">Book a 15-minute walkthrough</a>
+        <a class="vbtn ghost" href="#report">Get the sample report</a>
+      </div>
+    </div>
+    <figure role="img" aria-label="Example of a case summary from Vee, the Vigilense AI SOC analyst: verdict malicious with 92 percent confidence, no evidence gaps, no disagreeing sources, no stale intelligence, mapped to MITRE ATT&amp;CK techniques, with the recommended action of locking the account waiting for approval"><svg class="viz" viewBox="0 0 520 470" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="520" height="470" rx="22" fill="#0A1628"/><circle cx="52" cy="54" r="20" fill="#00D4AA"/><text x="52" y="60" text-anchor="middle" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:18px;font-weight:800" fill="#0A1628">V</text><text x="84" y="50" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:16px;font-weight:700" fill="#FFFFFF">Vee · case summary</text><text x="84" y="70" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:12.5px;font-weight:400" fill="#CBD5E1">Suspicious sign-in, finance account</text><circle cx="130" cy="190" r="62" fill="none" stroke="rgba(148,163,184,.25)" stroke-width="12"/><path class="ai-ring" d="M130 128 A62 62 0 1 1 100.1 135.7" fill="none" stroke="#00D4AA" stroke-width="12" stroke-linecap="round"/><text x="130" y="194" text-anchor="middle" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:28px;font-weight:800" fill="#FFFFFF">92%</text><text x="130" y="216" text-anchor="middle" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;font-weight:400" fill="#CBD5E1">confidence</text><rect x="230" y="128" width="258" height="30" rx="15" fill="#00D4AA"/><text x="359" y="148" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;font-weight:700" fill="#0A1628">VERDICT · MALICIOUS</text><text x="240" y="186" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;font-weight:400" fill="#CBD5E1">Evidence gaps</text><text x="480" y="186" text-anchor="end" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;font-weight:700" fill="#FFFFFF">0</text><path d="M240 196 H480" stroke="rgba(148,163,184,.18)"/><text x="240" y="216" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;font-weight:400" fill="#CBD5E1">Sources disagreeing</text><text x="480" y="216" text-anchor="end" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;font-weight:700" fill="#FFFFFF">0</text><path d="M240 226 H480" stroke="rgba(148,163,184,.18)"/><text x="240" y="246" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;font-weight:400" fill="#CBD5E1">Stale intel</text><text x="480" y="246" text-anchor="end" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;font-weight:700" fill="#FFFFFF">0</text><path d="M240 256 H480" stroke="rgba(148,163,184,.18)"/><text x="32" y="296" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.1em" fill="#94A3B8">MITRE ATT&amp;CK</text><rect x="32" y="312" width="170" height="28" rx="8" fill="rgba(0,212,170,.12)" stroke="rgba(0,212,170,.45)"/><text x="117.0" y="331" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11.5px;font-weight:600" fill="#00D4AA">TA0001 Initial Access</text><rect x="210" y="312" width="160" height="28" rx="8" fill="rgba(0,212,170,.12)" stroke="rgba(0,212,170,.45)"/><text x="290.0" y="331" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11.5px;font-weight:600" fill="#00D4AA">T1078 Valid Accounts</text><rect x="32" y="350" width="170" height="28" rx="8" fill="rgba(0,212,170,.12)" stroke="rgba(0,212,170,.45)"/><text x="117.0" y="369" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11.5px;font-weight:600" fill="#00D4AA">T1114 Email Collection</text><rect x="32" y="392" width="456" height="46" rx="12" fill="rgba(0,212,170,.10)" stroke="#00D4AA"/><circle class="ai-pulse" cx="56" cy="415" r="8" fill="none" stroke="#00D4AA" stroke-width="2.5"/><text x="74" y="420" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:13.5px;font-weight:600" fill="#FFFFFF">Lock account, remove forwarding rule</text><rect x="362" y="403" width="114" height="24" rx="12" fill="#00D4AA"/><text x="419" y="419" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700" fill="#0A1628">NEEDS APPROVAL</text><text x="32" y="458" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:11.5px;font-weight:400" fill="#94A3B8">Example case, not a real customer event.</text></svg></figure>
+  </div>
+</section>
 
-    <!-- 50+ Enrichment Sources -->
-    <section style="padding: 80px 0; background: var(--bg-secondary);">
-        <div class="container">
-            <h2 style="text-align: center; margin-bottom: 48px;">Enrichment Sources</h2>
-            <p class="section-intro" style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 48px; font-size: 1.05rem;">The AI SOC Analyst pulls context from every corner of your security stack. Richer data means better verdicts.</p>
-            <div class="certifications-grid">
-                <div class="cert-card">
-                    <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg></div>
-                    <h3>Threat Intel Feeds</h3>
-                    <p>IP reputation, malware hashes, domain blocklists. Real-time threat intel from commercial and open-source feeds to identify known bad actors.</p>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-                    <h3>Identity Providers</h3>
-                    <p>Azure AD, Okta, Google Workspace. User roles, group membership, MFA status, and login history to assess identity risk.</p>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><circle cx="6" cy="6" r="1"/><circle cx="6" cy="18" r="1"/></svg></div>
-                    <h3>Asset Management</h3>
-                    <p>CMDB, vulnerability scanners, endpoint inventories. Criticality, ownership, and patch status for prioritization.</p>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-                    <h3>EDR & XDR</h3>
-                    <p>CrowdStrike, Microsoft Defender, SentinelOne. Process trees, file hashes, and behavioral detections for deep investigation.</p>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 10h-1.26A8 8 0 109 20h9a5 5 0 000-10z"/></svg></div>
-                    <h3>Cloud Logs</h3>
-                    <p>AWS CloudTrail, Azure Activity Logs, GCP Audit Logs. IAM, resource changes, and anomalous API activity.</p>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg></div>
-                    <h3>Email Security</h3>
-                    <p>Microsoft 365, Proofpoint, Mimecast. Phishing verdicts, attachment sandbox results, and sender reputation.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="band" id="results" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Real results</span>
+    <h2>Measured on the live Vigilense platform</h2>
+    <div class="nums">
+      <div class="num"><b>36 sec</b><span>9 in 10 alerts acknowledged within this time</span></div>
+      <div class="num"><b>~4 min</b><span>typical investigation (median 4.2 minutes)</span></div>
+      <div class="num"><b>96.4%</b><span>of first-response targets met, across all severities</span></div>
+      <div class="num"><b>71.8%</b><span>of decisions handled without a human</span></div>
+      <div class="num"><b>45x</b><span>faster than manual response</span></div>
+      <div class="num"><b>6,212</b><span>duplicate alerts removed before reaching an analyst</span></div>
+    </div>
+    <p class="fn">Figures from the live Vigilense platform, based on 1,874 investigations and 214 resolved incident groups in the reporting period shown.</p>
+  </div>
+</section>
 
-    <!-- Resolution Workflow -->
-    <section style="padding: 80px 0; background: var(--bg-primary);">
-        <div class="container">
-            <h2 style="text-align: center; margin-bottom: 48px;">Resolution Workflow</h2>
-            <p class="section-intro" style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 48px; font-size: 1.05rem;">The SOC analyst doesn't just investigate - it resolves. But it never acts outside the boundaries you define. Every destructive action (isolating a host, disabling a user, blocking an IP) passes through your approval gate unless you explicitly grant autonomy. One-click rollback is available on every action taken.</p>
-            <div class="practices-grid">
-                <div class="practice-card">
-                    <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00D4AA" stroke-width="2" stroke-linecap="round" style="vertical-align:-3px; margin-right:6px;"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Auto-Resolve False Positives</h4>
-                    <ul>
-                        <li>Benign verdicts closed automatically</li>
-                        <li>Optional comment for audit</li>
-                        <li>Reduces alert fatigue dramatically</li>
-                    </ul>
-                </div>
-                <div class="practice-card">
-                    <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00D4AA" stroke-width="2" stroke-linecap="round" style="vertical-align:-3px; margin-right:6px;"><path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg>Create Tickets</h4>
-                    <ul>
-                        <li>Confirmed threats → Jira, ServiceNow, PagerDuty</li>
-                        <li>Pre-populated context and evidence</li>
-                        <li>Routing by severity or team</li>
-                    </ul>
-                </div>
-                <div class="practice-card">
-                    <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00D4AA" stroke-width="2" stroke-linecap="round" style="vertical-align:-3px; margin-right:6px;"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>Block IPs & Domains</h4>
-                    <ul>
-                        <li>Firewall and proxy integrations</li>
-                        <li>IP blocklists, URL filtering</li>
-                        <li>Approval gate optional</li>
-                    </ul>
-                </div>
-                <div class="practice-card">
-                    <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00D4AA" stroke-width="2" stroke-linecap="round" style="vertical-align:-3px; margin-right:6px;"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>Disable Sessions</h4>
-                    <ul>
-                        <li>Revoke user sessions in IdP</li>
-                        <li>Force password reset</li>
-                        <li>Disable compromised accounts</li>
-                        <li>Approval gate by default - one-click rollback</li>
-                    </ul>
-                </div>
-                <div class="practice-card">
-                    <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00D4AA" stroke-width="2" stroke-linecap="round" style="vertical-align:-3px; margin-right:6px;"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>Escalate Real Threats</h4>
-                    <ul>
-                        <li>P1/P2 alerts to on-call</li>
-                        <li>Slack/Teams notifications</li>
-                        <li>Runbooks and playbooks suggested</li>
-                    </ul>
-                </div>
-                <div class="practice-card">
-                    <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00D4AA" stroke-width="2" stroke-linecap="round" style="vertical-align:-3px; margin-right:6px;"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Full Audit Trail</h4>
-                    <ul>
-                        <li>Every action logged</li>
-                        <li>Who, what, when, why</li>
-                        <li>Export for compliance</li>
-                    </ul>
-                </div>
-            </div>
+<section class="band" id="case" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Inside a Vee investigation</span>
+    <h2>Vee shows its working on every case</h2>
+    <p class="intro">Each case comes with an attack timeline, a plain-English narrative, MITRE ATT&amp;CK mapping, a confidence score and checks on the quality of the evidence, so you can see exactly why Vee reached its verdict.</p>
+    <div class="case" role="img" aria-label="Example case view: invoice fraud attempt from a lookalike domain, with timeline, narrative, MITRE ATT&amp;CK tags, 92 percent confidence, trust signals and a recommended action awaiting approval">
+      <div class="case-hd"><div><b>Email security · invoice fraud attempt</b><small>Lookalike domain asking accounts payable to change bank details</small></div><span class="pill crit">CRITICAL</span></div>
+      <div class="tlx"><span class="lbl">Attack timeline · 3 events</span>
+        <ol>
+          <li><time>09:12</time>Email from a lookalike supplier domain fails DMARC</li>
+          <li><time>09:14</time>Same sender emails two more finance staff</li>
+          <li><time>09:15</time>Vee links the three messages into one case</li>
+        </ol>
+      </div>
+      <div class="case-meta"><span>Reasoning rounds <em>2</em></span><span>Evidence gaps <em>0</em></span><span class="conf">Confidence <em style="color:inherit">92%</em></span></div>
+      <div class="case-body">
+        <div>
+          <h4>Narrative</h4>
+          <p>A newly registered domain one letter off a real supplier emailed three finance staff asking for urgent bank detail changes. The domain fails DMARC and has never corresponded with the business before. This matches a payment fraud pattern.</p>
+          <h4>MITRE ATT&amp;CK mapping</h4>
+          <div class="tags"><span>TA0001 Initial Access</span><span>T1566 Phishing</span><span>T1656 Impersonation</span></div>
+          <div class="act"><span>Quarantine the three emails and block the sender domain</span><span class="badge">AWAITING APPROVAL</span></div>
         </div>
-    </section>
-
-    <!-- Human-in-the-Loop -->
-    <section style="padding: 80px 0; background: var(--bg-secondary);">
-        <div class="container">
-            <h2 style="text-align: center; margin-bottom: 48px;">Human-in-the-Loop Controls</h2>
-            <p class="section-intro" style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 48px; font-size: 1.05rem;">No AI agent should isolate a CEO's laptop or shut down a production database on a false positive. That's why every containment action is gated by default. You choose what runs autonomously and what requires a human to approve. Rollback is one click away, always.</p>
-            <div class="arch-overview-grid">
-                <div class="arch-overview-card">
-                    <div class="arch-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-                    <h3>Approve or Reject Actions</h3>
-                    <p>Every remediation action - blocking an IP, disabling an account, isolating a host - requires explicit operator approval by default. No action fires without your sign-off unless you choose to allow it.</p>
-                    <ul>
-                        <li>Action queue for review</li>
-                        <li>One-click approve or reject</li>
-                        <li>Bulk approval for low-risk actions</li>
-                    </ul>
-                </div>
-                <div class="arch-overview-card">
-                    <div class="arch-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg></div>
-                    <h3>Configurable Autonomy Levels</h3>
-                    <p>Set per-action-type policies: auto-resolve benign, approve blocks, escalate confirmed threats. Adjust by severity or data sensitivity.</p>
-                    <ul>
-                        <li>Per-workflow autonomy settings</li>
-                        <li>Severity-based overrides</li>
-                        <li>Time-of-day policies</li>
-                    </ul>
-                </div>
-                <div class="arch-overview-card">
-                    <div class="arch-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
-                    <h3>Full Audit Trail</h3>
-                    <p>Every AI decision, every action taken, every override-logged with timestamps, operator IDs, and rationale for compliance and forensics.</p>
-                    <ul>
-                        <li>Immutable event log</li>
-                        <li>SIEM export</li>
-                        <li>Compliance-ready retention</li>
-                    </ul>
-                </div>
-                <div class="arch-overview-card">
-                    <div class="arch-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg></div>
-                    <h3>One-Click Rollback</h3>
-                    <p>Made a call you disagree with? Reverse any action the AI took with a single click. Override any verdict. Every rollback is logged and feeds back into the model to prevent repeat mistakes.</p>
-                    <ul>
-                        <li>Instant rollback on any containment action</li>
-                        <li>Manual verdict override</li>
-                        <li>Feedback loop - corrections train better future decisions</li>
-                    </ul>
-                </div>
-            </div>
+        <div>
+          <h4>Trust signals</h4>
+          <div class="sig"><div><b>0</b><span>disagreements</span></div><div><b>0</b><span>stale intel</span></div><div><b>0</b><span>single source</span></div></div>
+          <p style="margin-top:14px">Vee flags when sources disagree, intelligence is out of date or a verdict rests on one source, so weak calls are easy to spot.</p>
         </div>
-    </section>
+      </div>
+    </div>
+    <p class="fn">Example recreated from the Vigilense console. The case details are illustrative.</p>
+  </div>
+</section>
 
-    <!-- CTA -->
-    <section style="padding: 80px 0; text-align: center; background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);">
-        <div class="container">
-            <h2 style="font-family: 'Syne', sans-serif; font-size: 2rem; margin-bottom: 16px;">Ready to Autonomize Your SOC?</h2>
-            <p style="color: var(--text-secondary); max-width: 500px; margin: 0 auto 32px; font-size: 1.1rem;">See the AI SOC Analyst investigate a real threat in under 60 seconds.</p>
-            <a href="/demo/" class="btn btn-primary btn-large">Book a Demo →</a>
-            <p style="margin-top: 16px; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem;"><a href="/resources/what-is-ai-soc-analyst/" style="color: var(--accent, #00D4AA); text-decoration: none;">Read: What is an AI SOC Analyst? →</a></p>
+<section class="band" id="metrics" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Every stage is measured</span>
+    <h2>Response times and targets you can check</h2>
+    <p class="intro">Vee's work is measured from the moment an alert arrives, and tracked against first-response targets for each severity.</p>
+    <div class="dash">
+      <div class="tile"><span class="t">Acknowledge</span><b>36 sec</b><span>9 in 10 alerts · median 12 sec</span></div>
+      <div class="tile"><span class="t">Investigate</span><b>7.3 min</b><span>9 in 10 alerts · median 4.2 min</span></div>
+      <div class="tile"><span class="t">Contain</span><b>11.8 min</b><span>9 in 10 containments · median 6.6 min</span></div>
+      <div class="tile"><span class="t">First-response targets met</span><b class="g">96.4%</b><span>across all severities</span></div>
+      <div class="tile"><span class="t">Auto-resolved</span><b class="g">36.4%</b><span>of incidents closed with no manual work</span></div>
+      <div class="tile"><span class="t">Analyst hours saved</span><b class="g">486</b><span>estimated, in the reporting period</span></div>
+    </div>
+    <div class="two">
+      <table class="slat">
+        <thead><tr><th scope="col">Severity</th><th scope="col">Target</th><th scope="col">Met</th><th scope="col">Compliance</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><span class="sev sev-critical"></span>Critical</th><td>15 minutes</td><td>18 of 18</td><td class="ok">100%</td></tr>
+          <tr><th scope="row"><span class="sev sev-high"></span>High</th><td>30 minutes</td><td>55 of 57</td><td class="ok">96.5%</td></tr>
+          <tr><th scope="row"><span class="sev sev-medium"></span>Medium</th><td>2 hours</td><td>90 of 94</td><td class="ok">95.7%</td></tr>
+          <tr><th scope="row"><span class="sev sev-low"></span>Low</th><td>8 hours</td><td>38 of 39</td><td class="ok">97.4%</td></tr>
+          <tr><th scope="row"><span class="sev sev-info"></span>Info</th><td>24 hours</td><td>6 of 6</td><td class="ok">100%</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <p class="fn" style="margin-top:22px;font-size:15px">First-response targets by severity on the live platform. Critical alerts get a response within 15 minutes, and every critical alert in the period met that target.</p>
+        <p class="fn">Figures from the live Vigilense platform: 1,874 investigations, 214 resolved incident groups and 96 containment actions in the reporting period. "9 in 10" means 90% of cases finished within that time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pipeline" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">How Vee investigates</span>
+    <h2>From alert to resolution in four steps</h2>
+    <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+      <div class="step"><div class="k">01</div><b>Intake</b><p>Alerts from your SIEM, EDR, email and identity tools arrive in real time. Vee removes duplicates and ranks them by severity, blast radius and how critical the asset is.</p></div>
+      <div class="step"><div class="k">02</div><b>Enrichment</b><p>Each alert is checked against 50+ sources, from threat intelligence to user, device and asset context, so Vee sees the full picture first.</p></div>
+      <div class="step"><div class="k">03</div><b>Correlation and verdict</b><p>Vee links related signals and reaches a verdict of benign, suspicious or confirmed threat, with the evidence, a confidence score and MITRE ATT&amp;CK mapping.</p></div>
+      <div class="step"><div class="k">04</div><b>Resolution</b><p>Vee runs the workflow you set: close false positives, raise tickets, block, contain or escalate. Destructive actions wait for approval unless you allow otherwise.</p></div>
+    </div>
+    <a class="more" href="/platform/how-it-works/">See how Vee works with the six agents &rarr;</a>
+  </div>
+</section>
+
+<section class="band" id="sources" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Enrichment sources</span>
+    <h2>Context from every corner of your security stack</h2>
+    <div class="grid3" style="margin-top:24px">
+      <div class="fact"><b>Threat intelligence</b><p>IP reputation, malware hashes and domain blocklists from commercial and open-source feeds.</p></div>
+      <div class="fact"><b>Identity providers</b><p>Microsoft Entra ID, Okta and Google Workspace: roles, groups, MFA status and sign-in history.</p></div>
+      <div class="fact"><b>Asset management</b><p>Asset inventories and vulnerability scanners: criticality, ownership and patch status.</p></div>
+      <div class="fact"><b>EDR and XDR</b><p>Microsoft Defender, CrowdStrike and SentinelOne: process trees, file hashes and behaviour detections.</p></div>
+      <div class="fact"><b>Cloud logs</b><p>AWS CloudTrail, Azure activity logs and Google Cloud audit logs: identity, resource and API activity.</p></div>
+      <div class="fact"><b>Email security</b><p>Microsoft 365, Proofpoint and Mimecast: phishing verdicts, attachment results and sender reputation.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="actions" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Resolution workflow</span>
+    <h2>Vee doesn't just investigate. It resolves, within your rules.</h2>
+    <div class="grid3" style="margin-top:24px">
+      <div class="fact"><b>Close false positives</b><p>Benign verdicts are closed automatically with a written reason, which cuts alert fatigue.</p></div>
+      <div class="fact"><b>Create tickets</b><p>Confirmed threats go to Jira, ServiceNow or PagerDuty with the evidence already attached.</p></div>
+      <div class="fact"><b>Block IPs and domains</b><p>Through your firewall and proxy integrations, with an optional approval step.</p></div>
+      <div class="fact"><b>Disable sessions</b><p>Revoke sessions, force a password reset or disable an account. Approval is on by default.</p></div>
+      <div class="fact"><b>Escalate real threats</b><p>Urgent cases go to whoever is on call through Slack or Teams, with a suggested runbook.</p></div>
+      <div class="fact"><b>Log everything</b><p>Every action is recorded: who, what, when and why, ready to export for audits.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="control" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Human in the loop</span>
+    <h2>You decide what Vee does on its own</h2>
+    <p class="intro">No AI should isolate the CEO's laptop or shut down a production database on a false positive. Containment is gated by default, and rollback is always one click away.</p>
+    <div class="grid3" style="margin-top:24px;grid-template-columns:repeat(4,minmax(0,1fr))">
+      <div class="fact"><b>Approve or reject</b><p>Blocking an IP, disabling an account or isolating a device needs your approval by default, from one review queue.</p></div>
+      <div class="fact"><b>Autonomy you configure</b><p>Decide per action type what Vee may do alone, with overrides by severity, data sensitivity and time of day.</p></div>
+      <div class="fact"><b>Full audit trail</b><p>Every verdict, action and override is logged with timestamps, who approved it and why.</p></div>
+      <div class="fact"><b>One-click rollback</b><p>Reverse any action Vee took and override any verdict. Every rollback is logged too.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="report" style="padding-top:0">
+  <div class="wrap rep">
+    <div>
+      <span class="kicker">Sample report</span>
+      <h2>See what you get after 14 days</h2>
+      <p class="intro">During the free 14-day review, Vee reads your Microsoft 365 activity, read-only, and our team checks the findings. This 24-page sample shows the report you receive.</p>
+      <ul>
+        <li>Findings ranked as realised risks, attack paths and posture gaps</li>
+        <li>Attack timelines with the fix for each finding</li>
+        <li>A breach impact map: whose data is exposed if one thing fails</li>
+        <li>Your Essential Eight and Privacy Act position</li>
+        <li>Prioritised actions for today, this week and this quarter</li>
+      </ul>
+      <div class="shots" style="margin-top:22px">
+        <img src="/platform/ai-soc-analyst/img/report-p1.jpg" alt="Sample report cover: Microsoft 365 Risk Report, 14-day read-only review" loading="lazy" width="880" height="621">
+        <img src="/platform/ai-soc-analyst/img/report-p3.jpg" alt="Sample report key findings page: 2 realised risks, 4 attack paths and 13 posture gaps" loading="lazy" width="880" height="621">
+        <img src="/platform/ai-soc-analyst/img/report-p7.jpg" alt="Sample report realised risk page showing an attack timeline and how to fix it" loading="lazy" width="880" height="621">
+        <img src="/platform/ai-soc-analyst/img/report-p18.jpg" alt="Sample report compliance page covering the Essential Eight and the Privacy Act" loading="lazy" width="880" height="621">
+      </div>
+    </div>
+    <div class="gate">
+      <form id="rf" action="https://formspree.io/f/mqedeopk" method="POST" novalidate>
+        <h3>Get the sample report</h3>
+        <p>Enter your details and the 24-page PDF is yours straight away.</p>
+        <label>Name<input id="rf-name" name="name" autocomplete="name" required></label>
+        <label>Work email<input id="rf-email" name="email" type="email" autocomplete="email" required></label>
+        <label>Company <span style="font-weight:400;color:var(--soft)">(optional)</span><input id="rf-company" name="company" autocomplete="organization"></label>
+        <input type="hidden" name="inquiry_type" value="sample-report-download"><input type="hidden" name="use_case" value="ai-soc-analyst"><input type="hidden" name="_subject" value="Sample report download from vigilense.ai AI SOC Analyst page">
+        <button class="vbtn" type="submit">Get the sample report</button>
+        <p id="rf-msg" role="alert"></p>
+        <p class="fine">We'll use your details to send occasional updates about Vigilense. You can opt out any time.</p>
+      </form>
+      <div id="rf-done">
+        <h3>Your report is ready</h3>
+        <p>Thanks. Download the sample below.</p>
+        <a class="vbtn" href="/downloads/vigilense-m365-risk-report-sample.pdf" target="_blank" rel="noopener" data-cta="sample-report-download">Download the sample report (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="compare" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Side by side</span>
+    <h2>Vee vs a traditional tier-one analyst</h2>
+    <table class="cmp">
+      <thead><tr><th scope="col">Factor</th><th scope="col">Vee</th><th scope="col">Traditional tier one</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Alert coverage</th><td>Every alert, around the clock</td><td>Whatever the shift can get through</td></tr>
+          <tr><th scope="row">First response</th><td>Acknowledged in under a minute</td><td>Depends on the queue and the hour</td></tr>
+          <tr><th scope="row">Consistency</th><td>Same steps on every alert, every step logged</td><td>Varies from analyst to analyst</td></tr>
+          <tr><th scope="row">Explaining the call</th><td>Evidence, confidence score and MITRE ATT&amp;CK mapping</td><td>Notes vary in depth</td></tr>
+          <tr><th scope="row">Critical actions</th><td>Wait for a person to approve</td><td>Analyst decides alone</td></tr>
+      </tbody>
+    </table>
+    <p class="fn">Vee isn't a replacement for people. It takes the repetitive first-line work so people can focus on the decisions. <a href="/blog/can-ai-soc-analyst-replace-human-analysts/" style="color:var(--slate)">Can an AI SOC analyst replace humans?</a></p>
+  </div>
+</section>
+
+<section class="band" id="who" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Who it's for</span>
+    <h2>Built for teams without a 24/7 security operation</h2>
+    <div class="grid3" style="margin-top:24px">
+      <div class="fact"><b>Small businesses</b><p>No security team? Vee does the watching and investigating, and tells you plainly when something needs you. <a href="/small-business/" style="color:var(--slate)">For small business</a></p></div>
+      <div class="fact"><b>Mid-sized IT teams</b><p>Hand Vee the alert queue and keep your team on projects, with approval over anything disruptive. <a href="/for-businesses/" style="color:var(--slate)">For mid-sized business</a></p></div>
+      <div class="fact"><b>MSPs and MSSPs</b><p>Investigate alerts across every client with the people you already have, under your own brand. <a href="/mssp/" style="color:var(--slate)">Partner program</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <span class="kicker">Questions</span>
+    <h2>AI SOC analyst questions, answered</h2>
+    <div style="margin-top:20px">
+      <details><summary>Who is Vee?</summary><p>Vee is the Vigilense AI SOC analyst. Vee picks up every alert, gathers the evidence, reaches a verdict with a confidence score and writes up the case with a recommended action.</p></details>
+      <details><summary>How fast does Vee respond?</summary><p>On the live Vigilense platform, 9 in 10 alerts are acknowledged within 36 seconds, and a typical investigation takes about four minutes.</p></details>
+      <details><summary>What is the confidence score?</summary><p>Every verdict comes with a confidence score, plus checks such as evidence gaps, stale intelligence and sources that disagree, so you can see how sure Vee is and why.</p></details>
+      <details><summary>Can Vee act without approval?</summary><p>Only where you allow it. Destructive actions such as disabling an account or isolating a device need human approval by default, and any action can be rolled back.</p></details>
+      <details><summary>Does Vee replace human analysts?</summary><p>No. Vee takes on the repetitive investigation work so people can focus on the decisions that matter. Critical calls stay with a person.</p></details>
+      <details><summary>Which tools does Vee work with?</summary><p>Vee works with your SIEM, EDR, identity, email and cloud tools, including Microsoft 365, Entra ID, Defender, CrowdStrike, SentinelOne, Okta, AWS, Azure and Google Cloud.</p></details>
+      <details><summary>How can we see Vee on our own data?</summary><p>Book a 15-minute walkthrough. If it is a fit, Vee reviews your Microsoft 365 for 14 days, read-only, and you get a full risk report.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>See Vee investigate your own alerts</h2>
+      <div class="pilot">See your risks in 14 days</div>
+      <p class="lead">Start with a 15-minute walkthrough. If it suits, Vee reviews your Microsoft 365 for 14 days, read-only, and you get a report like the sample above for your own business.</p>
+      <ul>
+        <li>14 days free, no contract</li>
+        <li>Read-only access, nothing installed on devices</li>
+        <li>Findings checked by people before you see them</li>
+      </ul>
+    </div>
+    <form id="f" action="https://formspree.io/f/mqedeopk" method="POST" novalidate>
+      <div id="ask" style="display:grid;gap:14px">
+        <h3>Book a 15-minute walkthrough</h3>
+        <div class="two">
+          <label>Your name<input id="name" name="name" autocomplete="name" required></label>
+          <label>Work email<input id="email" name="email" type="email" autocomplete="email" required></label>
         </div>
-    </section>
-
-    <!-- Related -->
-    <section style="padding: 60px 0; background: var(--bg-secondary, #0F1D32);">
-        <div class="container" style="max-width: 700px; margin: 0 auto; text-align: center;">
-            <h3 style="font-family: 'Syne', sans-serif; font-size: 1.4rem; font-weight: 700; color: var(--text-primary, #fff); margin-bottom: 24px;">Explore the Sovereign SOC</h3>
-            <div style="display: flex; flex-direction: column; gap: 12px; align-items: center;">
-                <a href="/platform/byodb-siem/" style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--accent, #00D4AA); text-decoration: none;">BYODb SIEM - Query Your Databases →</a>
-                <a href="/platform/integrations/" style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--accent, #00D4AA); text-decoration: none;">50+ Integrations →</a>
-                <a href="/pricing/" style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--accent, #00D4AA); text-decoration: none;">Pricing - Risk-Free Pilot →</a>
-                <a href="/resources/what-is-sovereign-soc/" style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--accent, #00D4AA); text-decoration: none;">What is a Sovereign SOC? →</a>
-            </div>
+        <div class="two">
+          <label>Company<input id="company" name="company" autocomplete="organization" required></label>
+          <label>Number of staff
+            <select id="size" name="company_size" required>
+              <option value="">Choose one</option>
+              <option>Under 50</option><option>50-100</option><option>100-250</option><option>250-500</option><option>500+</option>
+            </select>
+          </label>
         </div>
-    </section>
+        <label>What matters most right now?
+          <select id="need" name="main_need" required>
+            <option value="">Choose one</option>
+            <option>Nights and weekends cover</option>
+            <option>Proof for insurers, boards or clients</option>
+            <option>Seeing how staff use AI tools</option>
+            <option>Keeping logs without a SIEM bill</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <div class="two">
+          <label>Microsoft 365 plan
+            <select id="plan" name="m365_plan" required>
+              <option value="">Choose one</option>
+              <option>Business Basic</option><option>Business Standard</option><option>Business Premium</option>
+              <option>E3</option><option>E5</option><option>Not sure</option>
+            </select>
+          </label>
+          <label>Who looks after security today?
+            <select id="who" name="security_owner" required>
+              <option value="">Choose one</option>
+              <option>Our MSP or IT provider</option><option>Our in-house IT team</option>
+              <option>A mix of both</option><option>Nobody yet</option>
+            </select>
+          </label>
+        </div>
+        <input type="hidden" name="use_case" value="ai-soc-analyst"><input type="hidden" name="inquiry_type" value="ai-soc-analyst"><input type="hidden" name="_subject" value="New walkthrough request from vigilense.ai AI SOC Analyst page">
+        <input type="hidden" name="utm_source" id="utm_source"><input type="hidden" name="utm_campaign" id="utm_campaign">
+        <p class="err" id="err" role="alert"></p>
+        <button class="vbtn" type="submit">Book a 15-minute walkthrough</button>
+        <p class="fine">We'll only use your details to arrange the walkthrough. See our <a href="/privacy/">privacy policy</a>.</p>
+      </div>
+      <div class="done" id="done" aria-live="polite">
+        <h3>Thanks, <span id="who-name"></span>.</h3>
+        <p>A 15-minute walkthrough with our CTO is next. Pick a time that suits you.</p>
+        <a class="vbtn" id="cal" href="#book" hidden>Open the booking calendar</a>
+        <p class="fine">Prefer email? We'll be in touch within one business day.</p>
+      </div>
+    </form>
+  </div>
+</section>
 
-    <!-- Footer -->
+<section class="band guides" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Resources</span>
+    <h2 style="font-size:clamp(24px,2.6vw,30px)">Go deeper</h2>
+    <div class="glinks"><a href="/resources/what-is-ai-soc-analyst/">What is an AI SOC analyst?<span>The basics, explained plainly.</span></a><a href="/blog/can-ai-soc-analyst-replace-human-analysts/">Can an AI SOC analyst replace humans?<span>Where AI helps and where people still matter.</span></a><a href="/blog/llms-ai-soc-analyst-daily-tasks/">How LLMs handle daily SOC tasks<span>What the AI actually does all day.</span></a><a href="/blog/ai-soc-alert-fatigue-false-positives/">Alert fatigue and false positives<span>Why noise buries real threats.</span></a><a href="/platform/how-it-works/">How Vigilense works<span>Vee and the six agents, step by step.</span></a><a href="/platform/integrations/">Integrations<span>The 50+ tools Vee connects to.</span></a></div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var f=document.getElementById('rf'); if(!f) return;
+  var msg=document.getElementById('rf-msg'), done=document.getElementById('rf-done'), btn=f.querySelector('button');
+  f.addEventListener('submit', async function(e){
+    e.preventDefault(); msg.textContent='';
+    var n=f.querySelector('#rf-name').value.trim(), em=f.querySelector('#rf-email').value.trim();
+    if(!n){ msg.textContent='Please enter your name.'; return; }
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){ msg.textContent='Please enter a valid work email.'; return; }
+    btn.disabled=true; btn.textContent='Sending…';
+    try{
+      var r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+      if(!r.ok) throw new Error('bad');
+      f.style.display='none'; done.style.display='block';
+      try{ if(window.gtag) gtag('event','generate_lead',{form:'sample_report'}); }catch(x){}
+    }catch(err){
+      btn.disabled=false; btn.textContent='Get the sample report';
+      msg.textContent='Something went wrong. Please try again in a moment.';
+    }
+  });
+})();
+</script>
+</main>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
                     <a href="/" class="nav-brand">
-                        <img src="/vigilense-logo.png?v=2" alt="Vigilense AI - Autonomous Vigilance for Security Teams" class="logo-icon" loading="lazy">
+                        <img src="/vigilense-logo.png?v=2" alt="Vigilense AI" class="logo-icon" width="56" height="56" loading="lazy">
                         <span class="logo-text"><span class="logo-vigilense">Vigilense</span><span class="logo-ai"> AI</span></span>
                     </a>
-                    <p>The Sovereign SOC</p>
+                    <p>AI-Powered Detection &amp; Response. Your Data Never Leaves.</p>
                 </div>
                 <div class="footer-links">
                     <div class="footer-column">
                         <h4>Product</h4>
                         <ul>
-                            <li><a href="/platform/ai-soc-analyst/">AI SOC Analyst</a></li>
-                            <li><a href="/platform/byodb-siem/">BYODb SIEM</a></li>
+                            <li><a href="/platform/how-it-works/">How it works</a></li>
+                            <li><a href="/mdr/">AI Detection &amp; Response</a></li>
+                            <li><a href="/small-business/">Small business</a></li>
+                            <li><a href="/platform/byodb-siem/">BYODb Technology</a></li>
                             <li><a href="/platform/integrations/">Integrations</a></li>
                             <li><a href="/pricing/">Pricing</a></li>
-                            <li><a href="/platform/how-it-works/">How it works</a></li>
+                            <li><a href="/compare/">Compare</a></li>
                         </ul>
                     </div>
                     <div class="footer-column">
                         <h4>Company</h4>
                         <ul>
-                            <!-- <li><a href="/team/">Team</a></li> -->
+                            <li><a href="/security/">About</a></li>
                             <li><a href="/careers/">Careers</a></li>
-                            <li><a href="/security/">About & Security</a></li>
-                            <li><a href="/trust/">Trust Center</a></li>
+                            <li><a href="/trust/">Security &amp; Trust</a></li>
                             <li><a href="/demo/">Contact</a></li>
                         </ul>
                     </div>
                     <div class="footer-column">
                         <h4>Resources</h4>
                         <ul>
-                            <li><a href="/why-now/">Why Now</a></li>
-                            <li><a href="/blog/">Blog & News</a></li>
-                            <li><a href="/resources/what-is-byodb-siem/">What is BYODb SIEM?</a></li>
-                            <li><a href="/resources/what-is-sovereign-soc/">What is a Sovereign SOC?</a></li>
-                            <li><a href="/resources/what-is-ai-soc-analyst/">What is an AI SOC Analyst?</a></li>
-                            <li><a href="/resources/siem-buyers-guide/">SIEM Buyer's Guide</a></li>
+                            <li><a href="/blog/">Blog</a></li>
+                            <li><a href="/resources/">Documentation</a></li>
+                            <li><a href="/resources/ai-soc-analyst-support/">AI SOC + Human Teams</a></li>
+                            <li><a href="/resources/healthcare-case-study/">Case Studies</a></li>
                         </ul>
                     </div>
                     <div class="footer-column">
-                        <h4>Legal & Security</h4>
+                        <h4>Legal</h4>
                         <ul>
-                            <li><a href="/trust/">Trust Center</a></li>
-                            <li><a href="/security/">Security</a></li>
                             <li><a href="/privacy/">Privacy Policy</a></li>
                             <li><a href="/terms/">Terms of Service</a></li>
-                            <li><a href="/disclaimer/">Disclaimer</a></li>
+                            <li><a href="/trust/">Trust Center</a></li>
                         </ul>
                     </div>
                 </div>
@@ -415,13 +859,57 @@
                         <a href="/privacy/">Privacy</a>
                         <a href="/terms/">Terms</a>
                         <a href="/disclaimer/">Disclaimer</a>
+                        <a href="https://www.linkedin.com/company/111587909/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://x.com/VigilenseAI" target="_blank" rel="noopener noreferrer">X</a>
+                        <a href="https://www.youtube.com/@VigilenseAI" target="_blank" rel="noopener noreferrer">YouTube</a>
                     </div>
                 </div>
-                <p class="footer-tagline">Autonomous vigilance for modern security teams.</p>
+                <p class="footer-tagline">AI-powered protection for modern organizations.</p>
             </div>
         </div>
     </footer>
 
-    <script src="/script.js"></script>
+    <script src="/script.js" defer></script>
+<script>
+{
+  const BOOKING_URL = "https://tidycal.com/initialcall/meeting-with-vigilense";
+  const q = new URLSearchParams(location.search);
+  document.getElementById('utm_source').value = q.get('utm_source') || '';
+  document.getElementById('utm_campaign').value = q.get('utm_campaign') || '';
+
+  // Which use case card gets clicked is the PMF signal for this page.
+  document.querySelectorAll('[data-uc]').forEach(a => a.addEventListener('click', () => {
+    if (typeof gtag === 'function') gtag('event', 'select_use_case', { use_case: a.dataset.uc, page: 'ai-soc-analyst' });
+  }));
+  document.querySelectorAll('[data-cta]').forEach(a => a.addEventListener('click', () => {
+    if (typeof gtag === 'function') gtag('event', 'cta_click', { cta: a.dataset.cta, page: 'ai-soc-analyst' });
+  }));
+
+  const f = document.getElementById('f');
+  const err = document.getElementById('err');
+  const sendBtn = f.querySelector('button[type=submit]');
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    const need = ['name','email','company','size','need','plan','who'];
+    const miss = need.filter(id => !document.getElementById(id).value.trim());
+    const em = document.getElementById('email').value.trim();
+    if (miss.length) { err.textContent = 'Please fill in every field.'; document.getElementById(miss[0]).focus(); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { err.textContent = 'Please check your work email.'; document.getElementById('email').focus(); return; }
+    err.textContent = ''; sendBtn.disabled = true; sendBtn.textContent = 'Sending...';
+    try {
+      const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error('send failed');
+    } catch (x) {
+      err.textContent = 'Something went wrong. Please try again, or email sales@vigilense.ai.';
+      sendBtn.disabled = false; sendBtn.textContent = 'Book a 15-minute walkthrough'; return;
+    }
+    if (typeof gtag === 'function') gtag('event', 'generate_lead', { use_case: 'ai-soc-analyst', main_need: document.getElementById('need').value });
+    document.getElementById('who-name').textContent = document.getElementById('name').value.trim().split(' ')[0];
+    if (BOOKING_URL) { const c = document.getElementById('cal'); c.href = BOOKING_URL; c.hidden = false; }
+    document.getElementById('ask').style.display = 'none';
+    document.getElementById('done').classList.add('show');
+  });
+}
+</script>
 </body>
 </html>
