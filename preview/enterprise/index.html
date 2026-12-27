@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Replace your SOAR with AI. Vigilense converts playbooks from Cortex XSOAR, Splunk SOAR, Tines, Torq and Google SecOps, runs alongside your SOAR for a 3 to 4 week migration, and keeps your SIEM data where it is.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="googlebot" content="noindex, nofollow">
+    <meta property="og:title" content="Enterprise AI SOC: Replace SOAR, Keep Your SIEM Data | Vigilense">
+    <meta property="og:description" content="Replace your SOAR with AI. Vigilense converts playbooks from Cortex XSOAR, Splunk SOAR, Tines, Torq and Google SecOps, runs alongside your SOAR for a 3 to 4 week migration, and keeps your SIEM data where it is.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vigilense.ai/enterprise/">
+    <meta property="og:image" content="https://vigilense.ai/images/og-preview_new.png">
+    <meta property="og:image:width" content="1424">
+    <meta property="og:image:height" content="752">
+    <meta property="og:image:alt" content="Vigilense AI: managed detection and response for Australian businesses">
+    <meta property="og:locale" content="en_AU">
+    <meta property="og:site_name" content="Vigilense AI">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Enterprise AI SOC: Replace SOAR, Keep Your SIEM Data | Vigilense">
+    <meta name="twitter:description" content="Replace your SOAR with AI. Vigilense converts playbooks from Cortex XSOAR, Splunk SOAR, Tines, Torq and Google SecOps, runs alongside your SOAR for a 3 to 4 week migration, and keeps your SIEM data where it is.">
+    <meta name="twitter:image" content="https://vigilense.ai/images/og-preview_new.png">
+    <meta name="twitter:image:alt" content="Vigilense AI: managed detection and response for Australian businesses">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>[PREVIEW] Enterprise AI SOC: Replace SOAR, Keep Your SIEM Data | Vigilense</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/theme.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,800,700,500,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+        <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,800,700,500,400&display=swap" rel="stylesheet">
+    </noscript>
+
+    <style>
+
+/* Home page content styles. Scoped to main.v2 so the shared navbar and footer (styles.css + theme.css) render exactly as before. */
+main.v2{--bg:#FAFAF8;--ink:#0F1419;--soft:#475569;--line:#E2E8F0;--panel:#F2F5F7;--slate:#00927A;--yel:#00D4AA;--paper:#FFFFFF;--navy:#0A1628;
+  display:block;padding-top:64px;background:var(--bg);color:var(--ink);font:16.5px/1.6 Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main.v2 *{box-sizing:border-box;min-width:0}
+main.v2 h1,main.v2 h2,main.v2 h3{font-family:Outfit,system-ui,-apple-system,"Segoe UI",sans-serif;color:inherit;letter-spacing:-.01em}
+main.v2 a{color:inherit}
+main.v2 form a{text-decoration:underline}
+main.v2 .glinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+main.v2 .glinks a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--paper);font-weight:700;font-size:15.5px;line-height:1.35}
+main.v2 .glinks a span{display:block;font-weight:500;color:var(--soft);font-size:14.5px;margin-top:6px}
+main.v2 .glinks a:hover{border-color:var(--yel)}
+@media(max-width:980px){main.v2 .glinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){main.v2 .glinks{grid-template-columns:minmax(0,1fr)}}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+main.v2 h1,main.v2 h2,main.v2 h3{line-height:1.08;text-wrap:balance;margin:0;font-weight:800;letter-spacing:-.01em}
+main.v2 h2{font-size:clamp(28px,3.4vw,40px)}
+main.v2 h3{font-size:19px;line-height:1.3;font-weight:700}
+main.v2 p{margin:0}
+main.v2 .wrap{max-width:1180px;margin:0 auto}
+main.v2 .band{padding:clamp(40px,5.5vw,84px) max(5vw,16px)}
+main.v2 .sbl{margin-top:18px;font-size:16px;color:var(--soft)}
+main.v2 .sbl a{color:var(--slate);font-weight:600;text-decoration:underline}
+main.v2 .ins{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:#E8F8F5;border-radius:12px;padding:22px 24px}
+main.v2 .ins b{display:block;font-size:17px;margin-bottom:4px}
+main.v2 .ins p{color:var(--soft);font-size:15.5px;max-width:44em}
+main.v2 .kicker{font:500 13px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:12px;display:block}
+main.v2 .intro{color:var(--soft);font-size:18px;max-width:40em;margin-top:14px}
+main.v2 .vbtn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--navy);color:#fff;font:600 16px Outfit,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
+main.v2 .vbtn:hover{filter:brightness(1.08)}
+main.v2 .ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+main.v2 a:focus-visible,main.v2 .vbtn:focus-visible,main.v2 select:focus-visible,main.v2 input:focus-visible,main.v2 summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){main.v2 *::before,main.v2 *::after{animation:none!important;transition:none!important}
+html{scroll-behavior:auto}}
+main.v2 .vhero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+main.v2 .tag{display:inline-block;font:500 13px "JetBrains Mono",monospace;color:var(--slate);background:rgba(0,212,170,.1);border:1px solid rgba(0,212,170,.3);padding:5px 10px;border-radius:6px;margin-bottom:18px}
+main.v2 .vhero h1{font-size:clamp(36px,4.8vw,56px)}
+main.v2 .vhero h1 mark{background:none;color:var(--slate)}
+main.v2 .vhero .sub{font-size:19px;color:var(--soft);margin:22px 0 28px;max-width:34em}
+main.v2 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+main.v2 .ticks{display:flex;flex-wrap:wrap;gap:8px 22px;margin:26px 0 0;padding:0;list-style:none;font-size:15px;font-weight:600}
+main.v2 .ticks li{display:flex;gap:8px;align-items:center}
+main.v2 .ticks li::before,main.v2 .chk li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m5 9.2 2.6 2.6L13 6.4' fill='none' stroke='%23101418' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat;flex:none;margin-top:3px}
+@media(max-width:900px){main.v2 .vhero{grid-template-columns:minmax(0,1fr)}}
+main.v2 .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 60px rgba(10,22,40,.12);padding:22px}
+main.v2 .card-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:14px}
+main.v2 .card-top b{display:block;font-size:17px}
+main.v2 .card-top small{color:var(--soft);font-size:13px}
+main.v2 .stamp{flex:none;transform:rotate(-5deg);border:2px solid var(--slate);color:var(--slate);border-radius:8px;padding:3px 9px;font-size:12px;font-weight:800}
+main.v2 .tl{list-style:none;margin:6px 0 0;padding:0}
+main.v2 .tl li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-bottom:1px dashed var(--line);font-size:15px}
+main.v2 .tl li:last-child{border-bottom:0}
+main.v2 .who{font:700 11px "JetBrains Mono",monospace;padding:3px 7px;border-radius:5px;letter-spacing:.02em}
+main.v2 .who.wai{background:rgba(0,212,170,.14);color:#00664f}
+main.v2 .who.ppl{background:var(--navy);color:#fff}
+main.v2 .tl time{font:500 12.5px "JetBrains Mono",monospace;color:var(--soft)}
+main.v2 .fine{font-size:13px;color:var(--soft)}
+main.v2 .card .fine{margin-top:12px}
+main.v2 .strip{border-block:1px solid var(--line);background:var(--paper);padding:22px max(5vw,16px)}
+main.v2 .strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 40px;justify-content:center}
+main.v2 .strip span.lbl{font-size:14px;font-weight:600;color:var(--soft)}
+main.v2 .strip a{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:var(--soft);font-size:12px}
+main.v2 .strip img{height:34px;width:auto}
+main.v2 .pains{background:var(--panel)}
+main.v2 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+main.v2 .note{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+main.v2 .note .n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--yel);color:#101418;font-weight:800;margin-bottom:14px}
+@media(max-width:820px){main.v2 .grid3{grid-template-columns:minmax(0,1fr)}}
+main.v2 .grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+main.v2 .uc{display:flex;flex-direction:column;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+main.v2 .uc:hover{border-color:var(--yel);transform:translateY(-2px)}
+main.v2 .uc .k{font:500 12.5px "JetBrains Mono",monospace;color:var(--slate)}
+main.v2 .uc h3{font-size:22px}
+main.v2 .uc p{color:var(--soft)}
+main.v2 .uc .go{margin-top:auto;padding-top:8px;font-weight:700;color:var(--slate)}
+@media(max-width:760px){main.v2 .grid4{grid-template-columns:minmax(0,1fr)}}
+main.v2 .ints{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+main.v2 .int{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--paper)}
+main.v2 .int b{display:block;font:500 12.5px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:10px}
+main.v2 .int p{font-weight:600;font-size:15.5px;line-height:1.7}
+main.v2 .more{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:22px}
+main.v2 .more p{color:var(--soft);max-width:44em}
+@media(max-width:980px){main.v2 .ints{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){main.v2 .ints{grid-template-columns:repeat(2,minmax(0,1fr))}}
+main.v2 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+main.v2 .col{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--paper)}
+main.v2 .col.dark{background:var(--navy);color:#eef1f4;border-color:var(--navy)}
+main.v2 .col.dark .chk li{color:#dfe5ea}
+main.v2 .col h3{font-size:21px;margin-bottom:14px}
+main.v2 .chk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+main.v2 .chk li{display:flex;gap:10px}
+@media(max-width:820px){main.v2 .split{grid-template-columns:minmax(0,1fr)}}
+main.v2 .rt{overflow-x:auto;margin-top:30px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+main.v2 .rt table{width:100%;min-width:640px;border-collapse:collapse;font-size:15.5px}
+main.v2 .rt th,main.v2 .rt td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+main.v2 .rt tr:last-child td{border-bottom:0}
+main.v2 .rt thead th{font:700 13px "JetBrains Mono",monospace;color:var(--soft);background:var(--panel)}
+main.v2 .rt thead th.us{background:var(--navy);color:#fff}
+main.v2 .rt td.us{background:rgba(0,212,170,.08)}
+main.v2 .rt td:first-child{font-weight:600;width:38%}
+main.v2 .rt td{color:var(--soft)}
+main.v2 .rt .y{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--yel);color:#101418;font-weight:800;font-size:13px}
+main.v2 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:34px;border-top:2px solid var(--ink)}
+main.v2 .step{padding:22px 22px 6px 0}
+main.v2 .step+.step{padding-left:22px;border-left:1px solid var(--line)}
+main.v2 .step .k{font:500 13px "JetBrains Mono",monospace;color:var(--slate);margin-bottom:8px}
+main.v2 .step p{color:var(--soft);margin-top:8px}
+@media(max-width:820px){main.v2 .steps{grid-template-columns:minmax(0,1fr)}
+main.v2 .step+.step{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+main.v2 .au{background:var(--panel)}
+main.v2 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+main.v2 .fact{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
+main.v2 .fact b{display:block;font-size:17px;margin-bottom:6px}
+main.v2 .fact p{color:var(--soft);font-size:15.5px}
+@media(max-width:980px){main.v2 .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){main.v2 .facts{grid-template-columns:minmax(0,1fr)}}
+main.v2 .stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+main.v2 .story{border:1px solid var(--line);border-radius:14px;padding:26px;background:var(--paper)}
+main.v2 .story .t{font:500 12.5px "JetBrains Mono",monospace;color:var(--slate)}
+main.v2 .story img{height:30px;width:auto;margin:14px 0}
+main.v2 .story p{color:var(--soft)}
+@media(max-width:760px){main.v2 .stories{grid-template-columns:minmax(0,1fr)}}
+main.v2 .price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+main.v2 .price ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+main.v2 .price li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-weight:700;background:var(--paper)}
+main.v2 .price li span{display:block;font-weight:500;color:var(--soft);font-size:15px;margin-top:4px}
+@media(max-width:820px){main.v2 .price{grid-template-columns:minmax(0,1fr)}}
+main.v2 .book{background:var(--navy);color:#eef1f4}
+main.v2 .book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+main.v2 .book h2{color:#fff}
+main.v2 .pilot{display:inline-block;background:var(--yel);color:#0A1628;font-weight:800;font-size:clamp(26px,3vw,34px);padding:6px 14px;border-radius:8px;margin:22px 0 14px}
+main.v2 .book .lead{color:#b9c4ce;font-size:17.5px;max-width:30em}
+main.v2 .book ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:#dfe5ea}
+main.v2 .book ul li{display:flex;gap:10px}
+main.v2 .book ul li::before{content:"✓";color:var(--yel);font-weight:800}
+main.v2 form{background:#fff;color:#101418;border-radius:14px;padding:clamp(20px,3vw,30px);display:grid;gap:14px}
+main.v2 form h3{font-size:21px}
+main.v2 label{display:grid;gap:6px;font-weight:700;font-size:15px}
+main.v2 input,main.v2 select{font:500 16px Outfit,system-ui,sans-serif;min-height:48px;padding:0 12px;border:1.5px solid #c9d2da;border-radius:9px;background:#fff;color:#101418;width:100%}
+main.v2 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+main.v2 form .vbtn{background:var(--yel);color:#0A1628;width:100%;margin-top:4px}
+main.v2 .err{color:#b42318;font-weight:600;font-size:14.5px;min-height:0}
+main.v2 .err:empty{display:none}
+main.v2 .done{display:none;gap:14px}
+main.v2 .done.show{display:grid}
+@media(max-width:860px){main.v2 .book .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){main.v2 .two{grid-template-columns:minmax(0,1fr)}}
+main.v2 .faq{max-width:820px}
+main.v2 details{border-bottom:1px solid var(--line)}
+main.v2 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;font-size:18px;min-height:44px}
+main.v2 summary::-webkit-details-marker{display:none}
+main.v2 summary::after{content:"+";font-size:24px;line-height:1;color:var(--slate)}
+main.v2 details[open] summary::after{content:"–"}
+main.v2 details p{padding:0 0 20px;color:var(--soft)}
+main.v2 .msp{border-top:1px solid var(--line)}
+main.v2 .msp .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+main.v2 .msp p{color:var(--soft);max-width:42em;margin-top:8px}
+    </style>
+
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://vigilense.ai/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Enterprise",
+   "item": "https://vigilense.ai/enterprise/"
+  }
+ ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Do we have to rewrite our SOAR playbooks?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Vigilense converts your existing playbooks, so the logic your team built carries across."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can Vigilense run alongside our current SOAR?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Vigilense runs alongside your SOAR while you migrate, so nothing is switched off until you are ready."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long does it take to replace our SOAR?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Around 3 to 4 weeks to migrate and test, running alongside your SOAR the whole time."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which SOAR platforms do you work with?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Vigilense converts playbooks from and runs alongside Cortex XSOAR, Splunk SOAR, Tines, Torq and Google SecOps."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do we need to replace our SIEM?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Vigilense works with the SIEM or data platform you already run, in your own cloud account, or hosted in Australia."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can the AI take actions on its own?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only within the guardrails you set. Disruptive actions wait for human approval by default, and every action can be rolled back."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What about security and compliance?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Vigilense can be deployed in your own cloud account, every action is recorded in an audit trail, and SOC 2 Type 1 is in progress."
+   }
+  }
+ ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "name": "Enterprise AI SOC: Replace SOAR, Keep Your SIEM Data | Vigilense",
+ "url": "https://vigilense.ai/enterprise/",
+ "description": "Replace your SOAR with AI. Vigilense converts playbooks from Cortex XSOAR, Splunk SOAR, Tines, Torq and Google SecOps, runs alongside your SOAR for a 3 to 4 week migration, and keeps your SIEM data where it is.",
+ "about": {
+  "@type": "Service",
+  "name": "Vigilense for enterprise",
+  "serviceType": "AI security operations and SOAR replacement",
+  "provider": {
+   "@type": "Organization",
+   "name": "Vigilense AI",
+   "url": "https://vigilense.ai/"
+  }
+ }
+}
+    </script>
+</head>
+<body>
+
+    <!-- ========================================
+         SECTION 1: NAVIGATION
+         ======================================== -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="nav-brand">
+                <img src="/vigilense-logo.png?v=2" alt="Vigilense AI - Autonomous Vigilance for Security Teams" class="logo-icon" width="56" height="56">
+                <span class="logo-text"><span class="logo-vigilense">Vigilense</span><span class="logo-ai"> AI</span></span>
+            </a>
+            <ul class="nav-menu">
+                <li>
+                    <a href="/for-businesses/">Businesses</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/small-business/">Small business</a></li>
+                        <li><a href="/for-businesses/">Mid-sized business</a></li>
+                    </ul>
+                </li>
+                <li><a href="/mssp/">Partners</a></li>
+                <li>
+                    <a href="/platform/">Platform</a>
+                    <ul class="dropdown-menu">
+                        <li class="has-sub">
+                            <a href="/platform/">Agentic MDR</a>
+                            <ul class="dropdown-sub">
+                                <li><a href="/platform/">Overview</a></li>
+                                <li><a href="/platform/how-it-works/">How it works</a></li>
+                                <li><a href="/platform/ai-soc-analyst/">AI SOC Analyst</a></li>
+                                <li><a href="/platform/integrations/">Integrations</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="/platform/byodb-siem/">BYODb SIEM</a></li>
+                        <li><a href="/platform/log-vault/">Vigilense Log Vault</a></li>
+                    </ul>
+                </li>
+                <li><a href="/pricing/">Pricing</a></li>
+                <li>
+                    <a href="/resources/">Resources</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/resources/">Resource Center</a></li>
+                        <li><a href="/compare/">Compare</a></li>
+                        <li><a href="/resources/ai-soc-analyst-support/">AI SOC + Human Teams</a></li>
+                        <li><a href="/resources/team/">Team</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                    </ul>
+                </li>
+                <li class="cta-nav"><a href="/demo/">Book a Demo</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="v2">
+<style>
+main.v2 .crumbs{font:500 13px "JetBrains Mono",monospace;color:var(--soft);margin-bottom:16px}
+main.v2 .crumbs a{color:var(--soft);text-decoration:none}
+main.v2 svg.viz{display:block;width:100%;height:auto;border-radius:22px}
+main.v2 figure{margin:0}
+main.v2 .en-flow{animation:enf 1.4s linear infinite}
+@keyframes enf{to{stroke-dashoffset:-24}}
+@media (prefers-reduced-motion:reduce){main.v2 .en-flow{animation:none}}
+main.v2 .cards4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
+main.v2 .c4{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px}
+main.v2 .c4 b{display:block;font-size:17px;margin-bottom:8px;color:var(--ink)}
+main.v2 .c4 p{color:var(--soft);font-size:15px;margin:0}
+main.v2 .split2{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:start}
+main.v2 ul.chk{list-style:none;padding:0;margin:18px 0 0}
+main.v2 ul.chk li{display:block;position:relative;padding-left:28px;margin:0 0 14px;color:var(--soft);font-size:16px}
+main.v2 ul.chk li b{color:var(--ink)}
+main.v2 ul.chk li::before{content:"\2713";position:absolute;left:0;color:var(--slate);font-weight:700}
+main.v2 .soars{background:var(--navy);border-radius:20px;padding:26px;color:#fff}
+main.v2 .soars .t{font:600 12px "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--yel);text-transform:uppercase}
+main.v2 .soars p{color:#CBD5E1;font-size:15px;margin:10px 0 18px}
+main.v2 .chips{display:flex;flex-wrap:wrap;gap:10px}
+main.v2 .chips span{border:1px solid rgba(0,212,170,.5);color:#fff;border-radius:999px;padding:8px 14px;font-size:14.5px;font-weight:600}
+main.v2 .mig .m{display:none;max-width:440px;margin:0 auto}
+main.v2 .mig{margin-top:26px}
+main.v2 .opts3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+main.v2 .opts3 div{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px}
+main.v2 .opts3 .n{font:600 12px "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--slate);text-transform:uppercase}
+main.v2 .opts3 b{display:block;font-size:18px;color:var(--ink);margin:6px 0 8px}
+main.v2 .opts3 p{margin:0;color:var(--soft);font-size:15px}
+main.v2 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+main.v2 .num{background:var(--navy);border-radius:18px;padding:22px;color:#fff}
+main.v2 .num b{display:block;font-size:clamp(30px,3.2vw,40px);color:var(--yel);line-height:1}
+main.v2 .num span{display:block;margin-top:10px;color:#CBD5E1;font-size:14.5px}
+main.v2 .fn{margin-top:14px;font-size:13px;color:var(--soft)}
+main.v2 .fn a,main.v2 a.more{color:var(--slate);font-weight:600;text-decoration:none}
+main.v2 a.more{display:inline-block;margin-top:14px}
+main.v2 .trust{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+main.v2 .trust li{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 44px;position:relative;font-size:15.5px;color:var(--ink)}
+main.v2 .trust li::before{content:"\2713";position:absolute;left:16px;top:15px;color:var(--slate);font-weight:700}
+main.v2 .trust li span{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+main.v2 .cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;font-size:15px}
+main.v2 .cmp th,main.v2 .cmp td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+main.v2 .cmp thead th{background:var(--panel);font:600 12.5px "JetBrains Mono",monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--soft)}
+main.v2 .cmp thead th:last-child{color:var(--slate)}
+main.v2 .cmp tbody th{color:var(--ink);width:18%}
+main.v2 .cmp td{color:var(--soft)}
+main.v2 .cmp td:last-child{color:var(--ink);font-weight:600}
+main.v2 .cmp tr:last-child th,main.v2 .cmp tr:last-child td{border-bottom:0}
+@media (max-width:900px){main.v2 .cards4,main.v2 .nums{grid-template-columns:1fr 1fr}main.v2 .split2,main.v2 .opts3{grid-template-columns:1fr}main.v2 .trust{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){main.v2 .cards4,main.v2 .nums,main.v2 .trust{grid-template-columns:1fr}main.v2 .mig .d{display:none}main.v2 .mig .m{display:block}main.v2 .cmp thead{display:none}main.v2 .cmp tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}main.v2 .cmp th,main.v2 .cmp td{display:block;border:0;padding:4px 16px}main.v2 .cmp tbody th{width:auto;font-size:16px}main.v2 .cmp td:nth-of-type(1)::before{content:"SOAR + SIEM: ";font-weight:600;color:var(--ink)}main.v2 .cmp td:nth-of-type(2)::before{content:"Vigilense: ";color:var(--slate)}}
+</style>
+
+<section class="band">
+  <div class="wrap vhero">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Enterprise</nav>
+      <span class="tag">Vigilense for enterprise</span>
+      <h1>Replace your SOAR with AI. <mark>Keep your SIEM data where it is.</mark></h1>
+      <p class="sub">Vigilense converts your existing SOAR playbooks and runs alongside your SOAR while you switch, then Vee and six AI agents investigate every alert, not just the ones a playbook covers. Your security data stays in your SIEM, your own cloud, or with us in Australia.</p>
+      <div class="ctas">
+        <a class="vbtn" href="#book" data-cta="ent-hero">Book an enterprise walkthrough</a>
+        <a class="vbtn ghost" href="#migrate">See how migration works</a>
+      </div>
+    </div>
+    <figure role="img" aria-label="Illustration: existing SOAR playbooks are converted into Vigilense, where Vee and the AI agents investigate every alert with approval gates and rollback. Migration takes 3 to 4 weeks with Vigilense running alongside the existing SOAR, and SIEM data stays in your data store, your own cloud or hosted in Australia"><svg class="viz" viewBox="0 0 540 470" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="540" height="470" rx="22" fill="#0A1628"/><text x="32" y="46" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.1em" fill="#94A3B8">YOUR SOAR PLAYBOOKS</text><rect x="32" y="66" width="190" height="60" rx="10" fill="#10233A" stroke="rgba(148,163,184,.45)"/><rect x="38" y="80" width="190" height="60" rx="10" fill="#10233A" stroke="rgba(148,163,184,.45)"/><rect x="44" y="94" width="190" height="60" rx="10" fill="#10233A" stroke="rgba(148,163,184,.45)"/><rect x="50" y="108" width="190" height="60" rx="10" fill="#10233A" stroke="rgba(148,163,184,.45)"/><rect x="56" y="122" width="190" height="60" rx="10" fill="#10233A" stroke="rgba(148,163,184,.45)"/><text x="72" y="156" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:400" fill="#CBD5E1">if alert = phishing</text><text x="72" y="172" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:400" fill="#CBD5E1">  then lookup sender</text><text x="72" y="188" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:400" fill="#CBD5E1">  then open ticket</text><path class="en-flow" d="M240 140 H300" stroke="#00D4AA" stroke-width="2.5" stroke-dasharray="6 6"/><path d="M294 132 l9 8-9 8" fill="none" stroke="#00D4AA" stroke-width="2.5"/><text x="270" y="120" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600" fill="#00D4AA">converted</text><rect x="312" y="62" width="196" height="158" rx="18" fill="#10233A" stroke="#00D4AA" stroke-width="1.5"/><circle cx="346" cy="98" r="18" fill="#00D4AA"/><text x="346" y="104" text-anchor="middle" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;font-weight:800" fill="#0A1628">V</text><text x="372" y="94" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:14.5px;font-weight:700" fill="#FFFFFF">Vee + agents</text><text x="372" y="112" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:11.5px;font-weight:400" fill="#CBD5E1">AI investigation</text><circle cx="338" cy="142" r="7" fill="#00D4AA"/><path d="M334.9 142 l2.2 2.2 4.2-4.2" fill="none" stroke="#0A1628" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="354" y="146" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:12.5px;font-weight:500" fill="#FFFFFF">Every alert investigated</text><circle cx="338" cy="166" r="7" fill="#00D4AA"/><path d="M334.9 166 l2.2 2.2 4.2-4.2" fill="none" stroke="#0A1628" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="354" y="170" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:12.5px;font-weight:500" fill="#FFFFFF">Human approval gates</text><circle cx="338" cy="190" r="7" fill="#00D4AA"/><path d="M334.9 190 l2.2 2.2 4.2-4.2" fill="none" stroke="#0A1628" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="354" y="194" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:12.5px;font-weight:500" fill="#FFFFFF">One-click rollback</text><text x="32" y="262" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.1em" fill="#94A3B8">MIGRATION</text><rect x="32" y="276" width="476" height="30" rx="15" fill="rgba(148,163,184,.2)"/><text x="270" y="296" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:700" fill="#CBD5E1">YOUR SOAR KEEPS RUNNING</text><rect x="32" y="316" width="476" height="30" rx="15" fill="#00D4AA"/><text x="270" y="336" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:700" fill="#0A1628">VIGILENSE RUNS ALONGSIDE · 3 TO 4 WEEKS</text><text x="32" y="384" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.1em" fill="#94A3B8">YOUR SIEM DATA STAYS PUT</text><rect x="32" y="398" width="150" height="32" rx="16" fill="none" stroke="rgba(0,212,170,.6)"/><text x="107.0" y="419" text-anchor="middle" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;font-weight:600" fill="#FFFFFF">Your data store</text><rect x="192" y="398" width="120" height="32" rx="16" fill="none" stroke="rgba(0,212,170,.6)"/><text x="252.0" y="419" text-anchor="middle" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;font-weight:600" fill="#FFFFFF">Your cloud</text><rect x="322" y="398" width="176" height="32" rx="16" fill="none" stroke="rgba(0,212,170,.6)"/><text x="410.0" y="419" text-anchor="middle" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;font-weight:600" fill="#FFFFFF">Hosted in Australia</text><text x="32" y="454" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:11.5px;font-weight:400" fill="#94A3B8">Illustration of how a migration works.</text></svg></figure>
+  </div>
+</section>
+
+<section class="band" id="problem" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">The problem</span>
+    <h2>Your SOAR and SIEM cost more to run every year</h2>
+    <div class="cards4">
+      <div class="c4"><b>Playbooks go stale</b><p>Every tool upgrade or new integration means someone has to fix the playbooks that depend on it.</p></div>
+      <div class="c4"><b>Gaps in coverage</b><p>Alerts without a matching playbook land back in the queue for an analyst to work by hand.</p></div>
+      <div class="c4"><b>SIEM bills track data</b><p>Per-gigabyte pricing means the bill grows every time you add a log source or keep data longer.</p></div>
+      <div class="c4"><b>A team just to keep it running</b><p>Engineers spend their time maintaining automation instead of improving security.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="soar" style="padding-top:0">
+  <div class="wrap split2">
+    <div>
+      <span class="kicker">Replace SOAR with AI</span>
+      <h2>Keep what your playbooks know. Drop the upkeep.</h2>
+      <ul class="chk">
+        <li><b>Your playbooks converted, not rewritten.</b> Vigilense converts your existing SOAR playbooks, so years of response logic carries across.</li>
+        <li><b>Runs alongside your SOAR.</b> Nothing is switched off until the converted workflows have been tested on your real alerts.</li>
+        <li><b>Every alert investigated.</b> Vee works every alert, including the ones no playbook was ever written for.</li>
+        <li><b>No playbook maintenance.</b> Vee reasons through each alert instead of following fixed steps.</li>
+        <li><b>Approval gates and rollback.</b> Disruptive actions wait for a person by default, and every action can be undone.</li>
+      </ul>
+    </div>
+    <div class="soars">
+      <span class="t">SOAR platforms we convert and run alongside</span>
+      <p>Vigilense converts playbooks from these platforms and runs alongside them while you migrate.</p>
+      <div class="chips"><span>Cortex XSOAR</span><span>Splunk SOAR</span><span>Tines</span><span>Torq</span><span>Google SecOps</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="migrate" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">How migration works</span>
+    <h2>3 to 4 weeks, running alongside your SOAR</h2>
+    <p class="intro">Your existing SOAR stays live the whole time. We connect your tools, convert your playbooks, test the converted workflows side by side on real alerts, and you switch over when you are ready.</p>
+    <figure class="mig" role="img" aria-label="Migration in four steps over 3 to 4 weeks with your existing SOAR live throughout: connect your tools, convert your playbooks, test side by side, switch over"><svg class="viz d" viewBox="0 0 1100 230" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="1100" height="230" rx="22" fill="#0A1628"/><text x="40" y="46" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;font-weight:600;letter-spacing:.12em" fill="#00D4AA">3 TO 4 WEEKS, RUNNING ALONGSIDE YOUR SOAR</text><rect x="40" y="70" width="1020" height="28" rx="14" fill="rgba(148,163,184,.22)"/><text x="550" y="89" text-anchor="middle" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;font-weight:700" fill="#CBD5E1">YOUR EXISTING SOAR STAYS LIVE THROUGHOUT</text><rect x="40" y="116" width="240" height="56" rx="14" fill="#10233A" stroke="#00D4AA"/><text x="62" y="140" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;font-weight:700;letter-spacing:.08em" fill="#00D4AA">STEP 1</text><text x="62" y="160" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;font-weight:700" fill="#FFFFFF">Connect your tools</text><path d="M284 144 H296" stroke="#00D4AA" stroke-width="2"/><rect x="300" y="116" width="240" height="56" rx="14" fill="#10233A" stroke="#00D4AA"/><text x="322" y="140" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;font-weight:700;letter-spacing:.08em" fill="#00D4AA">STEP 2</text><text x="322" y="160" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;font-weight:700" fill="#FFFFFF">Convert your playbooks</text><path d="M544 144 H556" stroke="#00D4AA" stroke-width="2"/><rect x="560" y="116" width="240" height="56" rx="14" fill="#10233A" stroke="#00D4AA"/><text x="582" y="140" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;font-weight:700;letter-spacing:.08em" fill="#00D4AA">STEP 3</text><text x="582" y="160" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;font-weight:700" fill="#FFFFFF">Test side by side</text><path d="M804 144 H816" stroke="#00D4AA" stroke-width="2"/><rect x="820" y="116" width="240" height="56" rx="14" fill="#00D4AA" stroke="#00D4AA"/><text x="842" y="140" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;font-weight:700;letter-spacing:.08em" fill="#0A1628">STEP 4</text><text x="842" y="160" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;font-weight:700" fill="#0A1628">Switch over</text><text x="40" y="206" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;font-weight:400" fill="#CBD5E1">Nothing is switched off until the converted workflows have been tested against your real alerts.</text></svg><svg class="viz m" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="400" height="420" rx="20" fill="#0A1628"/><text x="28" y="40" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;font-weight:600;letter-spacing:.12em" fill="#00D4AA">3 TO 4 WEEKS</text><text x="28" y="60" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;font-weight:400" fill="#CBD5E1">running alongside your SOAR</text><rect x="28" y="86" width="344" height="58" rx="14" fill="#10233A" stroke="#00D4AA"/><text x="48" y="110" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;font-weight:700" fill="#00D4AA">STEP 1</text><text x="48" y="130" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;font-weight:700" fill="#FFFFFF">Connect your tools</text><path d="M200 146 V162" stroke="#00D4AA" stroke-width="2"/><rect x="28" y="164" width="344" height="58" rx="14" fill="#10233A" stroke="#00D4AA"/><text x="48" y="188" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;font-weight:700" fill="#00D4AA">STEP 2</text><text x="48" y="208" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;font-weight:700" fill="#FFFFFF">Convert your playbooks</text><path d="M200 224 V240" stroke="#00D4AA" stroke-width="2"/><rect x="28" y="242" width="344" height="58" rx="14" fill="#10233A" stroke="#00D4AA"/><text x="48" y="266" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;font-weight:700" fill="#00D4AA">STEP 3</text><text x="48" y="286" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;font-weight:700" fill="#FFFFFF">Test side by side</text><path d="M200 302 V318" stroke="#00D4AA" stroke-width="2"/><rect x="28" y="320" width="344" height="58" rx="14" fill="#00D4AA" stroke="#00D4AA"/><text x="48" y="344" text-anchor="start" style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;font-weight:700" fill="#0A1628">STEP 4</text><text x="48" y="364" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;font-weight:700" fill="#0A1628">Switch over</text><text x="28" y="404" text-anchor="start" style="font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:12.5px;font-weight:400" fill="#CBD5E1">Your SOAR stays live until you switch.</text></svg></figure>
+  </div>
+</section>
+
+<section class="band" id="siem" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Modernise your SIEM</span>
+    <h2>Pay for security, not storage</h2>
+    <p class="intro">Keep your security data where it makes sense for you. Detection is the same in every option and priced per device, not per gigabyte.</p>
+    <div class="opts3">
+      <div><span class="n">Option 1</span><b>Your existing data store</b><p>Sentinel, BigQuery, Snowflake, Elasticsearch, OpenSearch, Databricks, Security Lake or S3, queried in place.</p></div>
+      <div><span class="n">Option 2</span><b>Your own cloud account</b><p>Runs in your Google Cloud, AWS or Azure account. Your data never leaves it, and you can revoke access at any time.</p></div>
+      <div><span class="n">Option 3</span><b>Hosted in Australia</b><p>We host your logs on Google Cloud in Australia with <a href="/platform/log-vault/" style="color:var(--slate);font-weight:600">Vigilense Log Vault</a>, searchable for 12 months.</p></div>
+    </div>
+    <a class="more" href="/platform/byodb-siem/">Compare the BYODb SIEM options &rarr;</a>
+  </div>
+</section>
+
+<section class="band" id="results" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Real results</span>
+    <h2>Vee, measured on the live platform</h2>
+    <div class="nums">
+      <div class="num"><b>36 sec</b><span>9 in 10 alerts acknowledged within this time</span></div>
+      <div class="num"><b>~4 min</b><span>typical investigation (median 4.2 minutes)</span></div>
+      <div class="num"><b>96.4%</b><span>of first-response targets met</span></div>
+      <div class="num"><b>71.8%</b><span>of decisions handled without a human</span></div>
+    </div>
+    <p class="fn">Figures from the live Vigilense platform, based on 1,874 investigations. <a href="/platform/ai-soc-analyst/">More about Vee, the AI SOC analyst &rarr;</a></p>
+  </div>
+</section>
+
+<section class="band" id="trust" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Governance and trust</span>
+    <h2>Control stays with your team</h2>
+    <ul class="trust">
+      <li>Approval gates<span>Disruptive actions need human sign-off by default.</span></li>
+      <li>Autonomy you configure<span>Set what the AI may do alone by action, severity and time of day.</span></li>
+      <li>Full audit trail<span>Every verdict, action and override is logged.</span></li>
+      <li>One-click rollback<span>Reverse any action the AI took.</span></li>
+      <li>Deploy in your own cloud<span>Google Cloud, AWS or Azure, with access you can revoke.</span></li>
+      <li>SOC 2 Type 1 in progress<span>See our <a href="/trust/" style="color:var(--slate)">security and trust page</a>.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="compare" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Side by side</span>
+    <h2>SOAR plus SIEM vs Vigilense</h2>
+    <table class="cmp">
+      <thead><tr><th scope="col">Factor</th><th scope="col">Traditional SOAR + SIEM</th><th scope="col">Vigilense</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Response logic</th><td>Hand-written playbooks your team has to maintain</td><td>AI investigation, with your playbooks converted</td></tr>
+          <tr><th scope="row">Alert coverage</th><td>Only alerts that have a matching playbook</td><td>Every alert investigated</td></tr>
+          <tr><th scope="row">Tool changes</th><td>Playbooks need fixing when integrations change</td><td>Vee reasons through each alert instead of following fixed steps</td></tr>
+          <tr><th scope="row">SIEM cost</th><td>Priced by data volume</td><td>Detection priced per device, not per gigabyte</td></tr>
+          <tr><th scope="row">Where data lives</th><td>In the vendor's storage</td><td>Your data store, your own cloud, or hosted in Australia</td></tr>
+          <tr><th scope="row">Switching</th><td>Long, risky migration projects</td><td>3 to 4 weeks, running alongside your SOAR</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <span class="kicker">Questions</span>
+    <h2>Enterprise questions, answered</h2>
+    <div style="margin-top:20px">
+      <details><summary>Do we have to rewrite our SOAR playbooks?</summary><p>No. Vigilense converts your existing playbooks, so the logic your team built carries across.</p></details>
+      <details><summary>Can Vigilense run alongside our current SOAR?</summary><p>Yes. Vigilense runs alongside your SOAR while you migrate, so nothing is switched off until you are ready.</p></details>
+      <details><summary>How long does it take to replace our SOAR?</summary><p>Around 3 to 4 weeks to migrate and test, running alongside your SOAR the whole time.</p></details>
+      <details><summary>Which SOAR platforms do you work with?</summary><p>Vigilense converts playbooks from and runs alongside Cortex XSOAR, Splunk SOAR, Tines, Torq and Google SecOps.</p></details>
+      <details><summary>Do we need to replace our SIEM?</summary><p>No. Vigilense works with the SIEM or data platform you already run, in your own cloud account, or hosted in Australia.</p></details>
+      <details><summary>Can the AI take actions on its own?</summary><p>Only within the guardrails you set. Disruptive actions wait for human approval by default, and every action can be rolled back.</p></details>
+      <details><summary>What about security and compliance?</summary><p>Vigilense can be deployed in your own cloud account, every action is recorded in an audit trail, and SOC 2 Type 1 is in progress.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>Talk to us about replacing your SOAR</h2>
+      <div class="pilot">Enterprise migration</div>
+      <p class="lead">Tell us what you run today. We will show you your own playbooks converted and how Vigilense would run alongside your SOAR during the switch.</p>
+      <ul>
+        <li>Your playbooks converted, not rewritten</li>
+        <li>Runs alongside your SOAR</li>
+        <li>3 to 4 weeks to migrate and test</li>
+      </ul>
+    </div>
+    <form id="f" action="https://formspree.io/f/mqedeopk" method="POST" novalidate>
+      <div id="ask" style="display:grid;gap:14px">
+        <h3>Book an enterprise walkthrough</h3>
+        <div class="two">
+          <label>Your name<input id="name" name="name" autocomplete="name" required></label>
+          <label>Work email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="two">
+          <label>Company<input id="company" name="company" autocomplete="organization" required></label>
+          <label>Security team size
+            <select id="size" name="security_team" required>
+              <option value="">Choose one</option>
+              <option>No dedicated team</option><option>1-5 people</option><option>6-20 people</option><option>More than 20</option>
+            </select>
+          </label>
+        </div>
+        <label>Current SOAR
+          <select id="need" name="current_soar" required>
+            <option value="">Choose one</option>
+            <option>Cortex XSOAR</option>
+            <option>Splunk SOAR</option>
+            <option>Tines</option>
+            <option>Torq</option>
+            <option>Google SecOps</option>
+            <option>Other</option>
+            <option>No SOAR</option>
+          </select>
+        </label>
+        <div class="two">
+          <label>Current SIEM
+            <select id="plan" name="current_siem" required>
+              <option value="">Choose one</option>
+              <option>Microsoft Sentinel</option><option>Splunk</option><option>Google SecOps</option><option>Elastic</option><option>Other</option><option>No SIEM</option>
+            </select>
+          </label>
+          <label>Main goal
+            <select id="who" name="main_goal" required>
+              <option value="">Choose one</option>
+              <option>Replace our SOAR</option><option>Cut SIEM costs</option><option>Cover every alert</option><option>All of these</option>
+            </select>
+          </label>
+        </div>
+        <input type="hidden" name="use_case" value="enterprise"><input type="hidden" name="inquiry_type" value="enterprise"><input type="hidden" name="_subject" value="New enterprise enquiry from vigilense.ai Enterprise page">
+        <input type="hidden" name="utm_source" id="utm_source"><input type="hidden" name="utm_campaign" id="utm_campaign">
+        <p class="err" id="err" role="alert"></p>
+        <button class="vbtn" type="submit">Book an enterprise walkthrough</button>
+        <p class="fine">We'll only use your details to arrange the walkthrough. See our <a href="/privacy/">privacy policy</a>.</p>
+      </div>
+      <div class="done" id="done" aria-live="polite">
+        <h3>Thanks, <span id="who-name"></span>.</h3>
+        <p>A 15-minute walkthrough with our CTO is next. Pick a time that suits you.</p>
+        <a class="vbtn" id="cal" href="#book" hidden>Open the booking calendar</a>
+        <p class="fine">Prefer email? We'll be in touch within one business day.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="band guides" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Resources</span>
+    <h2 style="font-size:clamp(24px,2.6vw,30px)">Go deeper</h2>
+    <div class="glinks"><a href="/platform/ai-soc-analyst/">AI SOC Analyst<span>How Vee investigates, with real results.</span></a><a href="/platform/how-it-works/">How Vigilense works<span>Vee and the six agents, step by step.</span></a><a href="/platform/byodb-siem/">BYODb SIEM<span>Three ways to keep your security data.</span></a><a href="/blog/security-operations-automation-guide/">Security operations automation<span>What to automate and what to keep human.</span></a><a href="/blog/safe-containment-policy-design/">Designing safe containment<span>Guardrails for automated response.</span></a><a href="/blog/roi-switching-siem-providers/">The ROI of switching SIEM<span>What changes when you move.</span></a></div>
+  </div>
+</section>
+
+</main>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="/" class="nav-brand">
+                        <img src="/vigilense-logo.png?v=2" alt="Vigilense AI" class="logo-icon" width="56" height="56" loading="lazy">
+                        <span class="logo-text"><span class="logo-vigilense">Vigilense</span><span class="logo-ai"> AI</span></span>
+                    </a>
+                    <p>AI-Powered Detection &amp; Response. Your Data Never Leaves.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="/platform/how-it-works/">How it works</a></li>
+                            <li><a href="/platform/log-vault/">Vigilense Log Vault</a></li>
+                            <li><a href="/mdr/">AI Detection &amp; Response</a></li>
+                            <li><a href="/small-business/">Small business</a></li>
+                            <li><a href="/platform/byodb-siem/">BYODb Technology</a></li>
+                            <li><a href="/platform/integrations/">Integrations</a></li>
+                            <li><a href="/pricing/">Pricing</a></li>
+                            <li><a href="/compare/">Compare</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="/security/">About</a></li>
+                            <li><a href="/careers/">Careers</a></li>
+                            <li><a href="/trust/">Security &amp; Trust</a></li>
+                            <li><a href="/demo/">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="/blog/">Blog</a></li>
+                            <li><a href="/resources/">Documentation</a></li>
+                            <li><a href="/resources/ai-soc-analyst-support/">AI SOC + Human Teams</a></li>
+                            <li><a href="/resources/healthcare-case-study/">Case Studies</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="/privacy/">Privacy Policy</a></li>
+                            <li><a href="/terms/">Terms of Service</a></li>
+                            <li><a href="/trust/">Trust Center</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Vigilense AI. All rights reserved.</p>
+                    <div class="footer-legal-links">
+                        <a href="/privacy/">Privacy</a>
+                        <a href="/terms/">Terms</a>
+                        <a href="/disclaimer/">Disclaimer</a>
+                        <a href="https://www.linkedin.com/company/111587909/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://x.com/VigilenseAI" target="_blank" rel="noopener noreferrer">X</a>
+                        <a href="https://www.youtube.com/@VigilenseAI" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    </div>
+                </div>
+                <p class="footer-tagline">AI-powered protection for modern organizations.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/script.js" defer></script>
+<script>
+{
+  const BOOKING_URL = "https://tidycal.com/initialcall/meeting-with-vigilense";
+  const q = new URLSearchParams(location.search);
+  document.getElementById('utm_source').value = q.get('utm_source') || '';
+  document.getElementById('utm_campaign').value = q.get('utm_campaign') || '';
+
+  // Which use case card gets clicked is the PMF signal for this page.
+  document.querySelectorAll('[data-uc]').forEach(a => a.addEventListener('click', () => {
+    if (typeof gtag === 'function') gtag('event', 'select_use_case', { use_case: a.dataset.uc, page: 'enterprise' });
+  }));
+  document.querySelectorAll('[data-cta]').forEach(a => a.addEventListener('click', () => {
+    if (typeof gtag === 'function') gtag('event', 'cta_click', { cta: a.dataset.cta, page: 'enterprise' });
+  }));
+
+  const f = document.getElementById('f');
+  const err = document.getElementById('err');
+  const sendBtn = f.querySelector('button[type=submit]');
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    const need = ['name','email','company','size','need','plan','who'];
+    const miss = need.filter(id => !document.getElementById(id).value.trim());
+    const em = document.getElementById('email').value.trim();
+    if (miss.length) { err.textContent = 'Please fill in every field.'; document.getElementById(miss[0]).focus(); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { err.textContent = 'Please check your work email.'; document.getElementById('email').focus(); return; }
+    err.textContent = ''; sendBtn.disabled = true; sendBtn.textContent = 'Sending...';
+    try {
+      const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error('send failed');
+    } catch (x) {
+      err.textContent = 'Something went wrong. Please try again, or email sales@vigilense.ai.';
+      sendBtn.disabled = false; sendBtn.textContent = 'Book a 15-minute walkthrough'; return;
+    }
+    if (typeof gtag === 'function') gtag('event', 'generate_lead', { use_case: 'enterprise', main_need: document.getElementById('need').value });
+    document.getElementById('who-name').textContent = document.getElementById('name').value.trim().split(' ')[0];
+    if (BOOKING_URL) { const c = document.getElementById('cal'); c.href = BOOKING_URL; c.hidden = false; }
+    document.getElementById('ask').style.display = 'none';
+    document.getElementById('done').classList.add('show');
+  });
+}
+</script>
+</body>
+</html>
